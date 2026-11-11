@@ -1,8 +1,10 @@
-/* studio baagh — case studies.
-   Read on a light ground; the footer returns to the studio's dark one.
-   Built from the shared .sec label/body grid, so it reads like the rest. */
+/* studio baagh — case study template.
+   A story in chapters: title, an image that grows to full bleed, a statement,
+   numbers on a dark band, then chapters opened by full-bleed banners.
+   Each case sets --brand (and --brand-ink) on <body> for its own colour.
+   Motion lives in case.js; everything reads fine without it. */
 
-/* ---------- Light tokens ---------- */
+/* ---------- Tokens ---------- */
 
 .cs {
   --ground: #f4f1ec;
@@ -14,49 +16,182 @@
   --muted: #57534d;
   --faint: #6b665f;
   --accent: #b9600f; /* tiger orange, darkened to read as text on light */
+  --serif: "Instrument Serif", Georgia, serif;
+  --brand: #141414;
+  --brand-ink: #edeae4;
+  --side: max(var(--gutter), (100vw - var(--max)) / 2 + var(--gutter));
+  overflow-x: clip;
 }
 
+.cs-band-dark,
 .cs-dark {
   --ground: #141414;
-  --rule: #262626;
+  --surface: #1c1c1c;
+  --rule: #2a2a2a;
   --text-strong: #edeae4;
   --text: #e6e2db;
+  --text-soft: #c9c5be;
   --muted: #a8a49d;
   --faint: #8c8880;
   --accent: #f2a950;
   background: var(--ground);
   color: var(--text);
-  margin-top: 160px;
 }
 
-/* ---------- Title ---------- */
+.cs-band-brand {
+  --ground: var(--brand);
+  --rule: color-mix(in srgb, var(--brand-ink) 18%, transparent);
+  --text-strong: var(--brand-ink);
+  --text: var(--brand-ink);
+  --text-soft: color-mix(in srgb, var(--brand-ink) 82%, transparent);
+  --muted: color-mix(in srgb, var(--brand-ink) 64%, transparent);
+  --faint: color-mix(in srgb, var(--brand-ink) 52%, transparent);
+  --accent: #f2a950;
+  background: var(--ground);
+  color: var(--text);
+}
 
-.cs-head {
-  padding-top: calc(var(--header-h) + 88px);
-  padding-bottom: 56px;
+/* Italic serif: a few words per heading, never whole lines */
+.cs em {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.cs-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 30;
+  height: 2px;
+  background: var(--accent);
+  transform-origin: 0 50%;
+  transform: scaleX(var(--read, 0));
+}
+
+/* ---------- Shared type ---------- */
+
+.cs-kicker {
+  margin-bottom: 32px;
+  font-size: 14px;
+  color: var(--faint);
+}
+
+.cs-chapter-no {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+
+.cs-h2 {
+  max-width: 14em;
+  font-size: clamp(40px, 6vw, 96px);
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  color: var(--text-strong);
+}
+
+.cs-copy {
+  max-width: 34em;
+}
+
+.cs-copy p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text-soft);
+}
+
+.cs-copy p + p {
+  margin-top: 20px;
+}
+
+.cs-copy .cs-copy-strong {
+  font-size: clamp(22px, 2vw, 26px);
+  line-height: 1.3;
+  color: var(--text-strong);
+}
+
+.cs-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: var(--col-gap);
+  row-gap: 48px;
+  margin-top: 96px;
+}
+
+.cs-cols-end > .cs-copy {
+  grid-column: 2;
+}
+
+/* ---------- 1. Opening ---------- */
+
+.cs-open {
+  padding-top: calc(var(--header-h) + 56px);
+  padding-bottom: 72px;
+}
+
+.cs-open-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: clamp(40px, 7vh, 88px);
 }
 
 .cs-back {
-  display: inline-block;
-  margin-bottom: 56px;
   font-size: 14px;
   color: var(--muted);
 }
 
+.cs-back:hover {
+  color: var(--text-strong);
+}
+
 .cs-client {
-  margin-bottom: 16px;
   font-size: 15px;
   font-weight: 500;
   color: var(--accent);
 }
 
-.cs-title {
-  max-width: 18em;
-  font-size: clamp(36px, 4.6vw, 64px);
-  line-height: 1.05;
+.cs-client span {
+  margin-left: 12px;
   font-weight: 400;
-  letter-spacing: -0.035em;
+  color: var(--faint);
+}
+
+.cs-title {
+  max-width: 17em;
+  font-size: clamp(42px, 7.2vw, 116px);
+  line-height: 0.98;
+  font-weight: 400;
+  letter-spacing: -0.045em;
   color: var(--text-strong);
+}
+
+.cs-title em {
+  color: var(--accent);
+}
+
+/* Words rise in on load (case.js wraps each in .w > span) */
+.cs-title .w {
+  display: inline-block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+  vertical-align: top;
+}
+
+.cs-title .w > span {
+  display: inline-block;
+  transform: translateY(105%);
+  transition: transform 1s cubic-bezier(0.2, 0.7, 0.1, 1);
+  transition-delay: calc(var(--i) * 45ms + 100ms);
+}
+
+.is-split .w > span {
+  transform: none;
 }
 
 .cs-meta {
@@ -64,8 +199,8 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   column-gap: var(--col-gap);
   row-gap: 24px;
-  margin: 64px 0 0;
-  padding-top: 24px;
+  margin: clamp(56px, 8vh, 96px) 0 0;
+  padding-top: 20px;
   border-top: 1px solid var(--rule);
 }
 
@@ -81,268 +216,640 @@
   color: var(--text);
 }
 
-/* ---------- Text sections ---------- */
-
-.cs-sec {
-  padding: 120px 0 0;
-  padding-left: var(--gutter);
-  padding-right: var(--gutter);
+/* The hero sits in the column, then opens to full bleed as it scrolls up.
+   --p (0 → 1) comes from case.js. */
+.cs-expand {
+  margin: 0;
+  height: 100svh;
 }
 
-.cs-copy {
-  max-width: 40em;
+.cs-expand-frame {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  clip-path: inset(0 calc(var(--side) * (1 - var(--p, 0))) round calc(6px * (1 - var(--p, 0))));
+  background: var(--surface);
 }
 
-.cs-copy p {
-  font-size: 17px;
-  line-height: 1.6;
-  color: var(--text-soft);
+.cs-expand img,
+.cs-chapter-media img {
+  position: absolute;
+  inset: -20% 0;
+  width: 100%;
+  height: 140%;
+  object-fit: cover;
+  will-change: transform;
 }
 
-.cs-copy p + p,
-.cs-list + p {
-  margin-top: 20px;
+/* ---------- 2. Statement ---------- */
+
+.cs-statement {
+  padding-top: 160px;
+  padding-bottom: 176px;
 }
 
-.cs-copy .cs-lead {
-  margin-bottom: 28px;
-  font-size: clamp(22px, 2vw, 26px);
-  line-height: 1.35;
-  letter-spacing: -0.015em;
+.cs-big {
+  max-width: 22em;
+  font-size: clamp(30px, 3.9vw, 58px);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
   color: var(--text-strong);
 }
 
-.cs-list {
-  margin-top: 32px;
+/* Words start faint; case.js lights them as the line scrolls through */
+.cs-big .wd {
+  color: color-mix(in srgb, var(--text-strong) 18%, transparent);
+  transition: color 0.35s ease;
+}
+
+.cs-big .wd.is-lit {
+  color: var(--text-strong);
+}
+
+.cs-did {
+  counter-reset: none;
   border-bottom: 1px solid var(--rule);
 }
 
-.cs-list li {
-  padding: 14px 0;
+.cs-did li {
+  display: flex;
+  gap: 24px;
+  align-items: baseline;
+  padding: 18px 0;
   border-top: 1px solid var(--rule);
-  font-size: 15px;
-  color: var(--text);
+  font-size: clamp(18px, 1.6vw, 22px);
+  letter-spacing: -0.01em;
+  color: var(--text-strong);
 }
 
-.cs-list + p {
-  margin-top: 32px;
+.cs-did span {
+  flex: none;
+  width: 2em;
+  font-size: 13px;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 3. Numbers ---------- */
+
+.cs-band {
+  position: relative;
+}
+
+.cs-numbers {
+  padding: 144px 0 152px;
 }
 
 .cs-stats {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   column-gap: var(--col-gap);
-  row-gap: 40px;
+  row-gap: 56px;
+  margin-top: 24px;
 }
 
 .cs-stats > div {
-  padding-top: 20px;
+  padding-top: 24px;
   border-top: 1px solid var(--rule);
 }
 
 .cs-stat {
-  margin-bottom: 12px;
-  font-size: clamp(48px, 5vw, 72px);
-  line-height: 1;
-  letter-spacing: -0.04em;
+  margin-bottom: 24px;
+  font-size: clamp(88px, 13vw, 208px);
+  line-height: 0.9;
+  letter-spacing: -0.06em;
   color: var(--text-strong);
+  font-variant-numeric: tabular-nums;
+}
+
+.cs-stat i {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--accent);
+  letter-spacing: 0;
 }
 
 .cs-stats p:not(.cs-stat) {
+  max-width: 22em;
   font-size: 15px;
   line-height: 1.5;
   color: var(--muted);
 }
 
-/* ---------- Images ---------- */
+/* ---------- 4. Chapter banners ---------- */
 
-.cs-fig {
+.cs-chapter,
+.cs-banner-quote,
+.cs-nextbanner {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 100svh;
   margin: 0;
+  overflow: hidden;
+  background: #141414;
+  color: #fff;
 }
 
-.wrap.cs-fig {
-  margin: 64px auto 0;
+.cs-chapter-media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
 }
 
-.cs-pair,
-.cs-grid {
-  margin-top: 64px;
+.cs-chapter::after,
+.cs-nextbanner::after {
+  content: "";
+  position: absolute;
+  inset: 40% 0 0;
+  background: linear-gradient(to bottom, transparent, rgb(0 0 0 / 0.62));
+  pointer-events: none;
 }
 
-.cs-fig img {
+.cs-chapter-close::after {
+  display: none;
+}
+
+.cs-chapter-text {
+  position: relative;
+  z-index: 1;
   width: 100%;
-  height: auto;
-  border-radius: 4px;
-  background: var(--surface);
+  padding-bottom: clamp(40px, 7vh, 80px);
 }
 
-.cs-fig figcaption {
-  margin-top: 12px;
-  font-size: 14px;
-  line-height: 1.5;
-  color: var(--muted);
+.cs-chapter-text .cs-chapter-no {
+  color: #f2a950;
 }
 
-/* Two images side by side, cropped to one height */
-.cs-pair {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+.cs-chapter-title {
+  font-size: clamp(56px, 11vw, 184px);
+  line-height: 0.9;
+  font-weight: 400;
+  letter-spacing: -0.055em;
+  color: #fff;
 }
 
-.cs-pair img {
-  height: 100%;
-  object-fit: cover;
-}
+/* ---------- Challenge line ---------- */
 
-.cs-pair .cs-fig {
-  aspect-ratio: 1;
-}
-
-.cs-pair-wide {
-  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-}
-
-.cs-pair-wide .cs-fig {
-  aspect-ratio: auto;
-  height: clamp(280px, 36vw, 520px);
-}
-
-.cs-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: 16px;
-  row-gap: 48px;
-}
-
-.cs-grid img {
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-}
-
-/* ---------- Quote, next ---------- */
-
-.cs .s-quote {
+.cs-quoteline {
   padding-top: 160px;
   padding-bottom: 40px;
 }
 
-.cs .s-quote p {
-  color: var(--muted);
+.cs-huge {
+  max-width: 13em;
+  font-size: clamp(40px, 6.4vw, 104px);
+  line-height: 1;
+  letter-spacing: -0.045em;
+  color: var(--text-strong);
 }
 
-.cs-next {
+.cs-huge em {
+  color: var(--accent);
+}
+
+/* ---------- Sticky split ---------- */
+
+.cs-split {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  column-gap: clamp(32px, 6vw, 96px);
+  align-items: start;
+  padding-top: 120px;
+  padding-bottom: 176px;
+}
+
+.cs-split-text {
+  position: sticky;
+  top: calc(var(--header-h) + 64px);
+}
+
+.cs-mid {
+  font-size: clamp(24px, 2.4vw, 34px);
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  color: var(--text-strong);
+}
+
+.cs-panel {
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: clamp(32px, 7vw, 112px);
+  aspect-ratio: 4 / 5;
+  border-radius: 6px;
+  background: var(--brand);
+}
+
+.cs-panel img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 40px 80px -20px rgb(0 0 0 / 0.45);
+}
+
+/* ---------- 5. Foundations ---------- */
+
+.cs-found {
+  padding: 160px 0 200px;
+}
+
+.cs-found-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--col-gap);
+  align-items: end;
+}
+
+.cs-found-head .cs-chapter-no {
+  grid-column: 1 / -1;
+}
+
+.cs-found-copy {
+  max-width: 30em;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text-soft);
+}
+
+.cs-drift {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--col-gap);
+  margin-top: 120px;
+}
+
+.cs-drift figure {
+  margin: 0;
+  will-change: transform;
+}
+
+.cs-drift figure:nth-child(2) {
   margin-top: 160px;
 }
 
-.cs-next a {
+.cs-drift img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* ---------- 6. Horizontal ecosystem ---------- */
+
+/* case.js sets this section's height so the sideways run matches the scroll */
+.cs-hscroll {
+  position: relative;
+  background: var(--ground);
+}
+
+.cs-hscroll-pin {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
   display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding-top: 24px;
-  border-top: 1px solid var(--rule);
+  align-items: center;
 }
 
-.cs-next a:last-child {
-  text-align: right;
+.cs-hscroll-track {
+  display: flex;
+  align-items: center;
+  gap: clamp(24px, 3vw, 48px);
+  padding: 0 var(--side);
+  will-change: transform;
 }
 
-.cs-next-label {
-  font-size: 13px;
+.cs-slide {
+  flex: none;
+  margin: 0;
+  width: min(68vw, 1040px);
+}
+
+.cs-slide img {
+  width: 100%;
+  height: min(64svh, 640px);
+  object-fit: cover;
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.cs-slide figcaption {
+  display: flex;
+  gap: 24px;
+  max-width: 34em;
+  margin-top: 20px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.cs-slide figcaption span {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.cs-slide-intro {
+  width: min(36vw, 520px);
+}
+
+.cs-slide-intro p {
+  margin-top: 32px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text-soft);
+}
+
+.cs-hint {
+  display: inline-block;
+  margin-top: 40px;
+  font-size: 14px;
   color: var(--faint);
 }
 
-.cs-next-title {
-  font-size: clamp(28px, 3.4vw, 48px);
-  line-height: 1.1;
-  letter-spacing: -0.025em;
-  color: var(--text-strong);
-  transition: color 0.2s ease;
+/* ---------- 7. Quote banner ---------- */
+
+.cs-banner-quote::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgb(10 10 10 / 0.92) 0%, rgb(10 10 10 / 0.78) 45%, rgb(10 10 10 / 0.35) 100%);
+  pointer-events: none;
 }
 
-.cs-next a:hover .cs-next-title {
-  color: var(--accent);
+.cs-banner-quote {
+  align-items: center;
+}
+
+.cs-banner-quote-text {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.cs-mark {
+  margin-bottom: 32px;
+}
+
+.cs-banner-quote blockquote {
+  max-width: 17em;
+  margin: 0;
+  font-size: clamp(28px, 3.6vw, 54px);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+
+.cs-banner-quote blockquote em {
+  color: #f2a950;
+}
+
+.cs-banner-quote p {
+  margin-top: 32px;
+  font-size: 15px;
+  color: rgb(255 255 255 / 0.7);
+}
+
+/* ---------- 8. System, on the brand colour ---------- */
+
+.cs-system {
+  padding: 176px 0 0;
+}
+
+.cs-system .cs-cols {
+  margin-top: 64px;
+}
+
+/* Edge to edge: the navy in the screens melts into the band */
+.cs-bleed-in {
+  margin: 120px 0 0;
+}
+
+.cs-bleed-in + .cs-bleed-in {
+  margin-top: 0;
+}
+
+.cs-bleed-in img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Screens with a light edge sit in the column instead of bleeding */
+.cs-bleed-in.cs-inset {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cs-inset img {
+  border-radius: 6px;
+}
+
+.cs-inset + .cs-bleed-in {
+  margin-top: 96px;
+}
+
+/* ---------- 10. Next banner ---------- */
+
+.cs-nextbanner {
+  min-height: 80svh;
+}
+
+.cs-nextbanner img {
+  transition: scale 1.2s cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+
+.cs-nextbanner:hover img {
+  scale: 1.05;
+}
+
+.cs-nextbanner-text {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding-bottom: clamp(40px, 7vh, 80px);
+}
+
+.cs-next-label {
+  font-size: 14px;
+  color: rgb(255 255 255 / 0.72);
+}
+
+.cs-next-title {
+  font-size: clamp(56px, 10vw, 168px);
+  line-height: 0.9;
+  letter-spacing: -0.055em;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.cs-nextbanner:hover .cs-next-title {
+  color: #f2a950;
+}
+
+.cs-next-line {
+  font-size: clamp(17px, 1.5vw, 20px);
+  color: rgb(255 255 255 / 0.85);
 }
 
 .cs-dark .s-footer {
   padding-top: 160px;
 }
 
+/* ---------- Rise on enter ---------- */
+
+.has-motion [data-rise] {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.9s ease, transform 1.1s cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+
+.has-motion [data-rise].is-in {
+  opacity: 1;
+  transform: none;
+}
+
 /* ---------- Small screens ---------- */
 
 @media (max-width: 900px) {
-  .cs-head {
-    padding-top: calc(var(--header-h) + 48px);
-  }
-
-  .cs-back {
-    margin-bottom: 40px;
+  .cs-open {
+    padding-top: calc(var(--header-h) + 32px);
+    padding-bottom: 48px;
   }
 
   .cs-meta {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    margin-top: 40px;
   }
 
-  .cs-sec {
-    padding-top: 88px;
+  .cs-expand {
+    height: 75svh;
+  }
+
+  .cs-statement,
+  .cs-quoteline {
+    padding-top: 104px;
+  }
+
+  .cs-statement {
+    padding-bottom: 112px;
+  }
+
+  .cs-cols,
+  .cs-found-head,
+  .cs-split {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 56px;
+  }
+
+  .cs-cols-end > .cs-copy {
+    grid-column: auto;
+  }
+
+  .cs-found-head {
+    row-gap: 32px;
+  }
+
+  .cs-numbers {
+    padding: 96px 0;
   }
 
   .cs-stats {
     grid-template-columns: minmax(0, 1fr);
-    row-gap: 24px;
+    row-gap: 40px;
   }
 
-  .wrap.cs-fig {
-    margin-top: 40px;
+  .cs-chapter,
+  .cs-banner-quote {
+    min-height: 80svh;
   }
 
-  .cs-pair,
-  .cs-grid {
-    margin-top: 40px;
+  .cs-split {
+    row-gap: 40px;
+    padding-top: 80px;
+    padding-bottom: 104px;
   }
 
-  .cs-pair,
-  .cs-pair-wide,
-  .cs-grid {
+  .cs-split-text {
+    position: static;
+  }
+
+  .cs-found {
+    padding: 104px 0;
+  }
+
+  .cs-drift {
     grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
+    margin-top: 56px;
   }
 
-  .cs-pair-wide .cs-fig {
+  .cs-drift figure:nth-child(2) {
+    margin-top: 0;
+  }
+
+  /* Sideways run becomes a swipeable row */
+  .cs-hscroll {
+    height: auto !important;
+    padding: 104px 0;
+  }
+
+  .cs-hscroll-pin {
+    position: static;
     height: auto;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
   }
 
-  .cs-pair img {
+  .cs-hscroll-track {
+    align-items: flex-start;
+    padding: 0 var(--gutter);
+    transform: none !important;
+  }
+
+  .cs-slide {
+    width: 84vw;
+    scroll-snap-align: center;
+  }
+
+  .cs-slide img {
     height: auto;
+    aspect-ratio: 4 / 3;
   }
 
-  .cs-pair .cs-fig {
-    aspect-ratio: auto;
+  .cs-slide-intro {
+    width: 84vw;
   }
 
-  .cs-grid {
-    row-gap: 32px;
+  .cs-hint {
+    display: none;
   }
 
-  .cs-next {
-    grid-template-columns: minmax(0, 1fr);
-    row-gap: 32px;
-    margin-top: 104px;
+  .cs-system {
+    padding-top: 104px;
   }
 
-  .cs-next a:last-child {
-    text-align: left;
+  .cs-bleed-in {
+    margin-top: 64px;
   }
 
-  .cs-dark {
-    margin-top: 104px;
+  .cs-nextbanner {
+    min-height: 64svh;
   }
 
   .cs-dark .s-footer {
     padding-top: 104px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-title .w > span {
+    transform: none;
+    transition: none;
+  }
+
+  .cs-big .wd {
+    color: var(--text-strong);
   }
 }
