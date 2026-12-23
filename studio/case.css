@@ -149,9 +149,9 @@
   margin-top: clamp(56px, 7vw, 96px);
 }
 
-/* Mixed image sizes: crop to one shape so the grid reads as a set */
+/* Mixed image sizes: crop to one shape so the grid reads as a set (set --crop per grid) */
 .cs-grid-cap img {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: var(--crop, 4 / 3);
   object-fit: cover;
 }
 
