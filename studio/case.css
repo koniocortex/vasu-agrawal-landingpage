@@ -1,17 +1,6 @@
-/* studio baagh — case study template. Use class="cs cs-dark" on <body>.
-   Led by the product's own screens: one short thought, then one large image.
-
-   Always there: statement, facts, expanding hero, story, numbers, More work.
-   Choose and order the rest to suit the project's material:
-     .cs-line     small label, then a sentence or two at reading size
-     .cs-panel    large panel on the client's colour (.is-tilt, .cs-wall, .is-photo)
-     .cs-pin      text stays while screens scroll past
-     .cs-slider   row of images with arrows, drag and swipe
-     .cs-turn     centred line that turns the story
-     .cs-stagger  short passages stepping down the page, for more text
-     .cs-pair     two square images, edge to edge
-     .cs-full     one full-width image
-     .cs-quote    client quote on the client's tint
+/* studio baagh — case study layouts. Use class="cs cs-dark" on <body>.
+   Pages are generated: edit studio/_build/content/<project>.json, then run
+   studio/_build/build.py. See every layout at studio/_build/ on localhost.
 
    Two distances only: --beat between scenes, --step from text to its image.
    Each image appears once. Motion lives in case.js. */
@@ -377,6 +366,10 @@
   margin: var(--step) 0 0;
 }
 
+.cs-now.is-two dl {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .cs-now dl > div {
   display: flex;
   flex-direction: column-reverse;
@@ -407,6 +400,10 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--gap);
+}
+
+.cs-pair.is-after-text {
+  margin-top: var(--step);
 }
 
 .cs .cs-pair figure > :is(img, video) {
@@ -546,7 +543,8 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .cs-now dl {
+  .cs-now dl,
+  .cs-now.is-two dl {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -631,7 +629,7 @@
   background: var(--brand-panel);
 }
 
-.cs .cs-panel > img {
+.cs .cs-panel > :is(img, video) {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -850,6 +848,384 @@
   background: var(--text-strong);
 }
 
+/* ---------- Heading above a layout ---------- */
+
+.cs-head {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px var(--col);
+  align-items: end;
+}
+
+.cs-head .cs-h2:only-child {
+  grid-column: 1 / -1;
+  max-width: 16em;
+}
+
+.cs-h2 em {
+  color: var(--accent);
+}
+
+.cs-turn-text {
+  max-width: 38em;
+  margin: 28px auto 0;
+  text-align: center;
+}
+
+.cs-slider-text {
+  max-width: 38em;
+  margin-top: 12px;
+}
+
+/* ---------- Split: text beside an image that runs off the window ---------- */
+
+.cs-split {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: 40px var(--col);
+  align-items: center;
+}
+
+.cs-split-text .cs-text {
+  margin-top: 24px;
+}
+
+.cs-split figure {
+  position: relative;
+  overflow: hidden;
+  height: min(46vw, 78svh);
+  min-height: 420px;
+  margin-right: calc(var(--side) * -1);
+  border-radius: var(--radius) 0 0 var(--radius);
+  background: var(--brand-panel);
+}
+
+.cs .cs-split figure > :is(img, video) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  background: none;
+}
+
+.cs .cs-split .is-whole > img {
+  object-fit: contain;
+}
+
+/* A flat screen sits in from the corner and runs off the far edges */
+.cs .cs-split .is-screen > img {
+  position: absolute;
+  top: 13%;
+  left: 9%;
+  width: auto;
+  max-width: none;
+  height: 100%;
+  object-position: 0 0;
+  border-radius: 12px 0 0 0;
+  box-shadow: 0 32px 80px -16px rgb(0 0 0 / 0.45);
+}
+
+@media (min-width: 901px) {
+  .cs-split.is-flipped { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); }
+  .cs-split.is-flipped .cs-split-text { order: 2; }
+
+  .cs-split.is-flipped figure {
+    margin: 0 0 0 calc(var(--side) * -1);
+    border-radius: 0 var(--radius) var(--radius) 0;
+  }
+}
+
+/* ---------- Full width ---------- */
+
+.cs .cs-bleed {
+  margin-top: var(--step);
+}
+
+.cs .cs-bleed > :is(img, video) {
+  width: 100%;
+  height: 92svh;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+/* ---------- Board: cards or phones together on the client's colour ---------- */
+
+.cs-board {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 460px));
+  gap: clamp(16px, 2.4vw, 36px);
+  align-items: center;
+  justify-content: center;
+  margin-top: var(--step);
+  padding: clamp(32px, 6vw, 88px) clamp(20px, 5vw, 72px);
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--brand-panel);
+}
+
+.cs .cs-board img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+.cs-board:is(.is-phones, .is-mixed) {
+  grid-template-columns: repeat(3, minmax(0, 320px));
+}
+
+/* Phones run off the foot of the board */
+.cs-board.is-phones {
+  align-items: start;
+  height: clamp(420px, 52vw, 720px);
+}
+
+.cs-board.is-phones img:nth-child(2) { margin-top: 72px; }
+
+.cs .cs-board.is-phones img,
+.cs .cs-board.is-mixed img:first-child {
+  border: 8px solid #050505;
+  border-radius: 40px;
+}
+
+.cs-board.is-mixed {
+  grid-template-rows: auto auto;
+  grid-template-columns: repeat(2, minmax(0, 340px));
+}
+
+.cs-board.is-mixed img:first-child {
+  grid-row: 1 / 3;
+}
+
+/* ---------- Trio: three columns, stepping down ---------- */
+
+.cs-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px var(--gap);
+  align-items: start;
+  margin-top: var(--step);
+}
+
+.cs-trio figure:nth-child(2) { margin-top: clamp(32px, 5vw, 72px); }
+.cs-trio figure:nth-child(3) { margin-top: clamp(64px, 10vw, 144px); }
+
+.cs .cs-trio figure > :is(img, video) {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.cs .cs-trio.is-square figure > :is(img, video) { aspect-ratio: 1; }
+
+/* ---------- Mosaic: an uneven grid ---------- */
+
+.cs-mosaic {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-auto-rows: clamp(240px, 27vw, 400px);
+  gap: var(--gap);
+  margin-top: var(--step);
+}
+
+.cs-mosaic figure {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  grid-column: span 5;
+}
+
+.cs-mosaic.is-3 figure:first-child { grid-column: span 7; grid-row: span 2; }
+.cs-mosaic.is-4 figure:is(:nth-child(1), :nth-child(4)) { grid-column: span 7; }
+
+.cs .cs-mosaic figure > :is(img, video) {
+  flex: 1;
+  width: 100%;
+  height: 0;
+  min-height: 0;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.cs :is(.cs-trio, .cs-mosaic) figcaption {
+  font-size: 16px;
+  color: var(--text-soft);
+}
+
+/* ---------- Switcher: choose a caption, see its image ---------- */
+
+.cs-switcher {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: 40px var(--col);
+}
+
+.cs-switcher-side {
+  display: flex;
+  flex-direction: column;
+}
+
+.cs-switcher-side .cs-text { margin-top: 24px; }
+
+.cs-tabs {
+  margin-top: auto;
+  padding-top: 40px;
+}
+
+.cs-tabs button {
+  display: block;
+  width: 100%;
+  padding: 20px 0;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  background: none;
+  font: inherit;
+  font-size: clamp(18px, 1.5vw, 21px);
+  line-height: 1.35;
+  text-align: left;
+  color: var(--faint);
+  cursor: pointer;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.cs-tabs button:hover { color: var(--text-strong); }
+
+.cs-tabs button.is-on {
+  border-color: var(--accent);
+  color: var(--text-strong);
+}
+
+.cs-tabs button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.cs-stage {
+  position: relative;
+  overflow: hidden;
+  height: min(50vw, 76svh);
+  min-height: 440px;
+  border-radius: var(--radius);
+  background: var(--brand-panel);
+}
+
+.cs-stage figure {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease, visibility 0s 0.5s;
+}
+
+.cs-stage figure.is-on {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.5s ease;
+}
+
+.cs .cs-stage figure > :is(img, video) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+/* ---------- Stack: cards that pile up, captions still showing ---------- */
+
+.cs-stack {
+  --tab: 84px;
+  display: grid;
+  gap: var(--gap);
+  margin-top: var(--step);
+}
+
+.cs-stack figure {
+  position: sticky;
+  top: calc(var(--header-h) + 16px + var(--i) * var(--tab));
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  height: calc(100svh - var(--header-h) - 48px - (var(--n) - 1) * var(--tab));
+  min-height: 420px;
+  max-height: 760px;
+  overflow: hidden;
+  border: 1px solid #33322f;
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+/* The caption sits at the top, so it still shows once the next card lands */
+.cs .cs-stack figcaption {
+  display: flex;
+  gap: 20px;
+  align-items: baseline;
+  margin: 0;
+  padding: 16px 28px;
+  font-size: clamp(20px, 1.7vw, 24px);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--text-strong);
+}
+
+.cs-stack figcaption span {
+  font-size: 15px;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+
+.cs .cs-stack figure > :is(img, video) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+/* ---------- Numbers as a list, quote centred ---------- */
+
+.cs-now.is-list .cs-hook { text-align: left; }
+
+.cs-now.is-list dl {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+
+.cs-now.is-list dl > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px var(--col);
+  align-items: center;
+  padding: clamp(24px, 3vw, 44px) 0;
+  text-align: left;
+}
+
+.cs-now.is-list dl > div:last-child { border-bottom: 1px solid var(--rule); }
+.cs-now.is-list dd { order: -1; }
+
+.cs-now.is-list dt {
+  max-width: 22em;
+  margin: 0;
+  font-size: clamp(18px, 1.7vw, 24px);
+}
+
+.cs-quote.is-centre { text-align: center; }
+
+.cs .cs-quote.is-centre .cs-tiger {
+  position: static;
+  display: block;
+  width: 72px;
+  margin: 0 auto 40px;
+  translate: none;
+  opacity: 1;
+}
+
+.cs-quote.is-centre blockquote {
+  max-width: 21em;
+  margin: 0 auto;
+  font-size: clamp(28px, 3.7vw, 54px);
+  text-wrap: balance;
+}
+
 /* ---------- More work ---------- */
 
 .cs-more {
@@ -935,8 +1311,20 @@
     aspect-ratio: 4 / 3;
   }
 
+  .cs .cs-panel.is-whole {
+    aspect-ratio: 3 / 2;
+  }
+
   .cs .is-tilt > img {
     width: 170%;
+  }
+
+  .cs .cs-panel.is-landscape {
+    aspect-ratio: 1;
+  }
+
+  .cs .is-landscape > img {
+    width: 210%;
   }
 
   .cs-wall {
@@ -978,4 +1366,83 @@
   .cs-more-grid {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+@media (max-width: 900px) {
+  .cs-head,
+  .cs-split,
+  .cs-switcher {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cs-split figure {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+    margin-right: 0;
+    border-radius: var(--radius);
+  }
+
+  .cs-split figure.is-whole { aspect-ratio: 3 / 2; }
+
+  .cs .cs-bleed > :is(img, video) {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .cs-stage {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+    order: -1;
+  }
+
+  .cs-switcher { display: flex; flex-direction: column; }
+  .cs-switcher-side { display: contents; }
+  .cs-switcher-side .cs-h2 { order: -3; }
+  .cs-switcher-side .cs-text { order: -2; margin: 0; }
+  .cs-tabs { margin: 0; padding: 0; }
+  .cs-tabs button { padding: 16px 0; }
+
+  .cs-stack figure {
+    grid-template: var(--tab) minmax(0, 1fr) / minmax(0, 1fr);
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .cs-trio,
+  .cs-mosaic {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .cs-trio figure:nth-child(n) { margin-top: 0; }
+  .cs .cs-trio figure > :is(img, video) { aspect-ratio: 1; }
+
+  .cs .cs-mosaic figure > :is(img, video) {
+    flex: none;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .cs-board { gap: 12px; padding: 24px 16px; }
+  .cs-board.is-cards { grid-template-columns: minmax(0, 1fr); }
+  .cs-board.is-phones { grid-template-columns: repeat(2, minmax(0, 1fr)); height: 400px; }
+  .cs-board.is-phones img:nth-child(3) { display: none; }
+
+  .cs .cs-board.is-phones img,
+  .cs .cs-board.is-mixed img:first-child {
+    border-width: 5px;
+    border-radius: 24px;
+  }
+
+  .cs-stack { --tab: 56px; }
+  .cs .cs-stack figcaption { gap: 12px; padding: 14px 16px; font-size: 17px; }
+
+  .cs-now.is-list dl > div { grid-template-columns: minmax(0, 1fr); }
 }

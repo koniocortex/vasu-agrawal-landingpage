@@ -1,0 +1,660 @@
+/* studio baagh — homepage. Loads after styles.css and studio.css.
+
+   Black, off-white and one orange, on one 12-column grid. The hero is the only
+   giant moment (--huge). Section titles share one calmer size (--title), names
+   and leads another (--lead), and running text is 17px. The serif italic marks one phrase at a time. */
+
+.home {
+  --max: 1840px;
+  --page: min(100vw, var(--max));
+  --gutter: clamp(16px, 2.8vw, 48px);
+  --gap: clamp(12px, 1.7vw, 28px);
+  --huge: calc(var(--page) * 0.095);
+  --title: clamp(34px, 4.2vw, 72px);
+  --lead: clamp(24px, 2.2vw, 38px);
+  --beat: clamp(104px, 13vw, 220px);
+  --serif: "Instrument Serif", Georgia, serif;
+  overflow-x: clip;
+}
+
+.home .site-header {
+  border-color: transparent;
+}
+
+.home em {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.h-line {
+  font-size: var(--huge);
+  line-height: 0.86;
+  font-weight: 400;
+  letter-spacing: -0.06em;
+  color: var(--text-strong);
+}
+
+/* The serif runs small beside Geist, so it is set larger */
+.h-line em {
+  font-size: 1.14em;
+  line-height: 0;
+  letter-spacing: -0.045em;
+  color: var(--accent);
+}
+
+/* Content stops at 1440px. The header, hero and work tiles run wider (--max). */
+.home :is(.h-name, .h-quote, .h-services, .h-contact, .watermark) {
+  max-width: calc(1440px + var(--gutter) * 2);
+}
+
+.h-title {
+  font-size: var(--title);
+  line-height: 1.05;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  color: var(--text-strong);
+}
+
+.h-title em,
+.h-contact em {
+  font-size: 1.1em;
+  line-height: 0;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+}
+
+/* ---------- Hero ---------- */
+
+.h-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) calc(var(--page) * 0.42);
+  gap: var(--gap);
+  height: 100svh;
+  min-height: 560px;
+  padding-top: calc(var(--header-h) + 12px);
+  padding-bottom: var(--gutter);
+}
+
+.h-hero-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.h-line {
+  position: relative;
+  z-index: 1;
+  font-size: min(var(--huge), 20svh);
+  margin-left: -0.05em;
+}
+
+/* Each line rises out of its own mask. The padding leaves room for descenders */
+.ln {
+  display: block;
+  white-space: nowrap;
+  overflow: clip;
+  margin-block: -0.12em;
+  padding-block: 0.12em 0.2em;
+  margin-bottom: -0.2em;
+}
+
+.ln > span {
+  display: inline-block;
+  animation: h-rise 1.1s cubic-bezier(0.16, 0.8, 0.12, 1) both;
+}
+
+.ln:nth-child(2) > span { animation-delay: 0.08s; }
+.ln:nth-child(3) > span { animation-delay: 0.16s; }
+.ln:nth-child(4) > span { animation-delay: 0.24s; }
+
+@keyframes h-rise {
+  from { transform: translateY(115%); }
+}
+
+/* Indents land on the grid's columns */
+.is-in-3 { margin-left: 1.05em; }
+
+.h-montage {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.h-montage video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.h-hero-note {
+  max-width: 21em;
+  padding-top: 12px;
+  font-size: 17px;
+  line-height: 1.45;
+  text-wrap: pretty;
+  color: var(--text-soft);
+}
+
+/* ---------- The name: two text sizes only, --lead and 17px ---------- */
+
+.h-name {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gap);
+  padding-top: var(--beat);
+  scroll-margin-top: 0;
+}
+
+.h-def {
+  grid-column: 1 / 5;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.h-hindi {
+  margin-bottom: 10px;
+  font-family: "Anek Devanagari", "Kohinoor Devanagari", "Noto Sans Devanagari", sans-serif;
+  font-size: calc(var(--lead) * 1.12); /* reads level with the lead */
+  line-height: calc(var(--lead) * 1.25);
+  color: var(--accent);
+}
+
+.h-about {
+  grid-column: 5 / -1;
+}
+
+.h-lead {
+  max-width: 30em;
+  font-size: var(--lead);
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  text-wrap: pretty;
+  color: var(--text-strong);
+}
+
+.h-cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px calc(var(--gap) * 2);
+  margin-top: clamp(24px, 2.4vw, 40px);
+}
+
+.h-cols p {
+  font-size: 17px;
+  line-height: 1.5;
+  text-wrap: pretty;
+  color: var(--text-soft);
+}
+
+.h-cols a {
+  color: var(--text-strong);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 4px;
+}
+
+.h-cols a:hover { color: var(--accent); }
+
+/* ---------- Work ---------- */
+
+.h-work {
+  padding-top: var(--beat);
+}
+
+/* Two columns, the second starting lower */
+.h-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(48px, 4.6vw, 80px) var(--gap);
+  margin-top: clamp(36px, 3.6vw, 60px);
+}
+
+.h-col {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(48px, 4.6vw, 80px);
+}
+
+.h-col:nth-child(2) { margin-top: clamp(64px, 8vw, 140px); }
+
+.h-tile {
+  display: block;
+  color: var(--text-strong);
+}
+
+.h-pic {
+  display: block;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.h-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: scale 1.1s cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+
+.h-tile-name,
+.h-tile-line {
+  display: block;
+}
+
+.h-tile-name {
+  margin-top: 18px;
+  font-size: clamp(24px, 2vw, 34px);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  transition: color 0.25s ease;
+}
+
+.h-tile-line {
+  max-width: 24em;
+  margin-top: 6px;
+  font-size: 17px;
+  line-height: 1.4;
+  text-wrap: pretty;
+  color: var(--muted);
+}
+
+.h-tile:hover .h-pic img { scale: 1.03; }
+.h-tile:hover .h-tile-name { color: var(--accent); }
+
+.h-tile:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 6px;
+}
+
+.h-tile .h-pic { aspect-ratio: 5 / 4; }
+
+/* ---------- Quote ---------- */
+
+.h-quote {
+  padding-top: var(--beat);
+}
+
+.h-quote blockquote {
+  margin: 0;
+  max-width: 23em;
+  font-size: clamp(28px, 4.2vw, 72px);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  text-wrap: pretty;
+  color: var(--text-strong);
+}
+
+.h-quote em {
+  letter-spacing: -0.03em;
+  color: var(--accent);
+}
+
+/* Unlit words. home.js adds .is-lit as they scroll up */
+.h-quote .wd {
+  opacity: 0.17;
+  transition: opacity 0.35s ease;
+}
+
+.h-quote .wd.is-lit { opacity: 1; }
+
+.h-quote p {
+  margin-top: clamp(24px, 2.6vw, 40px);
+  font-size: 17px;
+  color: var(--muted);
+}
+
+/* ---------- Services: full-width rows, with a clip beside the cursor ---------- */
+
+.h-services {
+  --clip: clamp(280px, min(31vw, 58svh), 520px); /* beside the cursor */
+  --dock: clamp(220px, 23vw, 360px);  /* inside an open row */
+  padding-top: var(--beat);
+}
+
+.h-eyebrow {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--accent);
+}
+
+.h-services > ul { margin-top: clamp(20px, 2vw, 32px); }
+
+.h-services > ul > li {
+  position: relative;
+  border-top: 1px solid #3a3936;
+}
+
+.h-services > ul > li:last-child { border-bottom: 1px solid #3a3936; }
+
+.h-services h3 {
+  margin: 0;
+  font: inherit;
+}
+
+.h-services h3 button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  padding: clamp(20px, 2vw, 34px) 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: clamp(36px, 4.2vw, 66px);
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+  text-align: left;
+  text-transform: lowercase;
+  color: #8f8b84;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.h-services .is-on h3 button,
+.h-services h3 button[aria-expanded="true"] { color: var(--text-strong); }
+
+.h-services h3 button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Plus that turns into a minus */
+.h-plus {
+  position: relative;
+  flex: none;
+  width: clamp(20px, 1.8vw, 28px);
+  aspect-ratio: 1;
+}
+
+.h-plus::before,
+.h-plus::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  margin-top: -1px;
+  background: currentColor;
+  transition: rotate 0.45s cubic-bezier(0.2, 0.7, 0.1, 1), background 0.3s ease;
+}
+
+.is-on .h-plus::before,
+.is-on .h-plus::after,
+[aria-expanded="true"] .h-plus::before,
+[aria-expanded="true"] .h-plus::after { background: var(--accent); }
+
+.h-plus::after { rotate: 90deg; }
+[aria-expanded="true"] .h-plus::after { rotate: 0deg; }
+
+.h-open {
+  display: grid;
+  grid-template-rows: 0fr;
+  width: 58%;
+  opacity: 0;
+  visibility: hidden;
+  transition: grid-template-rows 0.5s cubic-bezier(0.2, 0.7, 0.1, 1), opacity 0.2s ease, visibility 0s 0.5s;
+}
+
+li:has([aria-expanded="true"]) .h-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  transition: grid-template-rows 0.5s cubic-bezier(0.2, 0.7, 0.1, 1), opacity 0.45s ease 0.12s;
+}
+
+.h-open > div {
+  min-height: 0;
+  overflow: hidden;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.h-open p {
+  max-width: 30em;
+  text-wrap: pretty;
+  color: var(--text-strong);
+}
+
+/* What it includes, as one running line */
+.h-list {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 34em;
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+.h-list li:not(:last-child)::after {
+  content: ",";
+  margin-right: 0.35em;
+}
+
+.h-see {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--accent);
+}
+
+.h-see:hover { color: var(--text-strong); }
+
+/* Leaves room for the docked clip */
+.h-open > div::after {
+  content: "";
+  display: block;
+  height: 40px;
+}
+
+li:has([aria-expanded="true"]) .h-open > div { min-height: calc(var(--dock) + 40px); }
+
+
+/* Follows the cursor: --x and --y are set in home.js */
+.h-clip {
+  position: fixed;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  width: var(--clip);
+  aspect-ratio: 1;
+  object-fit: cover;
+  translate: var(--x, 0) var(--y, 0);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.is-on .h-clip {
+  opacity: 1;
+  transition: opacity 0.25s ease;
+}
+
+/* Once open, it settles into the row so the text stays readable */
+li:has([aria-expanded="true"]) .h-clip {
+  position: absolute;
+  z-index: 0;
+  top: auto;
+  right: 0;
+  bottom: 40px;
+  left: auto;
+  width: var(--dock);
+  translate: none;
+  opacity: 1;
+  animation: dock 0.7s ease;
+}
+
+@keyframes dock { 0%, 45% { opacity: 0; } }
+
+/* ---------- Contact ---------- */
+
+.h-contact {
+  padding-top: var(--beat);
+  padding-bottom: 56px;
+}
+
+.h-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 56px var(--gap);
+}
+
+.h-direct {
+  margin-top: 28px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.h-direct a { color: var(--accent); }
+.h-direct a:hover { color: var(--text-strong); }
+
+.h-copy {
+  margin-left: 8px;
+  padding: 4px 12px;
+  border: 1px solid #55524c;
+  border-radius: 999px;
+  background: none;
+  font: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--text-soft);
+  cursor: pointer;
+}
+
+.h-copy:hover { border-color: var(--accent); color: var(--accent); }
+
+.h-field { margin-bottom: 32px; }
+
+.h-field label {
+  display: block;
+  font-size: 17px;
+  color: var(--muted);
+}
+
+.h-field :is(input, textarea) {
+  display: block;
+  width: 100%;
+  padding: 10px 0 14px;
+  border: 0;
+  border-bottom: 1px solid #6f6c66;
+  border-radius: 0;
+  background: none;
+  font: inherit;
+  font-size: var(--lead);
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--text-strong);
+  resize: none;
+  field-sizing: content;
+  transition: border-color 0.2s ease;
+}
+
+.h-field :is(input, textarea):focus {
+  outline: 0;
+  border-color: var(--accent);
+  box-shadow: 0 1px 0 var(--accent);
+}
+
+.h-field [aria-invalid="true"] { border-color: #ff8f70; }
+
+.h-err {
+  margin-top: 8px;
+  font-size: 15px;
+  color: #ff8f70;
+}
+
+.h-send {
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  font: inherit;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #141414;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.h-send:hover { background: var(--text-strong); }
+.h-send:disabled { opacity: 0.6; cursor: default; }
+
+:is(.h-send, .h-copy):focus-visible {
+  outline: 2px solid var(--text-strong);
+  outline-offset: 3px;
+}
+
+.h-status {
+  margin-top: 16px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+/* ---------- Rise on enter ---------- */
+
+.has-motion .h-tile .h-pic {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 1.2s cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+
+.has-motion .h-tile.is-seen .h-pic { clip-path: inset(0); }
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 900px) {
+  .home { --huge: clamp(56px, 17.6vw, 140px); }
+
+  .h-hero {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 100svh;
+    gap: 28px;
+  }
+
+  .h-hero-text { display: contents; }
+  .h-line { order: 1; font-size: var(--huge); }
+  .h-montage { order: 0; flex: 1; min-height: 40svh; }
+  .h-hero-note { order: 2; padding: 0; }
+
+  .h-def,
+  .h-about { grid-column: 1 / -1; }
+  .h-about { margin-top: 32px; }
+
+  .h-contact-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .h-grid { display: flex; flex-direction: column; }
+  .h-col { display: contents; }
+  .h-tile { order: 1; }
+  .t-1 { order: 0; }
+  .t-2, .t-3 { order: 0; }
+  .h-cols { grid-template-columns: minmax(0, 1fr); }
+  .h-open { width: 100%; }
+  li:has([aria-expanded="true"]) .h-open > div { min-height: 0; }
+  .h-open > div::after { height: 24px; }
+
+  /* No hover here: the clip sits under the open detail */
+  .h-clip { display: none; }
+  li:has([aria-expanded="true"]) .h-clip {
+    display: block;
+    position: static;
+    width: 100%;
+    margin-bottom: 32px;
+  }
+  .home .s-nav-left { gap: 16px; }
+  .home .nav-links { gap: 12px; font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ln > span { animation: none; }
+  .h-pic img, .h-open, .h-plus::after { transition: none !important; }
+}

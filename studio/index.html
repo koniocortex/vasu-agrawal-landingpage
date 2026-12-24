@@ -8,16 +8,17 @@
   <link rel="icon" href="../assets/tiger-mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400&display=swap&text=%E0%A4%AC%E0%A4%BE%E0%A4%98" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="studio.css">
-  <script src="../script.js" defer></script>
-  <script src="studio.js" defer></script>
+  <link rel="stylesheet" href="home.css">
+  <script src="home.js" defer></script>
 </head>
-<body id="top" class="studio">
+<body id="top" class="studio home">
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header" data-reveal="#work">
+  <header class="site-header">
     <nav class="nav wrap" aria-label="Main">
       <div class="s-nav-left">
         <a class="s-logo" href="#top" aria-label="studio baagh home"><img src="../assets/baagh-logo.svg" alt="baagh" width="110" height="30"></a>
@@ -25,7 +26,6 @@
           <a href="#about">About</a>
           <a href="#work">Work</a>
           <a href="#services">Services</a>
-          <a href="#contact">Contact</a>
         </div>
       </div>
       <a class="nav-cta" href="#contact">Contact us<span class="arrow" aria-hidden="true">→</span></a>
@@ -34,128 +34,124 @@
 
   <main id="main">
 
-    <!-- Hero: line left, montage right -->
-    <section class="s-hero wrap">
-      <div class="s-hero-text">
-        <h1 class="s-hero-title">Where great design <em>roars</em> with purpose</h1>
+    <!-- Hero: the line fills the window, the montage sits in its gap -->
+    <section class="h-hero wrap">
+      <div class="h-hero-text">
+      <p class="h-hero-note">A design-led partner for founders and product teams, across strategy and execution.</p>
+      <h1 class="h-line" aria-label="Where great design roars with purpose">
+        <span class="ln" aria-hidden="true"><span>Where great</span></span>
+        <span class="ln" aria-hidden="true"><span>design</span></span>
+        <span class="ln is-in-3" aria-hidden="true"><span><em>roars</em> with</span></span>
+        <span class="ln" aria-hidden="true"><span>purpose</span></span>
+      </h1>
       </div>
-      <div class="s-hero-media">
-        <video src="assets/montage.mp4" poster="assets/montage.jpg" autoplay muted loop playsinline aria-label="A montage of studio baagh projects"></video>
-      </div>
-    </section>
-
-    <!-- Intro -->
-    <section id="about" class="s-intro wrap">
-      <p class="s-eyebrow"><span lang="hi">बाघ</span> · baagh /bɑːɡʱ/ · <em>noun</em>, Hindi for tiger</p>
-      <div class="s-intro-copy">
-        <p>Hi, we’re <strong>studio baagh</strong>, a design-led partner that adapts as teams grow. We move between strategy and execution as needs change, working at the intersection of emotional creativity, AI and real-world constraints.</p>
-        <p>We’re design veterans, behavioural experts and tech innovators, with experience at <strong>frog</strong>, <strong>GreyOrange</strong> and <strong>AKQA</strong>. From the first click to the final unboxing, we craft integrated solutions that create impact without compromise.</p>
-        <p>We’ve been <a href="#bharatsure">Bharatsure’s</a> design partner for over four years, designed the triage behind <a href="#lesen-ai">Lesen.AI</a>, and shipped for <a href="#coursera">Coursera’s</a> global marketing team.</p>
-        <p>From healthcare to fintech, aerospace to wellness: take a look at some of our work.</p>
+      <div class="h-montage">
+        <video src="assets/montage-large.mp4" poster="assets/montage.jpg" autoplay muted loop playsinline aria-label="A montage of studio baagh projects"></video>
       </div>
     </section>
 
-    <!-- Work: bento tiles, name only; the title line shows on hover -->
-    <section id="work" class="s-work wrap">
-      <h2 class="s-work-title">Designing exceptions, not the rules</h2>
-      <div class="s-bento">
-        <a id="bharatsure" class="tile tile-a" href="bharatsure/">
-          <img src="assets/work/bharatsure.jpg" alt="" width="1280" height="800" loading="lazy">
-          <span class="tile-text">
-            <span class="tile-name">Bharatsure</span>
-            <span class="tile-line">Designing a full-stack insurance product that works for people, and teams</span>
-          </span>
-        </a>
-        <a id="lesen-ai" class="tile tile-b" href="https://www.baaghdesign.co/ai-powered-communication" target="_blank" rel="noopener">
-          <img src="assets/work/lesen-ai.jpg" alt="" width="1600" height="1067" loading="lazy">
-          <span class="tile-text">
-            <span class="tile-name">Lesen.AI</span>
-            <span class="tile-line">Designing for clarity in the chaos of communication</span>
-          </span>
-        </a>
-        <a id="holly-health" class="tile tile-c" href="holly-health/">
-          <img src="assets/work/holly-health.jpg" alt="" width="1280" height="800" loading="lazy">
-          <span class="tile-text">
-            <span class="tile-name">Holly Health</span>
-            <span class="tile-line">Changing preventive healthcare through digital health coaching</span>
-          </span>
-        </a>
-        <a id="coursera" class="tile tile-d" href="https://www.baaghdesign.co/coursera-global-marketing" target="_blank" rel="noopener">
-          <img src="assets/work/coursera.jpg" alt="" width="1600" height="1000" loading="lazy">
-          <span class="tile-text">
-            <span class="tile-name">Coursera</span>
-            <span class="tile-line">From landing pages to newsletters, designing for global marketing</span>
-          </span>
-        </a>
-        <a id="avistrat" class="tile tile-e" href="https://www.baaghdesign.co/empowering-aerospace-excellence" target="_blank" rel="noopener">
-          <img src="assets/work/avistrat.jpg" alt="" width="1600" height="1200" loading="lazy">
-          <span class="tile-text">
-            <span class="tile-name">Avistrat</span>
-            <span class="tile-line">Designing a digital presence for aerospace excellence</span>
-          </span>
-        </a>
+    <!-- The name -->
+    <section id="about" class="h-name wrap">
+      <div class="h-def">
+        <p class="h-hindi" lang="hi">बाघ</p>
+        <p>baagh /bɑːɡʱ/<br>noun, Hindi for tiger</p>
+      </div>
+      <div class="h-about">
+        <p class="h-lead">We’re a design-led partner that adapts as teams grow, working where emotional creativity, AI and real-world constraints meet.</p>
+        <div class="h-cols">
+          <p>We’re design veterans, behavioural experts and tech innovators, with experience at frog, GreyOrange and AKQA. From the first click to the final unboxing, we craft integrated solutions that create impact without compromise.</p>
+          <p>We’ve been <a href="bharatsure/">Bharatsure’s</a> design partner for over four years, designed the triage behind <a href="lesen-ai/">Lesen.AI</a>, and shipped for <a href="coursera/">Coursera’s</a> global marketing team.</p>
+        </div>
       </div>
     </section>
 
-    <!-- Interlude -->
-    <section class="s-quote wrap">
-      <img src="../assets/tiger-mark.svg" alt="" width="28" height="28">
-      <blockquote>“They didn’t just build a UI. Their strategic thinking gave our product vision, form, structure and velocity. We started calling them our ‘Chief Design Officers’ and honestly, it stuck for a reason.”</blockquote>
+    <!-- Work: one grid, five different positions on it -->
+    <section id="work" class="h-work">
+      <h2 class="h-title wrap">Designing <em>exceptions,</em> not the rules</h2>
+      <div class="h-grid wrap">
+        <div class="h-col">
+        <a class="h-tile t-1" href="bharatsure/">
+          <span class="h-pic"><img src="assets/cs/bharatsure/phones.webp" alt="" width="2200" height="1467" loading="lazy"></span>
+          <span class="h-tile-name">Bharatsure</span>
+          <span class="h-tile-line">Designing a full-stack insurance product that works for people, and teams</span>
+        </a>
+        <a class="h-tile t-4" href="coursera/">
+          <span class="h-pic"><img src="assets/cs/coursera/hero.jpg" alt="" width="1920" height="1200" loading="lazy"></span>
+          <span class="h-tile-name">Coursera</span>
+          <span class="h-tile-line">From landing pages to newsletters, designing for global marketing</span>
+        </a>
+      <a class="h-tile t-5" href="avistrat/">
+        <span class="h-pic"><img src="assets/cs/avistrat/hero.jpg" alt="" width="2400" height="1350" loading="lazy"></span>
+        <span class="h-tile-name">Avistrat</span>
+        <span class="h-tile-line">Designing a digital presence for aerospace excellence</span>
+      </a>
+        </div>
+        <div class="h-col">
+        <a class="h-tile t-2" href="lesen-ai/">
+          <span class="h-pic"><img src="assets/cs/lesen-ai/phone.jpg" alt="" width="1200" height="1200" loading="lazy"></span>
+          <span class="h-tile-name">Lesen.AI</span>
+          <span class="h-tile-line">Designing for clarity in the chaos of communication</span>
+        </a>
+        <a class="h-tile t-3" href="holly-health/">
+          <span class="h-pic"><img src="assets/work/holly-health.jpg" alt="" width="1280" height="800" loading="lazy"></span>
+          <span class="h-tile-name">Holly Health</span>
+          <span class="h-tile-line">Changing preventive healthcare through digital health coaching</span>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote: lights up word by word as it scrolls through -->
+    <section class="h-quote wrap">
+      <blockquote data-light>“They didn’t just build a UI. Their strategic thinking gave our product vision, form, structure and velocity. We started calling them our <em>‘Chief Design Officers’</em> and honestly, it stuck for a reason.”</blockquote>
       <p>Prithvesh Ashar, Founder &amp; CEO, 1Tap</p>
     </section>
 
-    <section id="services" class="sec wrap s-sec">
-      <h2 class="sec-label">Services</h2>
-      <div class="sec-body">
-        <ul class="s-services">
-          <li>
-            <button class="svc" type="button" aria-haspopup="dialog" aria-controls="svc-sheet">Experience design<span class="svc-plus" aria-hidden="true">+</span></button>
-            <div class="svc-detail" hidden>
-              <p class="svc-detail-name">Experience design</p>
-              <p>End-to-end journeys across every touchpoint, from research and service blueprints to the moments people remember.</p>
-              <ul><li>Research</li><li>Journey mapping</li><li>Service design</li><li>Prototyping</li></ul>
-            </div>
-          </li>
-          <li>
-            <button class="svc" type="button" aria-haspopup="dialog" aria-controls="svc-sheet">Product design<span class="svc-plus" aria-hidden="true">+</span></button>
-            <div class="svc-detail" hidden>
-              <p class="svc-detail-name">Product design</p>
-              <p>Zero-to-one concepts and mature products alike: the flows, interfaces and decisions that make them work.</p>
-              <ul><li>Product strategy</li><li>UX and UI</li><li>Design for AI</li><li>MVPs</li></ul>
-            </div>
-          </li>
-          <li>
-            <button class="svc" type="button" aria-haspopup="dialog" aria-controls="svc-sheet">Websites<span class="svc-plus" aria-hidden="true">+</span></button>
-            <div class="svc-detail" hidden>
-              <p class="svc-detail-name">Websites</p>
-              <p>Sites that explain clearly and convert, designed with intent and shipped lean with no-code and AI.</p>
-              <ul><li>Marketing sites</li><li>Landing pages</li><li>Framer and Webflow builds</li><li>Content structure</li></ul>
-            </div>
-          </li>
-          <li>
-            <button class="svc" type="button" aria-haspopup="dialog" aria-controls="svc-sheet">Design systems<span class="svc-plus" aria-hidden="true">+</span></button>
-            <div class="svc-detail" hidden>
-              <p class="svc-detail-name">Design systems</p>
-              <p>Tokens, components and documentation that keep teams fast and consistent as products grow.</p>
-              <ul><li>Foundations and tokens</li><li>Component libraries</li><li>Documentation</li><li>Governance</li></ul>
-            </div>
-          </li>
-          <li>
-            <button class="svc" type="button" aria-haspopup="dialog" aria-controls="svc-sheet">Usability<span class="svc-plus" aria-hidden="true">+</span></button>
-            <div class="svc-detail" hidden>
-              <p class="svc-detail-name">Usability</p>
-              <p>Testing and audits that show where people stumble, and what to fix first.</p>
-              <ul><li>Usability testing</li><li>Heuristic audits</li><li>Accessibility reviews</li><li>Analytics reviews</li></ul>
-            </div>
-          </li>
-        </ul>
-      </div>
+    <!-- Services: hover plays a clip, click opens the detail -->
+    <section id="services" class="h-services wrap">
+      <h2 class="h-eyebrow">What we do</h2>
+      <ul>
+        <li><h3><button type="button" aria-expanded="false" aria-controls="sv-1">Experience design<span class="h-plus" aria-hidden="true"></span></button></h3>
+          <div class="h-open" id="sv-1"><div><p>End-to-end journeys across every touchpoint, from research and service blueprints to the moments people remember.</p><ul class="h-list"><li>Research</li><li>Journey mapping</li><li>Service design</li><li>Prototyping</li></ul><a class="h-see" href="holly-health/">See it in Holly Health<span aria-hidden="true"> →</span></a></div></div>
+          <video class="h-clip" src="assets/services/experience.mp4" poster="assets/services/experience.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></li>
+        <li><h3><button type="button" aria-expanded="false" aria-controls="sv-2">Product design<span class="h-plus" aria-hidden="true"></span></button></h3>
+          <div class="h-open" id="sv-2"><div><p>Zero-to-one concepts and mature products alike: the flows, interfaces and decisions that make them work.</p><ul class="h-list"><li>Product strategy</li><li>UX and UI</li><li>Design for AI</li><li>MVPs</li></ul><a class="h-see" href="lesen-ai/">See it in Lesen.AI<span aria-hidden="true"> →</span></a></div></div>
+          <video class="h-clip" src="assets/services/product.mp4" poster="assets/services/product.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></li>
+        <li><h3><button type="button" aria-expanded="false" aria-controls="sv-3">Websites<span class="h-plus" aria-hidden="true"></span></button></h3>
+          <div class="h-open" id="sv-3"><div><p>Sites that explain clearly and convert, designed with intent and shipped lean with no-code and AI.</p><ul class="h-list"><li>Marketing sites</li><li>Landing pages</li><li>Framer and Webflow builds</li><li>Content structure</li></ul><a class="h-see" href="avistrat/">See it in Avistrat<span aria-hidden="true"> →</span></a></div></div>
+          <video class="h-clip" src="assets/services/websites.mp4" poster="assets/services/websites.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></li>
+        <li><h3><button type="button" aria-expanded="false" aria-controls="sv-4">Design systems<span class="h-plus" aria-hidden="true"></span></button></h3>
+          <div class="h-open" id="sv-4"><div><p>Tokens, components and documentation that keep teams fast and consistent as products grow.</p><ul class="h-list"><li>Foundations and tokens</li><li>Component libraries</li><li>Documentation</li><li>Governance</li></ul><a class="h-see" href="bharatsure/">See it in Bharatsure<span aria-hidden="true"> →</span></a></div></div>
+          <video class="h-clip" src="assets/services/systems.mp4" poster="assets/services/systems.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></li>
+        <li><h3><button type="button" aria-expanded="false" aria-controls="sv-5">Usability<span class="h-plus" aria-hidden="true"></span></button></h3>
+          <div class="h-open" id="sv-5"><div><p>Testing and audits that show where people stumble, and what to fix first.</p><ul class="h-list"><li>Usability testing</li><li>Heuristic audits</li><li>Accessibility reviews</li><li>Analytics reviews</li></ul></div></div>
+          <video class="h-clip" src="assets/services/usability.mp4" poster="assets/services/usability.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></li>
+      </ul>
     </section>
   </main>
 
-  <footer id="contact" class="s-footer wrap">
-    <h2 class="s-footer-title">Ready to roar into the future?</h2>
-    <a class="s-footer-mail" href="mailto:hello@koniocortex.com">hello@koniocortex.com →</a>
+  <footer id="contact" class="h-contact wrap">
+    <div class="h-contact-grid">
+      <div>
+        <h2 class="h-title">Ready to <em>roar</em><br>into the future?</h2>
+        <p class="h-direct">Tell us a little about it, or write to<br><a href="mailto:hello@koniocortex.com">hello@koniocortex.com</a> <button type="button" class="h-copy" data-copy="hello@koniocortex.com">Copy</button></p>
+      </div>
+      <!--
+        To receive messages directly, put a form service address in data-endpoint
+        (for example https://formspree.io/f/xxxx). While it is empty, Send opens
+        the visitor's email app with the message already written.
+      -->
+      <form class="h-form" data-endpoint="" data-to="hello@koniocortex.com" novalidate>
+        <div class="h-field"><label for="f-email">Your email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+          <p class="h-err" id="f-email-err" hidden>Please enter a valid email, like name@company.com</p></div>
+        <div class="h-field"><label for="f-msg">What are you working on?</label>
+          <textarea id="f-msg" name="message" rows="1" required aria-describedby="f-msg-err"></textarea>
+          <p class="h-err" id="f-msg-err" hidden>Please add a line or two about your project</p></div>
+        <button class="h-send" type="submit">Send<span aria-hidden="true"> →</span></button>
+        <p class="h-status" role="status"></p>
+      </form>
+    </div>
     <div class="s-footer-foot">
       <div class="foot-links">
         <a href="https://www.linkedin.com/company/studio-baagh" target="_blank" rel="noopener">LinkedIn</a>
@@ -168,12 +164,5 @@
   <div class="wrap watermark" aria-hidden="true">
     <img src="../assets/baagh-logo.svg" alt="" width="294" height="80">
   </div>
-
-  <!-- Service details: a floating card on hover, a sheet on touch -->
-  <div class="svc-float" aria-hidden="true"></div>
-  <dialog id="svc-sheet" class="svc-sheet" aria-label="Service details">
-    <button class="svc-close" type="button" aria-label="Close">×</button>
-    <div class="svc-sheet-body"></div>
-  </dialog>
 </body>
 </html>

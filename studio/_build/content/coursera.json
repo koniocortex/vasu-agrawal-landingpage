@@ -1,0 +1,141 @@
+{
+  "name": "Coursera",
+  "description": "A modular design toolkit that helps Coursera’s marketing team launch global campaigns faster.",
+  "colours": {
+    "brand-panel": "linear-gradient(150deg, #0a5fe0, #00307d)",
+    "tint": "#12284f"
+  },
+  "title": "From landing pages to newsletters, designing for <em>global marketing</em>",
+  "facts": [
+    [
+      "Services",
+      "Web, marketing and social media design"
+    ],
+    [
+      "Sector",
+      "Online learning"
+    ],
+    [
+      "Engagement",
+      "Ongoing"
+    ],
+    [
+      "Partners",
+      "thedesignproject, SeriesX Marketing"
+    ]
+  ],
+  "hero": {
+    "file": "hero.jpg",
+    "alt": "A Coursera for Business landing page on a desktop monitor, with a social post on a phone beside it"
+  },
+  "story": {
+    "title": "It all began with a need for speed.",
+    "left": [
+      "Coursera’s marketing team works at an extraordinary scale, launching global campaigns across landing pages, newsletters and social platforms to reach millions of learners. With campaigns moving so quickly, it was getting harder to stay consistent, fast and true to the brand.",
+      "They needed a high volume of work across many channels, without losing quality or clarity. Every piece had to feel like one brand, and follow the design system already in place."
+    ],
+    "right": [
+      "Together with thedesignproject and Coursera’s marketing team at SeriesX Marketing, we created a flexible, modular system built for exactly this kind of work. The work became an organised, agile process, aligned with Coursera’s brand and goals.",
+      "The partnership continues today. As the team’s preferred design partners, we help with design system guidance and new campaign assets, as fresh initiatives and formats come up."
+    ]
+  },
+  "scenes": [
+    {
+      "layout": "panel",
+      "kind": "screen",
+      "title": "Turning modules into momentum",
+      "text": [
+        "We designed a suite of reusable modules, from hero blocks to banners and course highlights. Swap the content and the layout still holds, so a new page starts from something that already works."
+      ],
+      "images": [
+        {
+          "file": "landing-pages.jpg",
+          "alt": "A board of landing pages, all assembled from the same modules"
+        }
+      ]
+    },
+    {
+      "layout": "trio",
+      "kind": "photo",
+      "title": "Extend the system, don’t <em>reinvent</em> it",
+      "text": [
+        "Coursera already had a strong design system. Our job was to work within its guardrails, and translate it into a toolkit for marketing.",
+        "Colour, type and components were adapted for campaigns, so the work could move quickly and still look like Coursera."
+      ],
+      "images": [
+        {
+          "file": "typography.jpg",
+          "alt": "The type structure, from headlines to body text, across five scales",
+          "caption": "One type scale, for every format"
+        },
+        {
+          "file": "colours.jpg",
+          "alt": "The colour library, with blues, neutrals and accent palettes",
+          "caption": "Coursera’s colours, ready for campaigns"
+        },
+        {
+          "file": "modules.jpg",
+          "alt": "Page modules: key takeaways, a report download and a webinar form",
+          "caption": "Page modules, made to be rearranged"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "kind": "photo",
+      "title": "Then the modules became <em>campaigns</em>",
+      "text": [],
+      "images": [
+        {
+          "file": "tablet.jpg",
+          "alt": "Hands holding a tablet that shows a Coursera landing page"
+        }
+      ]
+    },
+    {
+      "layout": "switcher",
+      "kind": "photo",
+      "title": "Many channels, one voice",
+      "text": [],
+      "images": [
+        {
+          "file": "social.jpg",
+          "alt": "A webinar post from a set of social media creatives",
+          "caption": "Social posts, made to scale"
+        },
+        {
+          "file": "reports.mp4",
+          "alt": "Pages from downloadable reports, moving between layouts",
+          "caption": "Downloadable reports, built from blocks"
+        },
+        {
+          "file": "laptop.jpg",
+          "alt": "A webinar page with speakers and a sign-up form, on a laptop",
+          "caption": "Responsive landing pages"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "layout": "list",
+    "title": "Today, it works at Coursera’s scale.",
+    "items": [
+      [
+        "168M",
+        "registered learners on Coursera, worldwide"
+      ],
+      [
+        "300+",
+        "universities and companies on Coursera, such as Stanford, Yale, Google and IBM"
+      ],
+      [
+        "98%",
+        "net retention among Coursera’s enterprise customers"
+      ]
+    ]
+  },
+  "more": [
+    "holly-health",
+    "lesen-ai"
+  ]
+}

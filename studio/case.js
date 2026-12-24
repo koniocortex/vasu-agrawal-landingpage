@@ -137,3 +137,16 @@ document.querySelectorAll(".cs-slider").forEach((row) => {
   track.addEventListener("pointerup", end);
   track.addEventListener("pointercancel", end);
 });
+
+// The switcher: choosing a caption shows its image.
+document.querySelectorAll(".cs-switcher").forEach((box) => {
+  const tabs = [...box.querySelectorAll(".cs-tabs button")];
+  const pics = [...box.querySelectorAll(".cs-stage figure")];
+  tabs.forEach((tab, i) => tab.addEventListener("click", () => {
+    tabs.forEach((t, k) => {
+      t.classList.toggle("is-on", k === i);
+      t.setAttribute("aria-pressed", k === i);
+      pics[k].classList.toggle("is-on", k === i);
+    });
+  }));
+});

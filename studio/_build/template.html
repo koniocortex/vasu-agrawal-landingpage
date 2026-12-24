@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{name}} — studio baagh</title>
+  <meta name="description" content="{{description}}">
+  <link rel="icon" href="../../assets/tiger-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../studio.css">
+  <link rel="stylesheet" href="../case.css">
+  {{preview}}<script src="../case.js" defer></script>
+</head>
+<body id="top" class="cs cs-dark" style="{{colours}}">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main">
+      <div class="s-nav-left">
+        <a class="s-logo" href="../" aria-label="studio baagh home"><img src="../../assets/baagh-logo.svg" alt="baagh" width="110" height="30"></a>
+        <div class="nav-links">
+          <a href="../#about">About</a>
+          <a href="../#work">Work</a>
+          <a href="../#services">Services</a>
+        </div>
+      </div>
+      <a class="nav-cta" href="#contact">Contact us<span class="arrow" aria-hidden="true">→</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- Opening -->
+    <section class="cs-open wrap">
+      <div class="cs-open-top">
+        <a class="cs-back" href="../#work">← All work</a>
+        <p class="cs-client">{{name}} <span>Case study</span></p>
+      </div>
+      <h1 class="cs-title" data-split>{{title}}</h1>
+      <dl class="cs-meta" data-rise>{{facts}}</dl>
+    </section>
+
+    <!-- Hero: grows from the column to full bleed -->
+    <figure class="cs-expand" data-expand>
+      <div class="cs-expand-frame">
+        {{hero}}
+      </div>
+    </figure>
+
+{{body}}
+  </main>
+
+  <div class="cs-dark">
+    <footer id="contact" class="s-footer wrap">
+      <h2 class="s-footer-title">Ready to roar into the future?</h2>
+      <a class="s-footer-mail" href="mailto:hello@koniocortex.com">hello@koniocortex.com →</a>
+      <div class="s-footer-foot">
+        <div class="foot-links">
+          <a href="https://www.linkedin.com/company/studio-baagh" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="../../">Vasu Agrawal</a>
+        </div>
+        <span>© 2026 Koniocortex</span>
+      </div>
+    </footer>
+
+    <div class="wrap watermark" aria-hidden="true">
+      <img src="../../assets/baagh-logo.svg" alt="" width="294" height="80">
+    </div>
+  </div>
+</body>
+</html>

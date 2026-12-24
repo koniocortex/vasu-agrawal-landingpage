@@ -1,0 +1,143 @@
+{
+  "name": "Lesen.AI",
+  "description": "An AI product that helps busy leaders act on the messages that matter.",
+  "colours": {
+    "brand-panel": "linear-gradient(150deg, #3340b8, #1a2070)",
+    "tint": "#20264f"
+  },
+  "title": "Designing for clarity in the <em>chaos</em> of communication",
+  "facts": [
+    [
+      "Services",
+      "Design for AI, UX and UI design, design systems"
+    ],
+    [
+      "Sector",
+      "AI, workplace communication"
+    ],
+    [
+      "Built for",
+      "Operations managers, product leads"
+    ],
+    [
+      "Platforms",
+      "Web, mobile"
+    ]
+  ],
+  "hero": {
+    "file": "hero.jpg",
+    "alt": "Hands on a laptop showing a Lesen.AI conversation summary beside the full thread"
+  },
+  "story": {
+    "title": "It all began with too many messages.",
+    "left": [
+      "Lesen.AI is for the people who make things happen: operations managers, product leads and decision-makers who face an endless stream of messages, updates and alerts. In places like manufacturing, one missed email or late escalation can mean lost revenue or a stopped production line.",
+      "Communication wasn’t the issue. Too much of it, spread across too many tools, was. So the question became: how can leaders act faster on what matters, without having to read everything?"
+    ],
+    "right": [
+      "We drove the full user experience, from the core flows to the polish of the interface. Working closely with the founders, product managers and engineers, we turned the classic design stages into a lean process that ran in sprints.",
+      "One idea guided us throughout: help people make better decisions, faster, with trust in AI and not fear of it. That meant less to take in, nothing hidden, and always a clear next step."
+    ]
+  },
+  "scenes": [
+    {
+      "layout": "split",
+      "kind": "screen",
+      "title": "As fast as the user’s urgency",
+      "text": [
+        "We set three goals: lighten the load of high-volume messages, give every decision its context without hopping between tools, and build an interface that keeps up with the person using it."
+      ],
+      "images": [
+        {
+          "file": "conversation.jpg",
+          "alt": "A Lesen.AI screen: a short summary of an incident on the left, the full conversation on the right"
+        }
+      ]
+    },
+    {
+      "layout": "board",
+      "kind": "cards",
+      "title": "Trust in AI, not <em>fear</em> of it",
+      "text": [
+        "Long threads become short summaries, with the full conversation one click away.",
+        "With Magic Prompt, people describe in their own words what deserves attention. The product adapts to how each team works, with very little rework."
+      ],
+      "images": [
+        {
+          "file": "card-prompt.webp",
+          "alt": "The Magic Prompt card, where a user describes which messages to surface"
+        },
+        {
+          "file": "card-trackers.webp",
+          "alt": "Workflow trackers listing escalations, requests and their deadlines"
+        },
+        {
+          "file": "card-summary.webp",
+          "alt": "A conversation summary in four short points"
+        },
+        {
+          "file": "card-reply.webp",
+          "alt": "A reply drafted by AI, ready to review and send"
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "kind": "photo",
+      "title": "Then the noise became a <em>signal</em>",
+      "text": [],
+      "images": [
+        {
+          "file": "dashboard.mp4",
+          "alt": "The Lesen.AI dashboard opening into a conversation, then drafting a reply"
+        }
+      ]
+    },
+    {
+      "layout": "stack",
+      "kind": "photo",
+      "title": "Wherever the message lands",
+      "text": [],
+      "images": [
+        {
+          "file": "channels.jpg",
+          "alt": "Email, WhatsApp and Slack messages around a tablet running Lesen.AI",
+          "caption": "Email, WhatsApp and Slack, in one place"
+        },
+        {
+          "file": "phone.jpg",
+          "alt": "An urgent issue summarised on a phone",
+          "caption": "The whole issue, at a glance"
+        },
+        {
+          "file": "tablet.jpg",
+          "alt": "The full conversation panel on a tablet",
+          "caption": "The full conversation, always at hand"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "layout": "columns",
+    "title": "Today, it’s time back.",
+    "items": [
+      [
+        "40%",
+        "less time spent reviewing communication, approximately"
+      ],
+      [
+        "3%",
+        "improvement in EBITDA for pilot clients, from resolving issues faster"
+      ]
+    ]
+  },
+  "quote": {
+    "layout": "left",
+    "text": "Our favourite piece of the puzzle was the smart UX behind Magic Prompt, a quiet power feature that put control <em>back in users’ hands.</em>",
+    "by": "Design Team, studio baagh"
+  },
+  "more": [
+    "bharatsure",
+    "avistrat"
+  ]
+}

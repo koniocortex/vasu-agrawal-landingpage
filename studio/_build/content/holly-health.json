@@ -1,0 +1,166 @@
+{
+  "name": "Holly Health",
+  "description": "A health coach in your pocket, built with a UK startup to bring preventive care to as many people as possible.",
+  "colours": {
+    "brand-panel": "linear-gradient(150deg, #f08a45, #d9541a)",
+    "tint": "#4a2d22",
+    "quote-tint": "#1f3d4a"
+  },
+  "title": "Changing preventive healthcare through <em>digital health coaching</em>",
+  "facts": [
+    [
+      "Services",
+      "Design thinking, UI design, UI kit"
+    ],
+    [
+      "Sector",
+      "Digital health, wellbeing"
+    ],
+    [
+      "Engagement",
+      "From inception, pre-seed"
+    ],
+    [
+      "Platform",
+      "Mobile app"
+    ]
+  ],
+  "hero": {
+    "file": "hero.jpg",
+    "alt": "A woman meditating on a sofa, beside a coaching chat and a guided meditation card"
+  },
+  "story": {
+    "title": "It all began before there was a product.",
+    "left": [
+      "Holly Health is a UK startup with a clear ambition: to get past the traditional hurdles of healthcare, and bring preventive care to as many people as possible. Its answer is Holly, a health coach that lives in an app.",
+      "We joined the founders at inception, while the company was still pre-seed. We led strategy, design thinking and product definition: working out what should be built, and why, and turning broad ambitions into focused product experiences."
+    ],
+    "right": [
+      "The early goals were clear. Build resilience and psychological health. Offer support that feels human. Help people reach their full potential, using only scientifically proven solutions.",
+      "Today, Holly guides people through sleep, stress, exercise and nutrition. Some arrive through the NHS and public health. Others come on their own, looking for personal guidance towards better habits."
+    ]
+  },
+  "scenes": [
+    {
+      "layout": "wall",
+      "kind": "wall",
+      "title": "Small habits, lasting wellbeing",
+      "text": [
+        "Before any screens, we ran research workshops to find out what mattered first. Our approach was to help people form small, consistent habits that gradually lead to long-term wellbeing."
+      ],
+      "images": [
+        {
+          "file": "reading-calendar.webp",
+          "alt": "An evening reading habit shown as a weekly calendar"
+        },
+        {
+          "file": "card-total.webp",
+          "alt": "A yoga habit shown as weekly hours"
+        },
+        {
+          "file": "card-completion.webp",
+          "alt": "A yoga habit shown as a trend line"
+        },
+        {
+          "file": "reading-total.webp",
+          "alt": "An evening reading habit shown as weekly hours"
+        },
+        {
+          "file": "card-calendar.webp",
+          "alt": "A yoga habit shown as a weekly calendar"
+        },
+        {
+          "file": "reading-completion.webp",
+          "alt": "An evening reading habit shown as a trend line"
+        }
+      ]
+    },
+    {
+      "layout": "pin",
+      "kind": "phones",
+      "title": "Then the coach moved into your <em>pocket</em>",
+      "text": [
+        "Holly checks in, listens, and suggests one small next step. When a challenge is complete, it celebrates with you.",
+        "Every feature was crafted to feel approachable, non-judgemental and grounded in behavioural science."
+      ],
+      "images": [
+        {
+          "file": "screen-chat.jpg",
+          "alt": "A chat in which Holly asks how the user is feeling"
+        },
+        {
+          "file": "screen-achievement.jpg",
+          "alt": "A trophy celebrating a completed challenge"
+        },
+        {
+          "file": "screen-today.jpg",
+          "alt": "The Today screen, listing daily habits"
+        }
+      ]
+    },
+    {
+      "layout": "mosaic",
+      "kind": "photo",
+      "title": "A closer look",
+      "text": [],
+      "images": [
+        {
+          "file": "progress.mp4",
+          "alt": "The Progress screen switching between calendar, total and completion views",
+          "caption": "One habit, three ways to see it"
+        },
+        {
+          "file": "habits.jpg",
+          "alt": "A woman reading, beside a checklist of daily habits",
+          "caption": "Everyday moments, ticked off"
+        },
+        {
+          "file": "board.jpg",
+          "alt": "A research board with customer cards, personas and journey maps",
+          "caption": "Research workshops gave the vision its structure"
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "kind": "photo",
+      "title": "Calm, warm, encouraging",
+      "text": [
+        "Orange to encourage, sky blue to calm, on a deep Yale ground. A UI kit kept every screen consistent as the product grew."
+      ],
+      "images": [
+        {
+          "file": "palette.jpg",
+          "alt": "Paper swatches in shades of orange and cream"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "layout": "list",
+    "title": "Today, it’s part of people’s days.",
+    "items": [
+      [
+        "79%",
+        "of users had adopted new habits after eight weeks"
+      ],
+      [
+        "30,000+",
+        "people supported"
+      ],
+      [
+        "200+",
+        "NHS partners"
+      ]
+    ]
+  },
+  "quote": {
+    "layout": "centre",
+    "text": "We’ve been getting so much value from our design sessions. It’s helped us bring clarity and direction to the product. The IA and UX work have been <em>superb foundations</em> for our engineering team.",
+    "by": "Grace Gimson, Founder, Holly Health"
+  },
+  "more": [
+    "bharatsure",
+    "coursera"
+  ]
+}

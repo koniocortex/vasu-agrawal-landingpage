@@ -1,0 +1,168 @@
+{
+  "name": "Avistrat",
+  "description": "A new website and brand materials for an aerospace engineering and training company.",
+  "colours": {
+    "brand-panel": "#053163",
+    "tint": "#0f2c55"
+  },
+  "title": "Designing a digital presence for aerospace <em>excellence</em>",
+  "facts": [
+    [
+      "Services",
+      "Website, visual language, print"
+    ],
+    [
+      "Sector",
+      "Aerospace engineering, education"
+    ],
+    [
+      "Timeline",
+      "6 weeks, kickoff to launch"
+    ],
+    [
+      "Partner",
+      "thedesignproject"
+    ]
+  ],
+  "hero": {
+    "file": "hero.jpg",
+    "alt": "The Avistrat website on a laptop by a window, showing its training domains"
+  },
+  "story": {
+    "title": "It all began with two kinds of visitor.",
+    "left": [
+      "Avistrat is where aerospace mastery meets education. It provides companies with industry-ready design engineers, and trains the next generation of them through its own programmes.",
+      "Its website served neither audience well. It was dated and wordy, looked out of step with such an advanced field, and sent students and businesses down the same path."
+    ],
+    "right": [
+      "With our partners at thedesignproject, we rethought the experience from the ground up. The aim was to project credibility, make the site simpler to use, and earn the trust of students and companies alike.",
+      "We designed for every screen from the start and built the site without code, which let us move quickly without giving up quality. Brochures and business cards followed, with the same precision in print."
+    ]
+  },
+  "scenes": [
+    {
+      "layout": "pair",
+      "kind": "photo",
+      "title": "Clear for takeoff",
+      "text": [
+        "The old homepage buried its message. The new one says it in four words, with clean lines, a strong hierarchy and plenty of room to breathe."
+      ],
+      "images": [
+        {
+          "file": "before.jpg",
+          "alt": "The old Avistrat homepage on a desktop monitor",
+          "caption": "Before",
+          "position": "52% 50%"
+        },
+        {
+          "file": "after.jpg",
+          "alt": "The new Avistrat homepage on the same monitor, with the headline Great engineers for aerospace",
+          "caption": "After",
+          "position": "52% 50%"
+        }
+      ]
+    },
+    {
+      "layout": "board",
+      "kind": "mixed",
+      "title": "Two audiences, one clear <em>path</em>",
+      "text": [
+        "Students want to know where a course could take them. Companies want engineers who are ready to work.",
+        "Focused sections speak to each of them in turn, on a site that is easy enough for students and confident enough for corporate teams."
+      ],
+      "images": [
+        {
+          "file": "screen-home.jpg",
+          "alt": "The Avistrat homepage on a phone"
+        },
+        {
+          "file": "card-students.webp",
+          "alt": "A card for students, listing skills, projects, mentorship and credentials"
+        },
+        {
+          "file": "card-companies.webp",
+          "alt": "A card for companies, listing professionals, tailored programmes and faster onboarding"
+        }
+      ]
+    },
+    {
+      "layout": "split",
+      "kind": "whole",
+      "title": "Drawn like an engineer",
+      "text": [
+        "Typography does much of the work. We chose typefaces for their geometric clarity and set them on high-contrast grids, to echo the discipline at the heart of Avistrat."
+      ],
+      "images": [
+        {
+          "file": "typography.jpg",
+          "alt": "The type scale, pairing Plus Jakarta Sans with Literata italic",
+          "position": "top"
+        }
+      ],
+      "flip": true
+    },
+    {
+      "layout": "statement",
+      "kind": "photo",
+      "title": "Then the site took <em>flight</em>",
+      "text": [],
+      "images": [
+        {
+          "file": "site.mp4",
+          "alt": "Scrolling through the new Avistrat homepage on a laptop"
+        }
+      ]
+    },
+    {
+      "layout": "slider",
+      "kind": "photo",
+      "title": "Ready for every screen",
+      "text": [],
+      "images": [
+        {
+          "file": "devices.jpg",
+          "alt": "The Avistrat site on a laptop and a phone",
+          "caption": "One flexible layout"
+        },
+        {
+          "file": "phones.jpg",
+          "alt": "Four phones showing Avistrat pages",
+          "caption": "Designed for mobile from the start"
+        },
+        {
+          "file": "tablet.jpg",
+          "alt": "Hands holding a tablet that shows the Avistrat site",
+          "caption": "At home on a tablet",
+          "position": "50% 55%"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "layout": "columns",
+    "title": "Today, it’s bringing people in.",
+    "items": [
+      [
+        "4×",
+        "growth in leads, across hiring and course admissions"
+      ],
+      [
+        "30%",
+        "higher conversion within 60 days of launch"
+      ],
+      [
+        "6",
+        "weeks from kickoff to launch"
+      ]
+    ]
+  },
+  "quote": {
+    "layout": "centre",
+    "text": "Working with the team was a seamless experience. They understood our vision and delivered high-quality work within a tight timeline, <em>exceeding our expectations</em> and setting a strong foundation for our brand.",
+    "by": "Shashank Rawat, Founder &amp; CEO, Avistrat"
+  },
+  "more": [
+    "coursera",
+    "holly-health"
+  ]
+}

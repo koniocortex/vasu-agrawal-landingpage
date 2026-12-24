@@ -1,0 +1,168 @@
+{
+  "name": "Bharatsure",
+  "description": "A four-year design partnership that took a benefits-tech startup from sketch to ecosystem.",
+  "colours": {
+    "brand-panel": "linear-gradient(150deg, #0a7fc0, #0b4f86)",
+    "tint": "#1b3246"
+  },
+  "title": "Designing a full-stack insurance product that works for <em>people,</em> and teams",
+  "facts": [
+    [
+      "Services",
+      "Product design, design systems, UX strategy"
+    ],
+    [
+      "Sector",
+      "Insurance, employee benefits"
+    ],
+    [
+      "Engagement",
+      "4+ years, ongoing"
+    ],
+    [
+      "Platforms",
+      "Web, mobile, tablet"
+    ]
+  ],
+  "hero": {
+    "file": "hero-1.jpg",
+    "alt": "An employee using the Bharatsure app, with claim, policy and benefit cards around her"
+  },
+  "story": {
+    "title": "It all began with a sketch.",
+    "left": [
+      "Bharatsure set out to make health insurance and employee benefits easier for India’s corporate employees. They needed a long-term design partner: one who could deliver with conviction, and bring clarity to how product decisions were made.",
+      "We joined at the very beginning, when the idea was still on paper, and shaped the product through every phase, from first release to scale. That meant end-to-end product design, prototyping and UX strategy, with a design system built to grow alongside it."
+    ],
+    "right": [
+      "Our impact went beyond screens and flows. We helped the team adopt a design mindset, one that now guides how they frame problems, write product requirements and work together across sprints.",
+      "More than four years on, we still work closely with the founders, product managers and developers, as design partner and coach. That first sketch is now an integrated platform, from member onboarding to claims and analytics."
+    ]
+  },
+  "scenes": [
+    {
+      "layout": "panel",
+      "kind": "screen",
+      "title": "Foundations before features",
+      "text": [
+        "We started by listening, to users and to seven stakeholder groups. Then we mapped the flows and the data behind them, so everyone shared one clear model of the product."
+      ],
+      "images": [
+        {
+          "file": "foundations-2.jpg",
+          "alt": "Flow diagrams and the database schema for broker partners"
+        }
+      ]
+    },
+    {
+      "layout": "pin",
+      "kind": "cards",
+      "title": "Design that had to teach",
+      "text": [
+        "Most users were independent brokers: experts in insurance, used to pen, paper and WhatsApp.",
+        "So flows open with a plain question, and offer the ways brokers already work. Each module was then designed to be reused across the product."
+      ],
+      "images": [
+        {
+          "file": "add-member.jpg",
+          "alt": "A screen asking how you would like to add new members: one by one, by Excel upload, or by invite"
+        },
+        {
+          "file": "module-actions.jpg",
+          "alt": "Quick actions: download or share an e-card, and download a member report"
+        },
+        {
+          "file": "module-members.jpg",
+          "alt": "A card showing total active members"
+        },
+        {
+          "file": "module-benefits.jpg",
+          "alt": "A card for an outpatient benefit, with sum insured and coverage type"
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "kind": "photo",
+      "title": "Then the sketch became a <em>product</em>",
+      "text": [],
+      "images": [
+        {
+          "file": "phones.webp",
+          "alt": "A spread of phones showing Bharatsure dashboards, benefits and rewards"
+        }
+      ]
+    },
+    {
+      "layout": "slider",
+      "kind": "photo",
+      "title": "One product, many sides",
+      "text": [],
+      "images": [
+        {
+          "file": "dashboards.jpg",
+          "alt": "A man at a laptop, with client and claims charts around him",
+          "caption": "Client and claims analytics"
+        },
+        {
+          "file": "challenge.jpg",
+          "alt": "The Bharatsure dashboard on a laptop",
+          "caption": "Members and quick actions, on one dashboard"
+        },
+        {
+          "file": "rewards.jpg",
+          "alt": "Hands holding a tablet that shows the offers and rewards page",
+          "caption": "Offers and rewards, for employees",
+          "position": "62% 50%"
+        },
+        {
+          "file": "system-3.jpg",
+          "alt": "The Bharatsure website on a desktop monitor",
+          "caption": "The Bharatsure website"
+        }
+      ]
+    },
+    {
+      "layout": "split",
+      "kind": "photo",
+      "title": "Built to outlast us",
+      "text": [
+        "When Healthysure became Bharatsure, and grew onto mobile and tablet, the design system grew with it. It keeps the product consistent, even as teams change."
+      ],
+      "images": [
+        {
+          "file": "system-2.jpg",
+          "alt": "Component documentation for checkboxes, dropdowns, toasts and tables",
+          "position": "top"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "layout": "columns",
+    "title": "Today, it’s an ecosystem.",
+    "items": [
+      [
+        "40+",
+        "user interviews behind it"
+      ],
+      [
+        "15+",
+        "product modules, each designed to be reused"
+      ],
+      [
+        "300+",
+        "documented components and variants"
+      ]
+    ]
+  },
+  "quote": {
+    "layout": "left",
+    "text": "The product matters, but the mindset shift matters more. Watching a team adopt design as a way of thinking is the kind of impact you <em>can’t wireframe.</em>",
+    "by": "Vasu Agrawal, Design Lead"
+  },
+  "more": [
+    "holly-health",
+    "lesen-ai"
+  ]
+}
