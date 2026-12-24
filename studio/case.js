@@ -5,7 +5,13 @@
 // With reduced motion, only the static layout is used.
 
 (() => {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll("video[autoplay]").forEach((v) => {
+      v.autoplay = false;
+      v.pause();
+    });
+    return;
+  }
   const $$ = (s) => [...document.querySelectorAll(s)];
 
   // Title: word masks. Keeps inline elements (like <em>) intact.
@@ -71,3 +77,63 @@
   addEventListener("scroll", request, { passive: true });
   addEventListener("resize", request);
 })();
+
+// studio baagh — the image row (.cs-slider): arrows, mouse drag, counter.
+// It is a normal scroll area, so swipe, trackpad and arrow keys work without this.
+document.querySelectorAll(".cs-slider").forEach((row) => {
+  const track = row.querySelector(".cs-track");
+  const count = row.querySelector(".cs-count");
+  const bar = row.querySelector(".cs-bar i");
+  const items = [...track.children];
+  const pad = (n) => String(n).padStart(2, "0");
+
+  const buttons = [...row.querySelectorAll("[data-dir]")];
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  const max = () => track.scrollWidth - track.clientWidth;
+  // Where the row rests with each image at the left margin
+  const stops = () => items.map((el) => Math.min(max(), el.offsetLeft - items[0].offsetLeft));
+
+  const current = () => {
+    if (track.scrollLeft >= max() - 2) return items.length - 1;
+    const at = stops().map((x) => Math.abs(x - track.scrollLeft));
+    return at.indexOf(Math.min(...at));
+  };
+
+  const update = () => {
+    const p = max() > 0 ? Math.min(1, Math.max(0, track.scrollLeft / max())) : 0;
+    bar.style.transform = `translateX(${(p * (100 - 30)) / 0.3}%)`;
+    count.textContent = `${pad(current() + 1)} / ${pad(items.length)}`;
+    buttons[0].disabled = track.scrollLeft <= 2;
+    buttons[1].disabled = track.scrollLeft >= max() - 2;
+  };
+  track.addEventListener("scroll", update, { passive: true });
+  addEventListener("resize", update);
+  update();
+
+  buttons.forEach((button) => button.addEventListener("click", () => {
+    const x = track.scrollLeft;
+    const left = Number(button.dataset.dir) > 0
+      ? stops().find((s) => s > x + 8) ?? max()
+      : stops().reverse().find((s) => s < x - 8) ?? 0;
+    track.scrollTo({ left, behavior: calm.matches ? "auto" : "smooth" });
+  }));
+
+  let startX = null;
+  let startLeft = 0;
+  track.addEventListener("pointerdown", (e) => {
+    if (e.pointerType !== "mouse" || e.button !== 0) return;
+    startX = e.clientX;
+    startLeft = track.scrollLeft;
+    track.setPointerCapture(e.pointerId);
+    track.classList.add("is-dragging");
+  });
+  track.addEventListener("pointermove", (e) => {
+    if (startX !== null) track.scrollLeft = startLeft - (e.clientX - startX);
+  });
+  const end = () => {
+    startX = null;
+    track.classList.remove("is-dragging");
+  };
+  track.addEventListener("pointerup", end);
+  track.addEventListener("pointercancel", end);
+});
