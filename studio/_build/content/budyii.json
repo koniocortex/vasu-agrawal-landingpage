@@ -1,0 +1,191 @@
+{
+  "name": "BudyII",
+  "description": "Brand, website and product design for a digital teammate that takes work forward on its own.",
+  "colours": {
+    "brand-panel": "#0b84d8",
+    "tint": "#062a45"
+  },
+  "title": "Giving an AI teammate a face, a voice and a <em>workplace</em>",
+  "facts": [
+    [
+      "Services",
+      "Product design, design system, logo, website, front-end build"
+    ],
+    [
+      "Sector",
+      "AI, workplace productivity"
+    ],
+    [
+      "Timeline",
+      "August 2026, ongoing"
+    ],
+    [
+      "Platforms",
+      "Web, mobile"
+    ]
+  ],
+  "hero": {
+    "file": "hero.jpg",
+    "alt": "The BudyII app on desktop, where a teammate called Sam reports back and asks before sending a list"
+  },
+  "story": {
+    "title": "Meet the new hire.",
+    "left": [
+      "Most AI tools still leave you running the show: moving context between chats, chasing threads, and turning a clever answer into finished work. BudyII is built to take that job off your hands.",
+      "It’s a digital teammate for founders and senior executives, people with more ambition than hours. You brief it once. It plans, does the work and comes back when it needs you."
+    ],
+    "right": [
+      "That asks for a lot of trust, so the experience had to earn it. baagh designed how BudyII looks, speaks and works: the logo, the website, the onboarding and the app itself.",
+      "We worked in code from early on, inside the product’s own codebase and alongside its engineers. What we designed is what they build on."
+    ]
+  },
+  "scenes": [
+    {
+      "layout": "pair",
+      "kind": "photo",
+      "title": "A face you can brief",
+      "text": [
+        "The logo is a small robot with two bright eyes, and the same blue carries into the II in its name. A simpler version takes over at small sizes, so it still reads at 24 pixels."
+      ],
+      "images": [
+        {
+          "file": "brand-mascot.jpg",
+          "alt": "The BudyII robot, with two bright blue eyes, on dark navy"
+        },
+        {
+          "file": "brand-logo.jpg",
+          "alt": "The horizontal BudyII logo on a light background"
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "kind": "photo",
+      "title": "People first, <em>product</em> second",
+      "text": [
+        "The website opens with the people BudyII is for, not a list of features. It talks about briefing and hiring, and leaves prompts and integrations out of it."
+      ],
+      "images": [
+        {
+          "file": "site.jpg",
+          "alt": "The BudyII website, opening on a full-screen portrait of a skier"
+        }
+      ]
+    },
+    {
+      "layout": "board",
+      "kind": "phones",
+      "title": "Work you can <em>see</em>",
+      "text": [
+        "Leave a voice note, or type. BudyII gets on with it, and the app shows what it’s doing in plain words.",
+        "Everything it looks after sits in one place, called Core: its missions, its channels and what it knows."
+      ],
+      "images": [
+        {
+          "file": "phone-talk.jpg",
+          "alt": "Leaving a voice note for the teammate on a phone"
+        },
+        {
+          "file": "phone-core.jpg",
+          "alt": "Core, listing the teammate’s missions and channels"
+        },
+        {
+          "file": "phone-waiting.jpg",
+          "alt": "A mission waiting for approval, with its plan laid out step by step"
+        }
+      ]
+    },
+    {
+      "layout": "pin",
+      "kind": "cards",
+      "title": "It asks before it <em>acts</em>",
+      "text": [
+        "Blue means it’s working. Amber means it needs your OK. Each card says what will happen, when and why, so approving something takes a glance.",
+        "Colour never carries the message alone. Every state has words beside it too."
+      ],
+      "images": [
+        {
+          "file": "card-waiting.jpg",
+          "alt": "An amber card asking for approval to reassign unowned leads, with the three steps listed"
+        },
+        {
+          "file": "card-status.jpg",
+          "alt": "A status list showing done, processing, to do and failed steps"
+        },
+        {
+          "file": "card-live.jpg",
+          "alt": "Two blue cards showing work in progress"
+        }
+      ]
+    },
+    {
+      "layout": "split",
+      "kind": "photo",
+      "flip": true,
+      "title": "A memory you can look <em>inside</em>",
+      "text": [
+        "People trust a colleague more when they know what that colleague knows. So BudyII’s memory is a map you can open: every fact shows where it came from, how sure it is, and what it’s used for."
+      ],
+      "images": [
+        {
+          "file": "brain.jpg",
+          "alt": "The memory map, open on one fact with its source, confidence and linked mission",
+          "position": "right center"
+        }
+      ]
+    },
+    {
+      "layout": "mosaic",
+      "kind": "photo",
+      "title": "A system that <em>ships</em>",
+      "text": [
+        "The design system has more than 50 components, documented beside the live versions, so the design and the product stay in step."
+      ],
+      "images": [
+        {
+          "file": "part-pill.jpg",
+          "alt": "Activity labels, such as Writing the board update"
+        },
+        {
+          "file": "part-optioncard.jpg",
+          "alt": "Choices for the teammate’s personality: warm, direct, calm or upbeat"
+        },
+        {
+          "file": "part-optiontile.jpg",
+          "alt": "Choices for the teammate’s look: drawn, bold, soft or plain"
+        },
+        {
+          "file": "part-summary.jpg",
+          "alt": "A summary card with details from an invite"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "layout": "columns",
+    "title": "The first cohort",
+    "items": [
+      [
+        "00",
+        "[Placeholder] teammates at work with their first owners"
+      ],
+      [
+        "00",
+        "[Placeholder] days from invite to the first finished piece of work"
+      ],
+      [
+        "00%",
+        "[Placeholder] of owners hand over more work after week one"
+      ]
+    ]
+  },
+  "quote": {
+    "layout": "centre",
+    "text": "[Placeholder] A line from the founder about working together, <em>20 to 30 words long.</em>",
+    "by": "[Name, role], Budy"
+  },
+  "more": [
+    "lesen-ai",
+    "bharatsure"
+  ]
+}

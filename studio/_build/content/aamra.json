@@ -1,0 +1,210 @@
+{
+  "name": "Aamra",
+  "description": "Creative direction, store design and packaging direction for a new jewelry brand.",
+  "colours": {
+    "brand-panel": "#1d4228",
+    "tint": "#122a1a"
+  },
+  "title": "Shaping a new jewelry brand, made to be <em>kept</em>",
+  "facts": [
+    [
+      "Services",
+      "Creative direction, discovery, store design, packaging direction"
+    ],
+    [
+      "Sector",
+      "Jewelry, e-commerce"
+    ],
+    [
+      "Timeline",
+      "August to November 2026, discovery to launch"
+    ],
+    [
+      "Platform",
+      "Shopify"
+    ]
+  ],
+  "hero": {
+    "file": "hero.jpg",
+    "alt": "A woman in profile by the sea, wearing a gold leaf earring from Aamra"
+  },
+  "story": {
+    "title": "Jewelry for a Tuesday morning.",
+    "left": [
+      "Working women looking for good everyday jewelry had two main choices: trend-led pieces that don’t last, or fine jewelry bought for occasions. Aamra, a new brand for North America, set out to fill the space between them.",
+      "It was new, and it was only online. So the website had to do the work of a shop: make an unknown name feel distinctive, explain what each piece is worth, and make buying feel safe."
+    ],
+    "right": [
+      "baagh led the creative direction, from the first discovery sessions to the live store. We set the principles, the tone and the visual direction, then designed the store and guided the packaging.",
+      "A specialist studio drew the logo and identity within that direction, and a development team built the store on Shopify. Our job was to keep it all feeling like one brand."
+    ]
+  },
+  "scenes": [
+    {
+      "layout": "panel",
+      "kind": "photo",
+      "title": "What discovery told us",
+      "text": [
+        "Most of Aamra’s customers would be buying for themselves, and distinctive design was the reason they would choose it. So the pieces had to feel right for work, travel and weekends, not only for occasions."
+      ],
+      "images": [
+        {
+          "file": "store-home.jpg",
+          "alt": "The Aamra homepage, with four jewelry categories above the Cosmic Array and Frozen Terrain collections"
+        }
+      ]
+    },
+    {
+      "layout": "trio",
+      "kind": "photo",
+      "title": "One direction, every <em>surface</em>",
+      "text": [
+        "Quiet, warm and confident, never cold or loud. That was the direction we set for the brand, and the one we held every piece of work to.",
+        "Generous space, warm neutrals, one serif and one sans now carry it from the logo to the product page."
+      ],
+      "images": [
+        {
+          "file": "brand-mark.jpg",
+          "alt": "The Aamra mark in off-white on deep green",
+          "caption": "The mark, drawn by our identity partner"
+        },
+        {
+          "file": "brand-wordmark.jpg",
+          "alt": "The Aamra wordmark in deep green on cream",
+          "caption": "A wordmark that stays quiet"
+        },
+        {
+          "file": "brand-colours.jpg",
+          "alt": "Aamra’s colours: ruby, cream, deep green, blush, ochre and brown",
+          "caption": "Warm colours, led by ruby and cream"
+        }
+      ]
+    },
+    {
+      "layout": "switcher",
+      "kind": "photo",
+      "title": "Let the jewelry <em>lead</em>",
+      "text": [
+        "People needed a starting point, not endless browsing. So the store guides them in by category, collection, edit and gift, and keeps everything around the jewelry calm."
+      ],
+      "images": [
+        {
+          "file": "store-collection.jpg",
+          "alt": "The Aamra 10 collection page, with a short introduction above the products",
+          "caption": "Collections with a point of view",
+          "position": "left top"
+        },
+        {
+          "file": "store-product.jpg",
+          "alt": "A product page showing gold fringe earrings on their own and on the body",
+          "caption": "The piece first, then on the body",
+          "position": "left top"
+        },
+        {
+          "file": "store-gifts.jpg",
+          "alt": "The gift edit, sorted by price and most gifted",
+          "caption": "A gift edit, sorted by budget",
+          "position": "left top"
+        },
+        {
+          "file": "store-about.jpg",
+          "alt": "The about page, pairing photographs with short passages of text",
+          "caption": "A story told in short passages",
+          "position": "left top"
+        }
+      ]
+    },
+    {
+      "layout": "full",
+      "kind": "photo",
+      "title": "Show the <em>hands</em> behind it",
+      "text": [],
+      "images": [
+        {
+          "file": "craft.jpg",
+          "alt": "Two hands holding a gold ring at the workbench"
+        }
+      ]
+    },
+    {
+      "layout": "pin",
+      "kind": "phones",
+      "title": "Answers before <em>questions</em>",
+      "text": [
+        "A new name has to earn trust quickly. Each product page covers care, delivery, returns and warranty before anyone has to ask.",
+        "We also left customer reviews off the homepage at launch. A new brand has only a few, and a thin row of them would have weakened trust."
+      ],
+      "images": [
+        {
+          "file": "phone-home.jpg",
+          "alt": "The Aamra homepage on a phone, with four categories to start from"
+        },
+        {
+          "file": "phone-product.jpg",
+          "alt": "A product page on a phone, showing gold fringe earrings"
+        },
+        {
+          "file": "phone-details.jpg",
+          "alt": "Product details on a phone, with delivery, warranty and styling notes"
+        },
+        {
+          "file": "phone-collections.jpg",
+          "alt": "The Frozen Terrain and Aurora collections on a phone"
+        }
+      ]
+    },
+    {
+      "layout": "mosaic",
+      "kind": "photo",
+      "title": "Quiet, down to the <em>box</em>",
+      "text": [
+        "We carried the same thinking into packaging: precise and lightly branded, so quality comes through in how it’s made, not how it’s decorated."
+      ],
+      "images": [
+        {
+          "file": "placeholder-box.jpg",
+          "alt": "Placeholder for a photo of the Aamra box"
+        },
+        {
+          "file": "placeholder-pouch.jpg",
+          "alt": "Placeholder for a photo of the Aamra pouch"
+        },
+        {
+          "file": "placeholder-card.jpg",
+          "alt": "Placeholder for a photo of the thank-you card"
+        },
+        {
+          "file": "placeholder-booklet.jpg",
+          "alt": "Placeholder for a photo of the care booklet"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "layout": "list",
+    "title": "The first season",
+    "items": [
+      [
+        "00%",
+        "[Placeholder] of visits ended in an order"
+      ],
+      [
+        "$00",
+        "[Placeholder] average order value"
+      ],
+      [
+        "00%",
+        "[Placeholder] of customers came back for a second piece"
+      ]
+    ]
+  },
+  "quote": {
+    "layout": "left",
+    "text": "[Placeholder] A line from the founder about working together, <em>20 to 30 words long.</em>",
+    "by": "[Name, role], Aamra"
+  },
+  "more": [
+    "holly-health",
+    "avistrat"
+  ]
+}

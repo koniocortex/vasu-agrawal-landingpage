@@ -661,9 +661,14 @@ li:has([aria-expanded="true"]) .h-clip {
   .h-clients ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .h-grid { display: flex; flex-direction: column; }
   .h-col { display: contents; }
-  .h-tile { order: 1; }
-  .t-1 { order: 0; }
-  .t-2, .t-3 { order: 0; }
+  .t-1 { order: 1; }
+  .t-2 { order: 2; }
+  .t-3 { order: 3; }
+  .t-4 { order: 4; }
+  .t-5 { order: 5; }
+  .t-6 { order: 6; }
+  .t-7 { order: 7; }
+  .t-8 { order: 8; }
   .h-cols { grid-template-columns: minmax(0, 1fr); }
   .h-open { width: 100%; }
   li:has([aria-expanded="true"]) .h-open > div { min-height: 0; }

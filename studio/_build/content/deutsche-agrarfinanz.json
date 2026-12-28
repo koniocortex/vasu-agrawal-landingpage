@@ -1,0 +1,164 @@
+{
+  "name": "Deutsche Agrarfinanz",
+  "description": "Website, product pages and design system for a German lender that works only with farmers.",
+  "colours": {
+    "brand-panel": "#f0c869",
+    "tint": "#133a41"
+  },
+  "title": "Farm finance that keeps time with the <em>harvest</em>",
+  "facts": [
+    [
+      "Services",
+      "UX audit, website, product journeys, design system, prototypes"
+    ],
+    [
+      "Sector",
+      "Fintech, agriculture"
+    ],
+    [
+      "Timeline",
+      "June 2026, ongoing"
+    ],
+    [
+      "Platform",
+      "Web, mobile first"
+    ]
+  ],
+  "hero": {
+    "file": "hero.jpg",
+    "alt": "The Deutsche Agrarfinanz homepage in German, with machine finance beside the main heading"
+  },
+  "story": {
+    "title": "Seed first. Income later.",
+    "left": [
+      "A farm spends for months before it earns. Seed, fuel and machines are paid for early in the year, and the money comes back after harvest. Most loans take no notice of that.",
+      "Deutsche Agrarfinanz lends to farmers and to nobody else. Its repayments can follow the farming year, with small instalments through the season and a larger one once the crop is in."
+    ],
+    "right": [
+      "baagh came in to make that difference easy to see and easy to trust. The work grew from an audit into the homepage, the machine finance and insurance pages, and the design system beneath them.",
+      "The company now offers more than one product. Each needed room to explain itself, without making the whole feel any more complicated."
+    ]
+  },
+  "scenes": [
+    {
+      "layout": "pin",
+      "kind": "phones",
+      "title": "Every product within <em>thumb’s</em> reach",
+      "text": [
+        "We designed for the phone first. Each page opens with one clear offer, followed by the few facts a farmer needs to judge it.",
+        "Further down, a small bar keeps machines, credit and insurance one tap apart."
+      ],
+      "images": [
+        {
+          "file": "phone-home.jpg",
+          "alt": "The homepage on a phone, leading with machine finance"
+        },
+        {
+          "file": "phone-machine.jpg",
+          "alt": "The machine finance page on a phone, with the first questions below the heading"
+        },
+        {
+          "file": "phone-insurance.jpg",
+          "alt": "The machine insurance page on a phone"
+        }
+      ]
+    },
+    {
+      "layout": "panel",
+      "kind": "photo",
+      "title": "Rates before names",
+      "text": [
+        "Farmers can see what a machine would cost them each month before they share any contact details. The first form asks about the tractor, not the person."
+      ],
+      "images": [
+        {
+          "file": "rates.jpg",
+          "alt": "The machine finance page, asking for machine type, condition and price"
+        }
+      ]
+    },
+    {
+      "layout": "trio",
+      "kind": "photo",
+      "title": "Three needs, three <em>doors</em>",
+      "text": [
+        "Buying a machine, bridging a season and protecting a farm are different decisions. Each has its own way in, described by what it does for the farm."
+      ],
+      "images": [
+        {
+          "file": "door-machine.jpg",
+          "alt": "The machine finance card, with a tractor in a field"
+        },
+        {
+          "file": "door-credit.jpg",
+          "alt": "The working capital card, with a farmer checking a crop"
+        },
+        {
+          "file": "door-insurance.jpg",
+          "alt": "The insurance card, with a farmer and cows"
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "kind": "photo",
+      "title": "Start with the <em>breakdown</em>",
+      "text": [
+        "Insurance is hard to picture until something goes wrong. So this page opens a real worry: the tractor’s gearbox fails in the middle of harvest. Then it shows what would be covered."
+      ],
+      "images": [
+        {
+          "file": "situation.jpg",
+          "alt": "A section describing a gearbox failure at harvest, beside a mechanic on a ladder"
+        }
+      ]
+    },
+    {
+      "layout": "switcher",
+      "kind": "photo",
+      "title": "One machine or the <em>whole farm</em>",
+      "text": [
+        "Both insurance journeys share a structure and a short first form. A person follows up by phone, so nobody has to work through a policy alone."
+      ],
+      "images": [
+        {
+          "file": "insure-machine.jpg",
+          "alt": "The machine insurance page with its request form",
+          "caption": "Machine insurance"
+        },
+        {
+          "file": "insure-farm.jpg",
+          "alt": "The whole-farm insurance page with its request form",
+          "caption": "Whole-farm insurance"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "layout": "columns",
+    "title": "After the first season",
+    "items": [
+      [
+        "00%",
+        "[Placeholder] more enquiries started on a phone"
+      ],
+      [
+        "00%",
+        "[Placeholder] more applications completed"
+      ],
+      [
+        "00",
+        "[Placeholder] pages built from one design system"
+      ]
+    ]
+  },
+  "quote": {
+    "layout": "centre",
+    "text": "[Placeholder] A line from the founders about working together, <em>20 to 30 words long.</em>",
+    "by": "[Name, role], Deutsche Agrarfinanz"
+  },
+  "more": [
+    "bharatsure",
+    "leegality"
+  ]
+}

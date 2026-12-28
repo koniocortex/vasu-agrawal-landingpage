@@ -20,7 +20,7 @@ from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 STUDIO = HERE.parent
-ORDER = ["bharatsure", "lesen-ai", "holly-health", "coursera", "avistrat"]
+ORDER = ["bharatsure", "lesen-ai", "holly-health", "coursera", "avistrat", "aamra", "budyii", "leegality", "deutsche-agrarfinanz", "skaya"]
 
 # kind of images: photo, screen (a flat interface), whole (never crop), cards
 # (small interface cards), phones (phone screens), mixed (a phone, then cards),

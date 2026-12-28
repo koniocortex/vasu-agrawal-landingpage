@@ -1,0 +1,173 @@
+{
+  "name": "Skaya",
+  "description": "Brand identity and website for a travel company whose trips are led by creators.",
+  "colours": {
+    "brand-panel": "#4b5aac",
+    "tint": "#1a2460"
+  },
+  "title": "A travel brand that starts with the <em>host</em>",
+  "facts": [
+    [
+      "Services",
+      "Brand identity, logo, website design, illustration"
+    ],
+    [
+      "Sector",
+      "Travel, creator economy"
+    ],
+    [
+      "Timeline",
+      "June 2025 onwards"
+    ],
+    [
+      "Platform",
+      "Web, mobile, social"
+    ]
+  ],
+  "hero": {
+    "file": "hero.jpg",
+    "alt": "The Skaya homepage, with a search bar over an aerial view of a rocky coast"
+  },
+  "story": {
+    "title": "Some people you’d follow anywhere.",
+    "left": [
+      "Skaya takes that literally. Its trips are led by creators, from yoga teachers to food writers, and the people who travel with them often know their work already.",
+      "The groups stay small and are built around a shared interest. Skaya looks after the payments, planning and logistics, so the host can get on with hosting."
+    ],
+    "right": [
+      "That gave the brand two audiences. Travellers needed to trust a trip led by someone they’d only met on a screen. Creators needed a name they’d be proud to put next to their own.",
+      "baagh designed the identity first, then the website that carries it. Both begin with people, and let the places follow."
+    ]
+  },
+  "scenes": [
+    {
+      "layout": "mosaic",
+      "kind": "photo",
+      "title": "A paper plane, carefully <em>folded</em>",
+      "text": [
+        "The logo takes off from its own lettering: a paper plane, with a looping trail that takes the scenic route. Lime and deep blue keep it bright against any photograph."
+      ],
+      "images": [
+        {
+          "file": "logo.jpg",
+          "alt": "The Skaya logo in lime on blue, with a white paper plane above it"
+        },
+        {
+          "file": "plane.jpg",
+          "alt": "The paper plane drawn on its construction lines"
+        },
+        {
+          "file": "colours.jpg",
+          "alt": "The Skaya colours: blue, lime and four supporting blues"
+        },
+        {
+          "file": "logo-space.jpg",
+          "alt": "The horizontal logo with its clear space marked"
+        }
+      ]
+    },
+    {
+      "layout": "switcher",
+      "kind": "photo",
+      "title": "Pick the person, then the <em>place</em>",
+      "text": [
+        "Hosts get the space a hotel would usually take. You can start from a face you know, a date that suits you or a corner of the map, which is drawn in the same folded shapes as the plane."
+      ],
+      "images": [
+        {
+          "file": "hosts.jpg",
+          "alt": "A page of trip hosts with their names and specialities",
+          "caption": "By host"
+        },
+        {
+          "file": "trips.jpg",
+          "alt": "Cards for upcoming trips, with the host, dates and price",
+          "caption": "By trip"
+        },
+        {
+          "file": "map.jpg",
+          "alt": "A faceted world map with India highlighted",
+          "caption": "By region"
+        }
+      ]
+    },
+    {
+      "layout": "split",
+      "kind": "screen",
+      "title": "Every day, spelled <em>out</em>",
+      "text": [
+        "Travelling with strangers takes some nerve. Each trip page answers the worries early: who’s leading, how big the group is, what’s included and what happens on each day."
+      ],
+      "images": [
+        {
+          "file": "itinerary.jpg",
+          "alt": "A day-by-day itinerary for a trip to Vietnam",
+          "position": "left center"
+        }
+      ]
+    },
+    {
+      "layout": "board",
+      "kind": "phones",
+      "title": "From the feed to the <em>front door</em>",
+      "text": [
+        "Creators share their trips on social media, so many visitors arrive on a phone. The small screen gets the full picture, not a cut-down version of it."
+      ],
+      "images": [
+        {
+          "file": "phone-home.jpg",
+          "alt": "The Skaya homepage on a phone"
+        },
+        {
+          "file": "phone-way.jpg",
+          "alt": "A street lit with festival lights, with a line about trips shaped by local culture"
+        },
+        {
+          "file": "phone-day.jpg",
+          "alt": "The first day of a trip itinerary on a phone"
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "kind": "photo",
+      "title": "An open seat for the next <em>host</em>",
+      "text": [
+        "Creators have their own way in. A short form asks who they are, what they’re known for and where they’d like to take people."
+      ],
+      "images": [
+        {
+          "file": "become-host.jpg",
+          "alt": "The form for creators who want to host a trip"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "layout": "list",
+    "title": "The journey so far",
+    "items": [
+      [
+        "1,000+",
+        "travellers have been on a Skaya trip"
+      ],
+      [
+        "200+",
+        "trips hosted"
+      ],
+      [
+        "4.7",
+        "average rating across 106 Google reviews"
+      ]
+    ]
+  },
+  "quote": {
+    "layout": "left",
+    "text": "[Placeholder] A line from Skaya’s founders about working together, <em>20 to 30 words long.</em>",
+    "by": "[Name, role], Skaya"
+  },
+  "more": [
+    "aamra",
+    "holly-health"
+  ]
+}

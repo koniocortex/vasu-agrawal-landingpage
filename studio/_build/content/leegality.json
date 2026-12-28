@@ -1,0 +1,166 @@
+{
+  "name": "Leegality",
+  "description": "An AI-ready design system for a document infrastructure platform used across Indian business.",
+  "colours": {
+    "brand-panel": "#6d2fe0",
+    "tint": "#1f0d45"
+  },
+  "title": "Teaching a design system to <em>explain itself</em>",
+  "facts": [
+    [
+      "Services",
+      "Design system, interaction standards, design-to-code workflow"
+    ],
+    [
+      "Sector",
+      "Legal tech, B2B SaaS"
+    ],
+    [
+      "Timeline",
+      "June 2026, ongoing"
+    ],
+    [
+      "Platform",
+      "Web"
+    ]
+  ],
+  "hero": {
+    "file": "hero.jpg",
+    "alt": "Leegality’s dashboard and list of workflows on a purple background"
+  },
+  "story": {
+    "title": "What should a button know?",
+    "left": [
+      "Leegality handles the paperwork behind Indian business: agreements, eSigns and stamp papers for more than 5,000 companies. Every one of those journeys is built from the same parts, from a form field to a full page.",
+      "Those parts now have two kinds of reader. Designers and engineers use them every day, and so do the AI tools working beside them."
+    ],
+    "right": [
+      "baagh joined to grow the design system for both. The aim was simple to say: whoever builds a screen, and whatever they build it with, it should come out looking and working like Leegality.",
+      "So we work where the product is made. Design decisions go straight into the component library, with the reasoning written next to the code."
+    ]
+  },
+  "scenes": [
+    {
+      "layout": "split",
+      "kind": "screen",
+      "title": "Documentation that checks <em>itself</em>",
+      "text": [
+        "Each rebuilt component comes with a page that lists every colour, size and space it uses. The page reads those values from the live component, so the two can’t quietly drift apart."
+      ],
+      "images": [
+        {
+          "file": "docs.jpg",
+          "alt": "Documentation for a form field, comparing each design token with the value on screen",
+          "position": "left top"
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "kind": "photo",
+      "title": "The rules live <em>inside</em> the part",
+      "text": [
+        "A button carries its own brief: when to use it, which type to choose and what people might call it. An AI tool can read that before it builds anything, and so can a new designer."
+      ],
+      "images": [
+        {
+          "file": "code.jpg",
+          "alt": "The button’s own notes in code, with sizes, keywords and guidance on when to use it"
+        }
+      ]
+    },
+    {
+      "layout": "slider",
+      "kind": "screen",
+      "title": "Floor plans before <em>furniture</em>",
+      "text": [
+        "Good parts can still make a muddled page. We defined a small set of floor plans for the screens Leegality builds most, so people know where things go before they choose what goes there."
+      ],
+      "images": [
+        {
+          "file": "plan-list.jpg",
+          "alt": "Placeholder for the list page floor plan",
+          "caption": "List page"
+        },
+        {
+          "file": "plan-detail.jpg",
+          "alt": "Placeholder for the detail page floor plan",
+          "caption": "Detail page"
+        },
+        {
+          "file": "plan-form.jpg",
+          "alt": "Placeholder for the form page floor plan",
+          "caption": "Form page"
+        },
+        {
+          "file": "plan-dashboard.jpg",
+          "alt": "Placeholder for the dashboard floor plan",
+          "caption": "Dashboard"
+        }
+      ]
+    },
+    {
+      "layout": "panel",
+      "kind": "photo",
+      "title": "Design that arrives as <em>code</em>",
+      "text": [
+        "We hand over working components instead of drawings of them. Each set goes to engineering for review with its styles, documentation and tests included."
+      ],
+      "images": [
+        {
+          "file": "fields.jpg",
+          "alt": "The rebuilt form field with a hint, an error message and a currency symbol"
+        }
+      ]
+    },
+    {
+      "layout": "switcher",
+      "kind": "screen",
+      "title": "One language, many <em>documents</em>",
+      "text": [
+        "A lender sending loan papers and a legal team tracking a contract need different screens. The system gives both the same foundations to build on."
+      ],
+      "images": [
+        {
+          "file": "product-home.jpg",
+          "alt": "The Leegality dashboard",
+          "caption": "Sending documents",
+          "position": "left center"
+        },
+        {
+          "file": "product-contract.jpg",
+          "alt": "A contract record in Leegality",
+          "caption": "Tracking a contract",
+          "position": "left center"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "layout": "list",
+    "title": "What the system carries",
+    "items": [
+      [
+        "00",
+        "[Placeholder] components rebuilt and documented"
+      ],
+      [
+        "00",
+        "[Placeholder] floor plans in use across the products"
+      ],
+      [
+        "00%",
+        "[Placeholder] less rework after design handover"
+      ]
+    ]
+  },
+  "quote": {
+    "layout": "left",
+    "text": "[Placeholder] A line from Leegality’s product or design lead, <em>20 to 30 words long.</em>",
+    "by": "[Name, role], Leegality"
+  },
+  "more": [
+    "budyii",
+    "bharatsure"
+  ]
+}

@@ -138,15 +138,28 @@ document.querySelectorAll(".cs-slider").forEach((row) => {
   track.addEventListener("pointercancel", end);
 });
 
-// The switcher: choosing a caption shows its image.
+// The switcher: each caption shows its image for 7 seconds, then the next one
+// takes over. The orange line is the timer (its CSS animation ends the turn).
+// A click jumps to that caption and restarts the clock. It waits while off
+// screen or in keyboard use, and with reduced motion it only moves on click.
 document.querySelectorAll(".cs-switcher").forEach((box) => {
   const tabs = [...box.querySelectorAll(".cs-tabs button")];
   const pics = [...box.querySelectorAll(".cs-stage figure")];
-  tabs.forEach((tab, i) => tab.addEventListener("click", () => {
+  const show = (i) => {
+    tabs.forEach((t) => t.classList.remove("is-on"));
+    void box.offsetWidth; // restarts the line, even on the same caption
     tabs.forEach((t, k) => {
       t.classList.toggle("is-on", k === i);
       t.setAttribute("aria-pressed", k === i);
       pics[k].classList.toggle("is-on", k === i);
     });
-  }));
+  };
+  tabs.forEach((tab, i) => {
+    tab.addEventListener("click", () => show(i));
+    tab.addEventListener("animationend", () => show((i + 1) % tabs.length));
+  });
+
+  if (tabs.length < 2 || !("IntersectionObserver" in window)) return;
+  box.classList.add("is-timed");
+  new IntersectionObserver(([e]) => box.classList.toggle("is-playing", e.isIntersecting), { threshold: 0.35 }).observe(box);
 });
