@@ -29,7 +29,7 @@
     "alt": "A Coursera for Business landing page on a desktop monitor, with a social post on a phone beside it"
   },
   "story": {
-    "title": "It all began with a need for speed.",
+    "title": "How do you move fast and still look like Coursera?",
     "left": [
       "Coursera’s marketing team works at an extraordinary scale, launching global campaigns across landing pages, newsletters and social platforms to reach millions of learners. With campaigns moving so quickly, it was getting harder to stay consistent, fast and true to the brand.",
       "They needed a high volume of work across many channels, without losing quality or clarity. Every piece had to feel like one brand, and follow the design system already in place."
@@ -83,7 +83,7 @@
     {
       "layout": "full",
       "kind": "photo",
-      "title": "Then the modules became <em>campaigns</em>",
+      "title": "One kit, campaign after <em>campaign</em>",
       "text": [],
       "images": [
         {
@@ -118,7 +118,7 @@
   ],
   "numbers": {
     "layout": "list",
-    "title": "Today, it works at Coursera’s scale.",
+    "title": "Built for Coursera’s scale",
     "items": [
       [
         "168M",

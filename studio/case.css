@@ -17,7 +17,6 @@
   --muted: #57534d;
   --faint: #6b665f;
   --accent: #b9600f; /* tiger orange, darkened to read as text on light */
-  --serif: "Instrument Serif", Georgia, serif;
   --brand: #141414;
   --brand-ink: #edeae4;
   --tint: var(--surface);
@@ -47,18 +46,14 @@
   border-top: 1px solid var(--rule);
 }
 
-/* Italic serif: a few words per heading, never whole lines */
+/* Highlights: orange and a step heavier, a few words per heading */
 .cs em {
-  font-family: var(--serif);
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: -0.01em;
-}
-
-.cs-title em {
+  font-style: normal;
+  font-weight: 500;
   color: var(--accent);
 }
 
+/* Images and videos always have square corners, across the whole site */
 .cs figure {
   margin: 0;
 }
@@ -67,18 +62,15 @@
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 6px;
   background: var(--surface);
 }
 
 .cs figure video {
   display: block;
   width: 100%;
-  border-radius: 6px;
 }
 
 .cs .is-photo img {
-  border-radius: 0;
   box-shadow: none;
   background: none;
 }
@@ -180,7 +172,7 @@
   position: relative;
   height: 100%;
   overflow: hidden;
-  clip-path: inset(0 calc(var(--side) * (1 - var(--p, 0))) round calc(6px * (1 - var(--p, 0))));
+  clip-path: inset(0 calc(var(--side) * (1 - var(--p, 0))));
   background: var(--surface);
 }
 
@@ -190,7 +182,6 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 0;
 }
 
 /* ---------- Footer ---------- */
@@ -292,11 +283,11 @@
 }
 
 .cs-hook {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: clamp(30px, 3vw, 44px);
+  font-size: clamp(26px, 2.6vw, 38px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
   text-wrap: balance;
-  line-height: 1.1;
+  line-height: 1.15;
   color: var(--accent);
 }
 
@@ -347,10 +338,6 @@
   letter-spacing: -0.03em;
   text-wrap: balance;
   color: var(--text-strong);
-}
-
-.cs-turn em {
-  color: var(--accent);
 }
 
 /* ---------- Numbers: where the story has got to ---------- */
@@ -411,7 +398,6 @@
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
-  border-radius: 0;
 }
 
 .cs .cs-pair figcaption {
@@ -475,10 +461,9 @@
 
 .cs-stagger h3 + p {
   margin-top: 14px;
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 23px;
-  line-height: 1.25;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.35;
   color: var(--accent);
 }
 
@@ -523,10 +508,6 @@
   letter-spacing: -0.032em;
   text-wrap: pretty;
   color: var(--text-strong);
-}
-
-.cs-quote em {
-  color: var(--accent);
 }
 
 .cs .cs-quote figcaption {
@@ -583,7 +564,6 @@
 }
 
 .cs {
-  --radius: 14px;
   --brand-panel: var(--tint);
 }
 
@@ -625,7 +605,6 @@
   width: 100%;
   max-height: calc(100svh - var(--header-h) - 48px);
   margin-top: var(--step);
-  border-radius: var(--radius);
   background: var(--brand-panel);
 }
 
@@ -633,7 +612,6 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 0;
   background: none;
 }
 
@@ -644,7 +622,6 @@
   left: 13%;
   width: 92%;
   height: auto;
-  border-radius: 14px;
   box-shadow: 0 40px 90px -20px rgb(0 0 0 / 0.45);
   rotate: -9deg;
   transform-origin: 0 0;
@@ -673,7 +650,6 @@
 .cs-wall > div:nth-child(3) { translate: 0 -9%; }
 
 .cs .cs-wall img {
-  border-radius: 1.9vw;
   background: none;
   filter: drop-shadow(0 24px 40px rgb(80 20 0 / 0.22));
 }
@@ -692,10 +668,6 @@
   top: calc(50svh - 150px);
   align-self: start;
   margin: 96px 0;
-}
-
-.cs-pin-text h2 em {
-  color: var(--accent);
 }
 
 .cs-pin-text .cs-text {
@@ -721,13 +693,6 @@
 .cs .cs-pin-items img {
   width: 100%;
   height: auto;
-  border-radius: var(--radius);
-}
-
-.cs .cs-pin-items .is-phones img {
-  border: 9px solid #050505;
-  border-radius: 44px;
-  outline: 1px solid #3a3a38;
 }
 
 /* ---------- Row: drag, swipe or arrow keys ---------- */
@@ -757,7 +722,7 @@
   height: 48px;
   padding: 0;
   border: 1px solid #55524c;
-  border-radius: 50%;
+  border-radius: 0;
   background: none;
   color: var(--text-strong);
   cursor: pointer;
@@ -823,7 +788,6 @@
   height: clamp(300px, 40vw, 600px);
   max-width: none;
   object-fit: cover;
-  border-radius: var(--radius);
   pointer-events: none;
 }
 
@@ -862,10 +826,6 @@
   max-width: 16em;
 }
 
-.cs-h2 em {
-  color: var(--accent);
-}
-
 .cs-turn-text {
   max-width: 38em;
   margin: 28px auto 0;
@@ -896,7 +856,6 @@
   height: min(46vw, 78svh);
   min-height: 420px;
   margin-right: calc(var(--side) * -1);
-  border-radius: var(--radius) 0 0 var(--radius);
   background: var(--brand-panel);
 }
 
@@ -904,7 +863,6 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 0;
   background: none;
 }
 
@@ -921,7 +879,6 @@
   max-width: none;
   height: 100%;
   object-position: 0 0;
-  border-radius: 12px 0 0 0;
   box-shadow: 0 32px 80px -16px rgb(0 0 0 / 0.45);
 }
 
@@ -931,7 +888,6 @@
 
   .cs-split.is-flipped figure {
     margin: 0 0 0 calc(var(--side) * -1);
-    border-radius: 0 var(--radius) var(--radius) 0;
   }
 }
 
@@ -945,7 +901,6 @@
   width: 100%;
   height: 92svh;
   object-fit: cover;
-  border-radius: 0;
 }
 
 /* ---------- Board: cards or phones together on the client's colour ---------- */
@@ -959,14 +914,12 @@
   margin-top: var(--step);
   padding: clamp(32px, 6vw, 88px) clamp(20px, 5vw, 72px);
   overflow: hidden;
-  border-radius: var(--radius);
   background: var(--brand-panel);
 }
 
 .cs .cs-board img {
   width: 100%;
   height: auto;
-  border-radius: var(--radius);
 }
 
 .cs-board:is(.is-phones, .is-mixed) {
@@ -980,12 +933,6 @@
 }
 
 .cs-board.is-phones img:nth-child(2) { margin-top: 72px; }
-
-.cs .cs-board.is-phones img,
-.cs .cs-board.is-mixed img:first-child {
-  border: 8px solid #050505;
-  border-radius: 40px;
-}
 
 .cs-board.is-mixed {
   grid-template-rows: auto auto;
@@ -1014,7 +961,6 @@
   height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  border-radius: var(--radius);
 }
 
 .cs .cs-trio.is-square figure > :is(img, video) { aspect-ratio: 1; }
@@ -1045,7 +991,6 @@
   height: 0;
   min-height: 0;
   object-fit: cover;
-  border-radius: var(--radius);
 }
 
 .cs :is(.cs-trio, .cs-mosaic) figcaption {
@@ -1106,7 +1051,6 @@
   overflow: hidden;
   height: min(50vw, 76svh);
   min-height: 440px;
-  border-radius: var(--radius);
   background: var(--brand-panel);
 }
 
@@ -1128,7 +1072,6 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 0;
 }
 
 /* ---------- Stack: cards that pile up, captions still showing ---------- */
@@ -1150,7 +1093,6 @@
   max-height: 760px;
   overflow: hidden;
   border: 1px solid #33322f;
-  border-radius: var(--radius);
   background: var(--surface);
 }
 
@@ -1178,7 +1120,6 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 0;
 }
 
 /* ---------- Numbers as a list, quote centred ---------- */
@@ -1247,7 +1188,6 @@
 .cs-thumb {
   display: block;
   overflow: hidden;
-  border-radius: var(--radius);
 }
 
 .cs-thumb img {
@@ -1333,16 +1273,9 @@
   }
 
   .cs-wall > div { gap: 5vw; }
-  .cs .cs-wall img { border-radius: 4vw; }
-
   .cs-pin-text {
     position: static;
     margin: 0;
-  }
-
-  .cs .cs-pin-items .is-phones img {
-    border-width: 5px;
-    border-radius: 24px;
   }
 
   .cs .cs-track figure > :is(img, video) {
@@ -1380,7 +1313,6 @@
     min-height: 0;
     aspect-ratio: 4 / 3;
     margin-right: 0;
-    border-radius: var(--radius);
   }
 
   .cs-split figure.is-whole { aspect-ratio: 3 / 2; }
@@ -1435,14 +1367,20 @@
   .cs-board.is-phones { grid-template-columns: repeat(2, minmax(0, 1fr)); height: 400px; }
   .cs-board.is-phones img:nth-child(3) { display: none; }
 
-  .cs .cs-board.is-phones img,
-  .cs .cs-board.is-mixed img:first-child {
-    border-width: 5px;
-    border-radius: 24px;
-  }
-
   .cs-stack { --tab: 56px; }
   .cs .cs-stack figcaption { gap: 12px; padding: 14px 16px; font-size: 17px; }
 
   .cs-now.is-list dl > div { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Same tighter header as the homepage, so "Services" is not cut off on phones */
+@media (max-width: 640px) {
+  .s-nav-left { gap: 16px; }
+  .site-header .nav { gap: 12px; }
+  .site-header .nav-links { gap: 12px; }
+}
+
+@media (max-width: 380px) {
+  .s-nav-left { gap: 12px; }
+  .site-header .nav-links { gap: 9px; }
 }

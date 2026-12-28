@@ -203,7 +203,6 @@ ul {
   height: 64px;
   margin-bottom: 24px;
   border: 1px solid var(--rule);
-  border-radius: 50%;
   background: var(--banner);
 }
 
@@ -342,7 +341,6 @@ a.row:focus-visible .row-title {
   width: 32px;
   height: 32px;
   border: 1px solid var(--rule);
-  border-radius: 6px;
   background: var(--surface);
   font-size: 12px;
   font-weight: 500;
@@ -394,7 +392,6 @@ a.org:focus-visible .arrow {
   z-index: 20;
   width: 320px;
   aspect-ratio: 4 / 3;
-  border-radius: 8px;
   overflow: hidden;
   background: var(--surface);
   box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5);
@@ -422,7 +419,6 @@ a.org:focus-visible .arrow {
   display: grid;
   place-items: center;
   border: 1px solid var(--rule);
-  border-radius: inherit;
   font-size: 13px;
   color: var(--faint);
 }
@@ -505,7 +501,6 @@ a.org:focus-visible .arrow {
   left: 50%;
   translate: -50% 4px;
   padding: 4px 10px;
-  border-radius: 6px;
   background: var(--text-strong);
   color: var(--ground);
   font-size: 12px;

@@ -129,6 +129,32 @@
   }), { rootMargin: "0px 0px -12% 0px" });
   document.querySelectorAll(".h-tile").forEach((t) => io.observe(t));
 
+  // Clients: every few seconds one logo, picked at random, gives way to one waiting
+  const clients = document.querySelector(".h-clients ul");
+  let last = -1;
+  let inView = false;
+  new IntersectionObserver(([e]) => { inView = e.isIntersecting; }).observe(clients);
+  setInterval(() => {
+    if (!inView || document.hidden || clients.matches(":hover")) return;
+    const all = [...clients.children];
+    const shown = all.filter((li) => li.offsetParent);
+    const next = all[shown.length];
+    if (!next) return;
+    let i;
+    do { i = Math.floor(Math.random() * shown.length); } while (i === last);
+    last = i;
+    const old = shown[i];
+    old.classList.add("is-away");
+    setTimeout(() => {
+      next.classList.add("is-away");
+      old.replaceWith(next);
+      clients.append(old); // back of the queue
+      old.classList.remove("is-away");
+      next.getBoundingClientRect(); // so the fade in runs
+      next.classList.remove("is-away");
+    }, 600);
+  }, 2800);
+
   // Quote: split into words, then light them in step with the scroll
   const quote = document.querySelector("[data-light]");
   const walk = (node) => [...node.childNodes].forEach((c) => {

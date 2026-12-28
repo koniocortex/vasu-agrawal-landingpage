@@ -29,7 +29,7 @@
     "alt": "Hands on a laptop showing a Lesen.AI conversation summary beside the full thread"
   },
   "story": {
-    "title": "It all began with too many messages.",
+    "title": "One missed email can stop a production line.",
     "left": [
       "Lesen.AI is for the people who make things happen: operations managers, product leads and decision-makers who face an endless stream of messages, updates and alerts. In places like manufacturing, one missed email or late escalation can mean lost revenue or a stopped production line.",
       "Communication wasn’t the issue. Too much of it, spread across too many tools, was. So the question became: how can leaders act faster on what matters, without having to read everything?"
@@ -84,7 +84,7 @@
     {
       "layout": "statement",
       "kind": "photo",
-      "title": "Then the noise became a <em>signal</em>",
+      "title": "Less noise, more <em>signal</em>",
       "text": [],
       "images": [
         {
@@ -119,7 +119,7 @@
   ],
   "numbers": {
     "layout": "columns",
-    "title": "Today, it’s time back.",
+    "title": "Time back in the day",
     "items": [
       [
         "40%",
