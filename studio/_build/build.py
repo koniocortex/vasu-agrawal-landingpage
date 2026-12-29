@@ -20,7 +20,7 @@ from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 STUDIO = HERE.parent
-ORDER = ["bharatsure", "lesen-ai", "holly-health", "coursera", "avistrat", "aamra", "budyii", "leegality", "deutsche-agrarfinanz", "skaya", "foss-health"]
+ORDER = ["bharatsure", "lesen-ai", "holly-health", "coursera", "avistrat", "aamra", "budyii", "leegality", "deutsche-agrarfinanz", "skaya", "cumin-co", "foss-health"]
 
 # kind of images: photo, screen (a flat interface), whole (never crop), cards
 # (small interface cards), phones (phone screens), mixed (a phone, then cards),
@@ -31,10 +31,10 @@ SINGLE, SMALL = {"photo", "screen", "whole"}, {"cards", "phones", "mixed"}
 # small ones then a large tile; two and three: equal tiles. Rows hold two or
 # three columns. Every project in ORDER must appear once.
 WORK = [
-    ("big",   ["budyii", "aamra", "foss-health"]),
-    ("three", ["bharatsure", "holly-health", "lesen-ai"]),
+    ("big",   ["budyii", "aamra", "cumin-co"]),
+    ("three", ["bharatsure", "holly-health", "foss-health"]),
     ("right", ["leegality", "deutsche-agrarfinanz", "skaya"]),
-    ("two",   ["avistrat", "coursera"]),
+    ("three", ["lesen-ai", "avistrat", "coursera"]),
 ]
 
 LAYOUTS = {

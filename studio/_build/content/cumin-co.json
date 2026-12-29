@@ -1,0 +1,121 @@
+{
+  "name": "Cumin Co",
+  "description": "A product launch and a festive makeover for an Indian kitchenware brand.",
+  "colours": {
+    "brand-panel": "#20472b",
+    "tint": "#20472b"
+  },
+  "title": "Two quick turns in a busy <em>kitchen</em>",
+  "facts": [
+    [
+      "Services",
+      "Launch pages, festive page design"
+    ],
+    [
+      "Sector",
+      "Kitchenware, e-commerce"
+    ],
+    [
+      "Timeline",
+      "October 2026"
+    ],
+    [
+      "Platform",
+      "Web, mobile"
+    ]
+  ],
+  "hero": {
+    "file": "hero.jpg",
+    "alt": "The Treble pressure cooker in deep green, seen from above"
+  },
+  "story": {
+    "title": "One launch. One festival. Four weeks.",
+    "left": [
+      "Cumin Co makes cookware that people like to leave out on the counter. In autumn 2026 it had two big moments close together: Diwali, and its first pressure cooker, called Treble."
+    ],
+    "right": [
+      "baagh designed the pages for both. Each had to feel like an event in its own right, and still belong to the same shop."
+    ]
+  },
+  "scenes": [
+    {
+      "layout": "panel",
+      "kind": "photo",
+      "title": "Keep the lid on",
+      "text": [
+        "Treble first appeared as a teaser. One page gathers a waitlist while the cooker is still a secret, then opens up to show the product when it’s time."
+      ],
+      "images": [
+        {
+          "file": "placeholder-teaser.jpg",
+          "alt": "Placeholder for the Treble teaser and waitlist page"
+        }
+      ]
+    },
+    {
+      "layout": "board",
+      "kind": "phones",
+      "title": "Start with the <em>whistle</em>",
+      "text": [
+        "Everyone who grew up with a pressure cooker knows its sound. The launch page opens there, in the dark, and lets the noise fade before it brings in the dial.",
+        "From then on, one idea gets one screen."
+      ],
+      "images": [
+        {
+          "file": "phone-kitchen.jpg",
+          "alt": "A dark screen about the sounds of an Indian kitchen, with steam rising below"
+        },
+        {
+          "file": "phone-dial.jpg",
+          "alt": "A close view of the green pressure dial with its three settings"
+        },
+        {
+          "file": "phone-valve.jpg",
+          "alt": "The safety valve taken apart, piece by piece"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "kind": "photo",
+      "title": "Let the dial do the talking",
+      "text": [
+        "The dial replaces the counting and the guesswork. So the page brings you in close, near enough to see the three settings, and explains what each part does."
+      ],
+      "images": [
+        {
+          "file": "cooker.jpg",
+          "alt": "The Treble pressure cooker in deep green"
+        },
+        {
+          "file": "dial.jpg",
+          "alt": "The pressure dial from above, set between steam, cook and express"
+        }
+      ]
+    },
+    {
+      "layout": "stack",
+      "kind": "photo",
+      "title": "Dressed for <em>Diwali</em>",
+      "text": [
+        "For the festive season, the shop changed its colours. A new palette carries across the gifting page and the homepage, so choosing a present feels different from an ordinary order."
+      ],
+      "images": [
+        {
+          "file": "placeholder-gifting.jpg",
+          "alt": "Placeholder for the festive gifting page",
+          "caption": "Gifting page"
+        },
+        {
+          "file": "placeholder-festive-home.jpg",
+          "alt": "Placeholder for the festive homepage",
+          "caption": "Festive homepage"
+        }
+      ]
+    }
+  ],
+  "more": [
+    "aamra",
+    "skaya"
+  ]
+}
