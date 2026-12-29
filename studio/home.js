@@ -16,7 +16,7 @@
     else if (!calm) clip.play().catch(() => {});
   });
 
-  // Beside the cursor, on whichever side has room, always inside the rails
+  // Beside the cursor, on whichever side has room, always inside the list
   const at = { x: 0, y: 0 };
   const to = { x: 0, y: 0 };
   let frame = 0;

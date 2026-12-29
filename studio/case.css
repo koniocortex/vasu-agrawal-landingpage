@@ -21,7 +21,7 @@
   --brand-ink: #edeae4;
   --tint: var(--surface);
   --lift: 0 2px 6px rgb(40 28 12 / 0.05), 0 32px 64px -24px rgb(40 28 12 / 0.22);
-  --side: var(--inset); /* text edge to rail, see studio.css */
+  --side: var(--inset); /* page margin, see studio.css */
   --sec: clamp(88px, 9.5vw, 144px);
   overflow-x: clip;
 }
@@ -156,7 +156,7 @@
   color: var(--text);
 }
 
-/* The hero sits in the column, then opens to the rails as it scrolls up.
+/* The hero sits in the column, then opens to the window's edges as it scrolls up.
    --p (0 → 1) comes from case.js. */
 .cs-expand {
   margin: 0;
@@ -1390,16 +1390,4 @@
   .cs .cs-stack figcaption { gap: 12px; padding: 14px 16px; font-size: 17px; }
 
   .cs-now.is-list dl > div { grid-template-columns: minmax(0, 1fr); }
-}
-
-/* Same tighter header as the homepage, so "Services" is not cut off on phones */
-@media (max-width: 640px) {
-  .s-nav-left { gap: 16px; }
-  .site-header .nav { gap: 12px; }
-  .site-header .nav-links { gap: 12px; }
-}
-
-@media (max-width: 380px) {
-  .s-nav-left { gap: 12px; }
-  .site-header .nav-links { gap: 9px; }
 }

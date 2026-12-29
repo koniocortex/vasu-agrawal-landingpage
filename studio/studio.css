@@ -2,44 +2,25 @@
    Structure: line + montage hero, the story under a phonetic eyebrow,
    then the work as a bento grid of tiles. */
 
-/* ---------- Rails: two vertical lines that hold every page ----------
-   --rail   window edge to line       --rails  line to line
-   --inset  line to text. Images and colour bands may touch the lines.
-   The lines run through <main> only (contact included): the header and footer keep the same
-   margins without them, each closed by a stroke across the whole window.
-   Below 1280px there are no lines, only the page margin (--inset). */
+/* ---------- Page margin: one generous margin holds every page ----------
+   --inset  window edge to content, the same for header, sections and footer.
+            Phones 16 to 40px, then growing to 128px at 1280, then a tenth of
+            the window, until the content reaches 1728px and stays centred.
+   Large images and colour bands ignore it and run to the window's edges.
+   A stroke across the window opens the footer. */
 
 :is(.home, .cs) {
   --line: #3a3936;
-  --rail: 0px;
-  --rails: 100%;
-  --inset: clamp(16px, 4.5vw, 56px);
+  --inset: clamp(16px, 4.5vw, 40px);
+  --header-h: 72px; /* the same on phones, so logo and button have room */
+}
+
+@media (min-width: 901px) {
+  :is(.home, .cs) { --inset: calc(40px + (100vw - 900px) * 0.232); }
 }
 
 @media (min-width: 1280px) {
-  :is(.home, .cs) {
-    --rail: 64px;
-    --rails: min(100% - 2 * var(--rail), 1680px);
-    --inset: clamp(28px, 2.2vw, 40px);
-  }
-
-  :is(.home, .cs) main::before {
-    content: "";
-    position: absolute;
-    z-index: 5;
-    inset: 0;
-    width: var(--rails);
-    margin-inline: auto;
-    border-inline: 1px solid var(--line);
-    pointer-events: none;
-  }
-}
-
-@media (min-width: 1920px) {
-  :is(.home, .cs) {
-    --rail: 96px;
-    --rails: min(100% - 2 * var(--rail), 1920px);
-  }
+  :is(.home, .cs) { --inset: max(10vw, (100vw - 1728px) / 2); }
 }
 
 :is(.home, .cs) main {
@@ -48,28 +29,23 @@
   border-bottom: 1px solid var(--line);
 }
 
-:is(.home, .cs) .site-header { border-bottom-color: var(--line); }
+/* No stroke under the header, only the glass. header.js adds .is-away while
+   scrolling down; a keyboard user inside the header keeps it in view */
+:is(.home, .cs) .site-header { border-bottom: 0; }
+
+:is(.home, .cs) .site-header.is-away:not(:has(:focus-visible)) {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.home, .cs) .site-header.is-away:not(:has(:focus-visible)) { transform: none; pointer-events: none; }
+}
 
 :is(.home, .cs) .wrap {
-  width: var(--rails);
+  width: 100%;
   max-width: none;
   padding-inline: var(--inset);
-}
-
-/* Edge-to-edge sections run from line to line */
-.cs main > :is(.cs-expand, .cs-bleed, .cs-pair, .cs-quote, .cs-slider) {
-  width: var(--rails);
-  margin-inline: auto;
-}
-
-.cs :is(.cs-quote, .cs-slider) .wrap { width: 100%; }
-
-@media (max-width: 380px) {
-  :is(.home, .cs) .nav { gap: 8px; }
-  :is(.home, .cs) .s-nav-left { gap: 12px; }
-  :is(.home, .cs) .nav-links { gap: 10px; }
-  :is(.home, .cs) :is(.nav-links, .nav-cta) { font-size: 13px; }
-  :is(.home, .cs) .nav-cta .arrow { display: none; }
 }
 
 /* ---------- Header: the personal site's reveal bar, with the logo first ---------- */
@@ -86,8 +62,201 @@
 }
 
 .s-logo img {
-  height: 24px;
+  height: 36px;
   width: auto;
+}
+
+/* ---------- Menu: full screen at every size, built by header.js ---------- */
+
+@media (scripting: enabled) {
+  .site-header :is(.nav-links, .nav-cta) { display: none; }
+}
+
+.s-menu-btn {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 12px;
+  height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 0;
+  background: color-mix(in srgb, var(--text-strong) 11%, transparent);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-strong);
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.s-menu-btn:hover { background: color-mix(in srgb, var(--text-strong) 20%, transparent); }
+
+.s-menu :is(a, button):focus-visible,
+.s-menu-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* "Menu" rolls over to "Close" while the two strokes cross */
+.s-menu-word {
+  display: grid;
+  height: 1.4em;
+  line-height: 1.4;
+  text-align: left;
+  overflow: hidden;
+}
+
+.s-menu-word span {
+  grid-area: 1 / 1;
+  transition: translate 0.7s var(--glide);
+}
+
+.s-menu-word span:last-child { translate: 0 110%; }
+
+.s-menu-icon {
+  position: relative;
+  width: 20px;
+  height: 12px;
+}
+
+.s-menu-icon i {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: currentColor;
+  transition: translate 0.7s var(--glide), rotate 0.7s var(--glide);
+}
+
+.s-menu-icon i:first-child { top: 1px; }
+.s-menu-icon i:last-child { top: 9px; }
+
+.s-menu[open] .s-menu-word span:first-child { translate: 0 -110%; }
+.s-menu[open] .s-menu-word span:last-child { translate: 0; }
+.s-menu[open] .s-menu-icon i:first-child { translate: 0 4px; rotate: 45deg; }
+.s-menu[open] .s-menu-icon i:last-child { translate: 0 -4px; rotate: -45deg; }
+
+.s-menu,
+.site-header { --glide: cubic-bezier(0.2, 0.7, 0.1, 1); }
+
+.s-menu {
+  flex-direction: column;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--ground);
+  color: var(--text);
+  overflow: hidden auto;
+  clip-path: circle(0 at var(--ox, 100%) var(--oy, 0));
+  transition: clip-path 0.7s cubic-bezier(0.7, 0, 0.2, 1), display 0.7s allow-discrete, overlay 0.7s allow-discrete;
+}
+
+.s-menu[open] {
+  display: flex;
+  clip-path: circle(150vmax at var(--ox, 100%) var(--oy, 0));
+  transition-duration: 1s;
+}
+
+.s-menu::backdrop { background: none; }
+
+html:has(.s-menu[open]) { overflow: hidden; }
+
+.s-menu .nav { flex: none; }
+
+.s-menu-links {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-block: 12px;
+  list-style: none;
+}
+
+.s-menu-links a {
+  display: block;
+  font-size: clamp(34px, min(15vw, 12.5svh), 124px);
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+  color: var(--text-strong);
+  transition: opacity 0.45s ease;
+}
+
+.s-menu-mask {
+  display: block;
+  padding: 0.02em 0.05em 0.1em;
+  overflow: clip;
+}
+
+.s-menu-mask span {
+  display: block;
+  translate: 0 120%;
+  transition: translate 0.4s ease;
+}
+
+.s-menu[open] .s-menu-mask span {
+  translate: 0;
+  transition: translate 1.1s var(--glide) calc(0.25s + var(--i) * 0.06s);
+}
+
+.s-menu-links [aria-current] { color: var(--accent); }
+
+@media (hover: hover) {
+  .s-menu-links:has(a:hover) a:not(:hover) { opacity: 0.28; }
+}
+
+.s-menu-foot {
+  display: flex;
+  flex: none;
+  justify-content: space-between;
+  gap: 12px 32px;
+  padding-block: 22px calc(22px + env(safe-area-inset-bottom));
+  font-size: 15px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.s-menu[open] .s-menu-foot {
+  opacity: 1;
+  transition: opacity 0.7s ease 0.55s;
+}
+
+.s-menu-foot :is(ul, p) {
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  line-height: 28px;
+}
+
+.s-menu-foot a { color: var(--muted); }
+.s-menu-foot a:hover { color: var(--text-strong); }
+
+/* Where the menu starts from, each time it opens */
+@starting-style {
+  .s-menu[open] { clip-path: circle(0 at var(--ox, 100%) var(--oy, 0)); }
+  .s-menu[open] .s-menu-mask span { translate: 0 120%; }
+  .s-menu[open] .s-menu-foot { opacity: 0; }
+  .s-menu[open] .s-menu-word span:first-child { translate: 0; }
+  .s-menu[open] .s-menu-word span:last-child { translate: 0 110%; }
+  .s-menu[open] .s-menu-icon i { translate: 0; rotate: 0deg; }
+}
+
+@media (max-width: 640px) {
+  .s-menu-btn { height: 40px; padding: 0 14px; }
+  .s-menu-foot { flex-direction: column; align-items: center; }
+  .s-menu-foot :is(ul, p) { gap: 24px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .s-menu, .s-menu * { transition: none !important; }
 }
 
 /* ---------- Hero: line left, montage right ---------- */
@@ -520,7 +689,7 @@
   }
 
   .s-logo img {
-    height: 20px;
+    height: 28px;
   }
 
   .s-hero {

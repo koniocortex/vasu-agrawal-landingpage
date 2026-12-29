@@ -6,18 +6,14 @@
    throughout: a highlight is orange and a step heavier, never another font. */
 
 .home {
-  --page: min(100vw - 2 * var(--rail), 1680px); /* sizes the hero */
+  --page: calc(100vw - 2 * var(--inset)); /* content width, sizes the hero */
   --gutter: clamp(16px, 2.8vw, 48px);
   --gap: clamp(12px, 1.7vw, 28px);
-  --huge: calc(var(--page) * 0.095);
+  --huge: calc(var(--page) * 0.093);
   --title: clamp(34px, 4.2vw, 72px);
   --lead: clamp(24px, 2.2vw, 38px);
   --beat: clamp(104px, 13vw, 220px);
   overflow-x: clip;
-}
-
-@media (min-width: 1920px) {
-  .home { --page: min(100vw - 2 * var(--rail), 1920px); }
 }
 
 .home em {
@@ -42,29 +38,33 @@
   color: var(--text-strong);
 }
 
-/* ---------- Hero ---------- */
+/* ---------- Hero ----------
+   The montage is always square and starts at the exact centre of the window.
+   Its height leads: the window less an equal margin above and below, 1080px at
+   most. Where half the window is narrower than that, it stops 40px short of
+   the right edge and stays centred, so top and bottom still match. */
 
 .h-hero {
+  --top: calc(var(--header-h) + 12px);
+  --tall: max(100svh, 560px);
+  --square: min(var(--tall) - 2 * var(--top), 50vw - 40px, 1080px);
   display: grid;
-  grid-template-columns: minmax(0, 1fr) calc(var(--page) * 0.42);
-  gap: var(--gap);
-  height: 100svh;
-  min-height: 560px;
-  padding-top: calc(var(--header-h) + 12px);
-  padding-bottom: var(--gutter);
+  grid-template-columns: 50% var(--square);
+  grid-template-rows: var(--square);
+  align-content: center;
+  height: var(--tall);
 }
 
 .h-hero-text {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 32px;
 }
 
 .h-line {
   position: relative;
   z-index: 1;
-  font-size: min(var(--huge), 20svh);
+  font-size: min(var(--huge), (var(--square) - 72px) / 3.7);
   margin-left: -0.05em;
 }
 
@@ -110,7 +110,6 @@
 
 .h-hero-note {
   max-width: 21em;
-  padding-top: 12px;
   font-size: 17px;
   line-height: 1.45;
   text-wrap: pretty;
@@ -297,6 +296,20 @@
   display: flex;
   justify-content: center;
   margin-top: clamp(56px, 6vw, 104px);
+}
+
+/* Outlined in white, filled on hover */
+.h-more .h-send {
+  padding: 13px 27px;
+  border: 1px solid var(--text-strong);
+  background: transparent;
+  color: var(--text-strong);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.h-more .h-send:is(:hover, :active) {
+  background: var(--text-strong);
+  color: #141414;
 }
 
 /* ---------- Work page: a bento of two and three columns ---------- */
@@ -683,14 +696,15 @@ li:has([aria-expanded="true"]) .h-clip {
 }
 
 @media (max-width: 900px) {
-  /* The longest line just fits between the rails */
-  .home { --huge: min((var(--page) - 2 * var(--inset)) * 0.192, 140px); }
+  /* The longest line just fits between the margins */
+  .home { --huge: min(var(--page) * 0.192, 140px); }
 
   .h-hero {
     display: flex;
     flex-direction: column;
     height: auto;
     min-height: 100svh;
+    padding-block: var(--top) var(--gutter);
     gap: 28px;
   }
 
@@ -707,8 +721,6 @@ li:has([aria-expanded="true"]) .h-clip {
 }
 
 @media (max-width: 640px) {
-  .home .s-nav-left { gap: 16px; }
-  .home .nav-links { gap: 12px; font-size: 14px; }
   .h-clients ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .h-grid { display: flex; flex-direction: column; }
   .h-col { display: contents; }
