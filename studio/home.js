@@ -16,7 +16,7 @@
     else if (!calm) clip.play().catch(() => {});
   });
 
-  // Beside the cursor, on whichever side has room, always inside the window
+  // Beside the cursor, on whichever side has room, always inside the rails
   const at = { x: 0, y: 0 };
   const to = { x: 0, y: 0 };
   let frame = 0;
@@ -33,7 +33,8 @@
   const aim = (x, y, jump) => {
     const size = parseFloat(getComputedStyle(rows.find((r) => !isOpen(r)).querySelector(".h-clip")).width);
     const right = x + 28;
-    to.x = right + size <= innerWidth - 16 ? right : Math.max(16, x - 28 - size);
+    const box = list.getBoundingClientRect();
+    to.x = right + size <= box.right ? right : Math.max(box.left, x - 28 - size);
     to.y = Math.max(80, Math.min(y - size / 2, innerHeight - size - 16));
     if (jump || calm) { Object.assign(at, to); place(); } else if (!frame) frame = requestAnimationFrame(glide);
   };
@@ -119,15 +120,6 @@
     document.querySelectorAll("video[autoplay]").forEach((v) => { v.autoplay = false; v.pause(); });
     return;
   }
-
-  // Work images uncover from the top, once
-  document.documentElement.classList.add("has-motion");
-  const io = new IntersectionObserver((entries) => entries.forEach((e) => {
-    if (!e.isIntersecting) return;
-    e.target.classList.add("is-seen");
-    io.unobserve(e.target);
-  }), { rootMargin: "0px 0px -12% 0px" });
-  document.querySelectorAll(".h-tile").forEach((t) => io.observe(t));
 
   // Clients: every few seconds one logo, picked at random, gives way to one waiting
   const clients = document.querySelector(".h-clients ul");

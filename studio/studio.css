@@ -2,6 +2,76 @@
    Structure: line + montage hero, the story under a phonetic eyebrow,
    then the work as a bento grid of tiles. */
 
+/* ---------- Rails: two vertical lines that hold every page ----------
+   --rail   window edge to line       --rails  line to line
+   --inset  line to text. Images and colour bands may touch the lines.
+   The lines run through <main> only (contact included): the header and footer keep the same
+   margins without them, each closed by a stroke across the whole window.
+   Below 1280px there are no lines, only the page margin (--inset). */
+
+:is(.home, .cs) {
+  --line: #3a3936;
+  --rail: 0px;
+  --rails: 100%;
+  --inset: clamp(16px, 4.5vw, 56px);
+}
+
+@media (min-width: 1280px) {
+  :is(.home, .cs) {
+    --rail: 64px;
+    --rails: min(100% - 2 * var(--rail), 1680px);
+    --inset: clamp(28px, 2.2vw, 40px);
+  }
+
+  :is(.home, .cs) main::before {
+    content: "";
+    position: absolute;
+    z-index: 5;
+    inset: 0;
+    width: var(--rails);
+    margin-inline: auto;
+    border-inline: 1px solid var(--line);
+    pointer-events: none;
+  }
+}
+
+@media (min-width: 1920px) {
+  :is(.home, .cs) {
+    --rail: 96px;
+    --rails: min(100% - 2 * var(--rail), 1920px);
+  }
+}
+
+:is(.home, .cs) main {
+  display: flow-root;
+  position: relative;
+  border-bottom: 1px solid var(--line);
+}
+
+:is(.home, .cs) .site-header { border-bottom-color: var(--line); }
+
+:is(.home, .cs) .wrap {
+  width: var(--rails);
+  max-width: none;
+  padding-inline: var(--inset);
+}
+
+/* Edge-to-edge sections run from line to line */
+.cs main > :is(.cs-expand, .cs-bleed, .cs-pair, .cs-quote, .cs-slider) {
+  width: var(--rails);
+  margin-inline: auto;
+}
+
+.cs :is(.cs-quote, .cs-slider) .wrap { width: 100%; }
+
+@media (max-width: 380px) {
+  :is(.home, .cs) .nav { gap: 8px; }
+  :is(.home, .cs) .s-nav-left { gap: 12px; }
+  :is(.home, .cs) .nav-links { gap: 10px; }
+  :is(.home, .cs) :is(.nav-links, .nav-cta) { font-size: 13px; }
+  :is(.home, .cs) .nav-cta .arrow { display: none; }
+}
+
 /* ---------- Header: the personal site's reveal bar, with the logo first ---------- */
 
 .s-nav-left {
@@ -398,7 +468,7 @@
   align-items: center;
   text-align: center;
   padding-top: 200px;
-  padding-bottom: 56px;
+  padding-bottom: clamp(96px, 11vw, 176px);
 }
 
 .s-footer-title {
@@ -432,6 +502,15 @@
   font-size: 13px;
   color: var(--faint);
 }
+
+/* The footer proper: links and watermark, under the line that closes <main> */
+.s-end .s-footer-foot {
+  margin-top: 0;
+  border-top: 0;
+  padding-block: 24px;
+}
+
+.s-end .watermark { padding-top: clamp(24px, 4vw, 64px); }
 
 /* ---------- Small screens ---------- */
 

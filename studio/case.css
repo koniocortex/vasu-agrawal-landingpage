@@ -21,7 +21,7 @@
   --brand-ink: #edeae4;
   --tint: var(--surface);
   --lift: 0 2px 6px rgb(40 28 12 / 0.05), 0 32px 64px -24px rgb(40 28 12 / 0.22);
-  --side: max(var(--gutter), (100vw - var(--max)) / 2 + var(--gutter));
+  --side: var(--inset); /* text edge to rail, see studio.css */
   --sec: clamp(88px, 9.5vw, 144px);
   overflow-x: clip;
 }
@@ -39,11 +39,6 @@
   background: var(--ground);
   color: var(--text);
   color-scheme: dark;
-}
-
-/* On a dark page the footer needs its own edge */
-.cs-dark .cs-dark {
-  border-top: 1px solid var(--rule);
 }
 
 /* Highlights: orange and a step heavier, a few words per heading */
@@ -161,7 +156,7 @@
   color: var(--text);
 }
 
-/* The hero sits in the column, then opens to full bleed as it scrolls up.
+/* The hero sits in the column, then opens to the rails as it scrolls up.
    --p (0 → 1) comes from case.js. */
 .cs-expand {
   margin: 0;

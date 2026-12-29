@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="studio.css">
   <link rel="stylesheet" href="home.css">
+  <script src="tiles.js" defer></script>
   <script src="home.js" defer></script>
 </head>
 <body id="top" class="studio home">
@@ -24,7 +25,7 @@
         <a class="s-logo" href="#top" aria-label="studio baagh home"><img src="../assets/baagh-logo.svg" alt="baagh" width="110" height="30"></a>
         <div class="nav-links">
           <a href="#about">About</a>
-          <a href="#work">Work</a>
+          <a href="work/">Work</a>
           <a href="#services">Services</a>
         </div>
       </div>
@@ -100,11 +101,6 @@
             <span class="h-tile-name">Lesen.AI</span>
             <span class="h-tile-line">Designing for clarity in the chaos of communication</span>
           </a>
-          <a class="h-tile t-7" href="deutsche-agrarfinanz/">
-            <span class="h-pic"><img src="assets/work/deutsche-agrarfinanz.jpg" alt="" width="1600" height="1280" loading="lazy"></span>
-            <span class="h-tile-name">Deutsche Agrarfinanz</span>
-            <span class="h-tile-line">Farm finance that keeps time with the harvest</span>
-          </a>
         </div>
         <div class="h-col">
           <a class="h-tile t-2" href="aamra/">
@@ -122,13 +118,9 @@
             <span class="h-tile-name">Leegality</span>
             <span class="h-tile-line">Teaching a design system to explain itself</span>
           </a>
-          <a class="h-tile t-8" href="skaya/">
-            <span class="h-pic"><img src="assets/work/skaya.jpg" alt="" width="1600" height="1280" loading="lazy"></span>
-            <span class="h-tile-name">Skaya</span>
-            <span class="h-tile-line">A travel brand that starts with the host</span>
-          </a>
         </div>
       </div>
+      <p class="h-more wrap"><a class="h-send" href="work/">View all work<span aria-hidden="true"> →</span></a></p>
     </section>
 
     <!-- Quote: lights up word by word as it scrolls through -->
@@ -158,9 +150,8 @@
           <video class="h-clip" src="assets/services/usability.mp4" poster="assets/services/usability.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></li>
       </ul>
     </section>
-  </main>
 
-  <footer id="contact" class="h-contact wrap">
+  <section id="contact" class="h-contact wrap">
     <div class="h-contact-grid">
       <div>
         <h2 class="h-title">Ready to <em>roar</em><br>into the future?</h2>
@@ -182,17 +173,20 @@
         <p class="h-status" role="status"></p>
       </form>
     </div>
-    <div class="s-footer-foot">
+  </section>
+  </main>
+
+  <footer class="s-end">
+    <div class="s-footer-foot wrap">
       <div class="foot-links">
         <a href="https://www.linkedin.com/company/studio-baagh" target="_blank" rel="noopener">LinkedIn</a>
         <a href="../">Vasu Agrawal</a>
       </div>
       <span>© 2026 Koniocortex</span>
     </div>
-  </footer>
-
   <div class="wrap watermark" aria-hidden="true">
     <img src="../assets/baagh-logo.svg" alt="" width="294" height="80">
   </div>
+  </footer>
 </body>
 </html>

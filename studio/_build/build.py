@@ -20,12 +20,22 @@ from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 STUDIO = HERE.parent
-ORDER = ["bharatsure", "lesen-ai", "holly-health", "coursera", "avistrat", "aamra", "budyii", "leegality", "deutsche-agrarfinanz", "skaya"]
+ORDER = ["bharatsure", "lesen-ai", "holly-health", "coursera", "avistrat", "aamra", "budyii", "leegality", "deutsche-agrarfinanz", "skaya", "foss-health"]
 
 # kind of images: photo, screen (a flat interface), whole (never crop), cards
 # (small interface cards), phones (phone screens), mixed (a phone, then cards),
 # wall (six cards for the tilted wall)
 SINGLE, SMALL = {"photo", "screen", "whole"}, {"cards", "phones", "mixed"}
+
+# The Work page, row by row. big: a large tile then two small ones; right: two
+# small ones then a large tile; two and three: equal tiles. Rows hold two or
+# three columns. Every project in ORDER must appear once.
+WORK = [
+    ("big",   ["budyii", "aamra", "foss-health"]),
+    ("three", ["bharatsure", "holly-health", "lesen-ai"]),
+    ("right", ["leegality", "deutsche-agrarfinanz", "skaya"]),
+    ("two",   ["avistrat", "coursera"]),
+]
 
 LAYOUTS = {
     "panel":     ("Panel", "A small label and a large thought, then one big image.", "1 image and text"),
@@ -73,7 +83,7 @@ def fits(scene):
 
 def slots(d):
     """The swappable parts of a page: scenes, then numbers, then the quote."""
-    out = [(s, fits(s)) for s in d["scenes"]] + [(d["numbers"], ["columns", "list"])]
+    out = [(s, fits(s)) for s in d["scenes"]] + ([(d["numbers"], ["columns", "list"])] if d.get("numbers") else [])
     return out + ([(d["quote"], ["left", "centre"])] if d.get("quote") else [])
 
 
@@ -265,6 +275,26 @@ def more(d):
     return f'<section class="wrap cs-more">\n<h2 class="cs-h2">More work</h2>\n<div class="cs-more-grid">\n{out}</div>\n</section>'
 
 
+def work():
+    """The Work page: every case study in a bento grid."""
+    placed = [p for _, ps in WORK for p in ps]
+    if sorted(placed) != sorted(ORDER):
+        sys.exit("WORK must list every project in ORDER exactly once. Check: " + ", ".join(set(placed) ^ set(ORDER)))
+    rows = ""
+    for kind, ps in WORK:
+        large = {"big": 0, "right": 2}.get(kind)
+        lazy = "" if kind == "big" else ' loading="lazy"'
+        rows += f'<div class="w-row w-{kind}">\n'
+        for k, p in enumerate(ps):
+            d = load(p)
+            w, h = Image.open(STUDIO / f"assets/work/{p}.jpg").size
+            rows += (f'<a class="h-tile{" w-large" if k == large else ""}" href="../{p}/"><span class="h-pic"><img src="../assets/work/{p}.jpg" alt="" width="{w}" height="{h}"{lazy}></span>'
+                     f'<span class="h-tile-name">{d["name"]}</span><span class="h-tile-line">{plain(d["title"])}</span></a>\n')
+        rows += "</div>\n"
+    (STUDIO / "work").mkdir(exist_ok=True)
+    (STUDIO / "work/index.html").write_text((HERE / "work.template.html").read_text().replace("{{rows}}", rows))
+
+
 def shell(d, p, body, preview=""):
     t = (HERE / "template.html").read_text()
     put = {
@@ -306,6 +336,7 @@ def build():
             opts.append(f'<div data-slot="{k}" data-default="{s["layout"]}" data-title="{name}">{t}</div>')
         tool = f'<meta name="robots" content="noindex"><link rel="stylesheet" href="preview.css"><script>window.PROJECT = "{p}"</script><script src="preview.js" defer></script>\n  '
         (HERE / f"{p}.html").write_text(shell(d, p, "\n\n".join(opts + [more(d)]), tool))
+    work()
     library()
     print("Built", ", ".join(ORDER))
 

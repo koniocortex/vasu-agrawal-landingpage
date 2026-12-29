@@ -1,0 +1,178 @@
+{
+  "name": "Foss Health",
+  "description": "A redesigned eye care record, a design system and a new website for Foss Health, made with The Design Project.",
+  "colours": {
+    "brand-panel": "#19618c",
+    "tint": "#1d3a4d"
+  },
+  "title": "Clearer screens for busy <em>eye clinics</em>",
+  "facts": [
+    [
+      "Services",
+      "Product design, design system, website"
+    ],
+    [
+      "Sector",
+      "Healthcare, ophthalmology"
+    ],
+    [
+      "Duration",
+      "8 months"
+    ],
+    [
+      "In partnership with",
+      "The Design Project"
+    ]
+  ],
+  "hero": {
+    "file": "hero.jpg",
+    "alt": "A doctor marks an eye diagram on a tablet during an exam"
+  },
+  "story": {
+    "title": "Every eye exam asks a lot of a screen.",
+    "left": [
+      "Foss Health makes electronic health records for eye clinics and hospitals. A single visit can pass through the front desk, an optometrist and a doctor, and the software has to keep up with all of them.",
+      "The company is based in Bangalore and had its sights on the UAE and North America. The product needed to meet new expectations there, on privacy, on accessibility and on how good software should feel."
+    ],
+    "right": [
+      "baagh worked on this together with The Design Project, as the first dedicated design team on the product. We started with an audit of the whole platform and workshops with the people behind it.",
+      "From there we redesigned the core product, built a design system for the in-house team to run with, and later gave the company a new website."
+    ]
+  },
+  "scenes": [
+    {
+      "layout": "panel",
+      "kind": "photo",
+      "title": "The patient, at a glance",
+      "text": [
+        "Doctors don’t have time to go looking. The patient overview brings complaints, history, past readings and test results together, so the story is there before the conversation starts."
+      ],
+      "images": [
+        {
+          "file": "tablet.jpg",
+          "alt": "The patient overview on a tablet, held across a consulting desk"
+        }
+      ]
+    },
+    {
+      "layout": "slider",
+      "kind": "photo",
+      "title": "One visit, <em>start to finish</em>",
+      "text": [
+        "We followed the patient through the clinic and designed each step for the person doing it, on the device they would have in hand."
+      ],
+      "images": [
+        {
+          "file": "visit-book.jpg",
+          "alt": "Creating an appointment on a phone",
+          "caption": "Booking an appointment"
+        },
+        {
+          "file": "visit-desk.jpg",
+          "alt": "Taking a payment on a tablet at the front desk",
+          "caption": "Billing at the front desk",
+          "position": "left center"
+        },
+        {
+          "file": "visit-complaint.jpg",
+          "alt": "Entering the main complaint on a tablet with a keyboard",
+          "caption": "Noting what’s wrong"
+        },
+        {
+          "file": "visit-prescribe.jpg",
+          "alt": "Choosing medicines on a tablet",
+          "caption": "Prescribing treatment"
+        }
+      ]
+    },
+    {
+      "layout": "switcher",
+      "kind": "photo",
+      "title": "A system the team could <em>own</em>",
+      "text": [
+        "Foss has its own developers, so the design system had to make sense without us in the room. We ran sessions with them on how to read it, use it and add to it."
+      ],
+      "images": [
+        {
+          "file": "ds-colour.jpg",
+          "alt": "The colour palette, with a blue primary and seven supporting colours",
+          "caption": "Colour"
+        },
+        {
+          "file": "ds-tokens.jpg",
+          "alt": "How one blue becomes a named token for icons, buttons and text",
+          "caption": "Tokens"
+        },
+        {
+          "file": "ds-type.jpg",
+          "alt": "The typeface Lato, shown with its full character set",
+          "caption": "Type"
+        },
+        {
+          "file": "ds-components.jpg",
+          "alt": "Tabs, buttons, steppers and form fields from the library",
+          "caption": "Components"
+        }
+      ]
+    },
+    {
+      "layout": "stack",
+      "kind": "photo",
+      "title": "Then, the front door",
+      "text": [
+        "The old website undersold the product. The new one shows the software straight away and speaks directly to eye care."
+      ],
+      "images": [
+        {
+          "file": "site-before.jpg",
+          "alt": "The previous website, with an illustrated banner",
+          "caption": "Before"
+        },
+        {
+          "file": "site-after.jpg",
+          "alt": "The new website, opening with the product itself",
+          "caption": "After"
+        }
+      ]
+    },
+    {
+      "layout": "statement",
+      "kind": "screen",
+      "title": "From a single practice to a hospital network, everyone finds <em>their own way in</em>",
+      "text": [],
+      "images": [
+        {
+          "file": "site-teams.jpg",
+          "alt": "The section of the new website that speaks to clinics of different sizes"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "layout": "columns",
+    "title": "Eight months, side by side",
+    "items": [
+      [
+        "5×",
+        "Faster development with the design system"
+      ],
+      [
+        "9",
+        "Critical features designed"
+      ],
+      [
+        "8",
+        "Months of working together"
+      ]
+    ]
+  },
+  "quote": {
+    "layout": "centre",
+    "text": "To sum it up - great team, amazing ideas, and high quality deliverables.",
+    "by": "Mohit Maniar, Founder & CEO, Foss Health"
+  },
+  "more": [
+    "holly-health",
+    "leegality"
+  ]
+}
