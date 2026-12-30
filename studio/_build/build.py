@@ -234,6 +234,7 @@ def signs(figure):
 
 def numbers(p, s):
     cls = " is-list" if s["layout"] == "list" else (" is-two" if len(s["items"]) == 2 else "")
+    cls += " is-calm" if s.get("calm") else ""  # short phrases instead of figures
     items = "".join(f"<div><dt>{b}</dt><dd>{signs(a)}</dd></div>" for a, b in s["items"])
     intro = f'<p class="cs-now-intro">{s["intro"]}</p>' if s.get("intro") else ""
     source = f'<p class="cs-now-source">{s["source"]}</p>' if s.get("source") else ""

@@ -377,6 +377,22 @@
   color: var(--text-strong);
 }
 
+/* Short phrases instead of figures: quieter, and set to the left */
+.cs-now.is-calm { text-align: left; }
+
+.cs-now.is-calm dd {
+  font-size: clamp(24px, 2.1vw, 34px);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.cs-now.is-calm dt {
+  max-width: 19em;
+  margin: 12px 0 0;
+  text-wrap: pretty;
+}
+
 /* + and < sit beside the figure as small marks */
 .cs-sign {
   display: inline-block;

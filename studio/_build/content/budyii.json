@@ -1,15 +1,15 @@
 {
   "name": "BudyII",
-  "description": "Brand, website and product design for a digital teammate that takes work forward on its own.",
+  "description": "Website, onboarding and app design for BudyII, an AI agent you work with like a teammate.",
   "colours": {
     "brand-panel": "#0b84d8",
     "tint": "#062a45"
   },
-  "title": "Giving an AI teammate a face, a voice and a <em>workplace</em>",
+  "title": "Designing an AI agent that works like a <em>teammate</em>",
   "facts": [
     [
       "Services",
-      "Product design, design system, logo, website, front-end build"
+      "Product design, website, onboarding, design system, front-end build, logo"
     ],
     [
       "Sector",
@@ -17,11 +17,11 @@
     ],
     [
       "Timeline",
-      "August 2026, ongoing"
+      "August to December 2026"
     ],
     [
       "Platforms",
-      "Web, mobile"
+      "Web, mobile, tablet"
     ]
   ],
   "hero": {
@@ -29,56 +29,79 @@
     "alt": "The BudyII app on desktop, where a teammate called Sam reports back and asks before sending a list"
   },
   "story": {
-    "title": "Meet the new hire.",
+    "title": "The bottleneck is bandwidth, not motivation.",
     "left": [
-      "Most AI tools still leave you running the show: moving context between chats, chasing threads, and turning a clever answer into finished work. BudyII is built to take that job off your hands.",
-      "It’s a digital teammate for founders and senior executives, people with more ambition than hours. You brief it once. It plans, does the work and comes back when it needs you."
+      "Founders and executives rarely run out of ambition. They run out of hours. Most AI tools don’t give many back: you still carry the context from chat to chat, and see every job through yourself.",
+      "BudyII is an AI agent that works like a digital teammate. It has the time you don’t, and the persistence to see things through. You just brief it, by voice or text. It keeps the work moving, and comes back when a decision needs you."
     ],
     "right": [
-      "That asks for a lot of trust, so the experience had to earn it. baagh designed how BudyII looks, speaks and works: the logo, the website, the onboarding and the app itself.",
-      "We worked in code from early on, inside the product’s own codebase and alongside its engineers. What we designed is what they build on."
+      "baagh designed the website, the onboarding and the app, all in working code. Two months in, the app looked polished and still felt superficial. We were refining buttons and menus. We hadn’t worked out how a person and an agent would talk about work.",
+      "So we stopped polishing and started again from the conversation. The ideas that make BudyII feel like a teammate came after that."
     ]
   },
   "scenes": [
     {
-      "layout": "pair",
+      "layout": "switcher",
       "kind": "photo",
-      "title": "A face you can brief",
+      "title": "First, write the <em>conversation</em>",
       "text": [
-        "The logo is a small robot with two bright eyes, and the same blue carries into the II in its name. A simpler version takes over at small sizes, so it still reads at 24 pixels."
+        "Before drawing another screen, we wrote out one job from start to finish, as a person and their agent would talk it through."
       ],
       "images": [
         {
-          "file": "brand-mascot.jpg",
-          "alt": "The BudyII robot, with two bright blue eyes, on dark navy"
+          "file": "talk-symptom.jpg",
+          "alt": "A voice note describing a problem, and the teammate asking an open question back",
+          "caption": "It starts with a problem, not a spec"
         },
         {
-          "file": "brand-logo.jpg",
-          "alt": "The horizontal BudyII logo on a light background"
+          "file": "talk-found.jpg",
+          "alt": "The teammate reports what it found in the database, before suggesting a plan",
+          "caption": "The agent looks, then says what it found"
+        },
+        {
+          "file": "talk-settings.jpg",
+          "alt": "A card with three settings, shown late in the conversation",
+          "caption": "Settings come last"
+        },
+        {
+          "file": "talk-report.jpg",
+          "alt": "The teammate reports back on Sunday night without being asked",
+          "caption": "Then it reports back, unasked"
         }
       ]
     },
     {
-      "layout": "statement",
+      "layout": "trio",
       "kind": "photo",
-      "title": "People first, <em>product</em> second",
+      "title": "The teammate became the <em>button</em>",
       "text": [
-        "The website opens with the people BudyII is for, not a list of features. It talks about briefing and hiring, and leaves prompts and integrations out of it."
+        "Voice was the main way in, so the app had a big microphone button, and a separate card for the agent that did very little. We took the microphone away. Everyone names their own agent, and ours was called Sam. You’re talking to Sam, so you tap Sam."
       ],
       "images": [
         {
-          "file": "site.jpg",
-          "alt": "The BudyII website, opening on a full-screen portrait of a skier"
+          "file": "button-mic.jpg",
+          "alt": "An earlier version, with a wide blue microphone button",
+          "caption": "Before: a button for talking"
+        },
+        {
+          "file": "button-sam.jpg",
+          "alt": "The teammate’s face, an owl called Sam, as one large round button",
+          "caption": "After: tap your agent to talk"
+        },
+        {
+          "file": "button-send.jpg",
+          "alt": "Recording a note, with a red ring around the teammate and pause and delete on either side",
+          "caption": "Tap again to send"
         }
       ]
     },
     {
       "layout": "board",
       "kind": "phones",
-      "title": "Work you can <em>see</em>",
+      "title": "One place to <em>start</em>",
       "text": [
-        "Leave a voice note, or type. BudyII gets on with it, and the app shows what it’s doing in plain words.",
-        "Everything it looks after sits in one place, called Core: its missions, its channels and what it knows."
+        "We first sorted conversations into folders, mission threads and side chats. It was clever, and it confused the team. Now everything can start in one chat, with a thread when you want one.",
+        "The agent’s work carries on out of the way. Blue means it’s in progress. Amber means it needs your OK."
       ],
       "images": [
         {
@@ -86,8 +109,12 @@
           "alt": "Leaving a voice note for the teammate on a phone"
         },
         {
-          "file": "phone-core.jpg",
-          "alt": "Core, listing the teammate’s missions and channels"
+          "file": "phone-menu.jpg",
+          "alt": "The menu, with Talk to Sam at the top and a short list of threads"
+        },
+        {
+          "file": "phone-building.jpg",
+          "alt": "A mission with a blue card showing work in progress"
         },
         {
           "file": "phone-waiting.jpg",
@@ -96,50 +123,59 @@
       ]
     },
     {
-      "layout": "pin",
-      "kind": "cards",
-      "title": "It asks before it <em>acts</em>",
+      "layout": "pair",
+      "kind": "photo",
+      "title": "An engine worth <em>opening</em>",
       "text": [
-        "Blue means it’s working. Amber means it needs your OK. Each card says what will happen, when and why, so approving something takes a glance.",
-        "Colour never carries the message alone. Every state has words beside it too."
+        "Few people who buy a sports car ever touch the engine, but the seller always opens the bonnet. An agent is much the same. Core is a plain list of what it’s running. Flip one switch and you’re inside the Brain, a moving map of what it knows."
       ],
       "images": [
         {
-          "file": "card-waiting.jpg",
-          "alt": "An amber card asking for approval to reassign unowned leads, with the three steps listed"
+          "file": "core.jpg",
+          "alt": "Core, a plain list of missions and channels",
+          "caption": "Core, for every day"
         },
         {
-          "file": "card-status.jpg",
-          "alt": "A status list showing done, processing, to do and failed steps"
-        },
-        {
-          "file": "card-live.jpg",
-          "alt": "Two blue cards showing work in progress"
+          "file": "brain-map.jpg",
+          "alt": "The Brain, a map of missions, people and facts",
+          "caption": "The Brain, for the first time you look"
         }
       ]
     },
     {
-      "layout": "split",
+      "layout": "slider",
       "kind": "photo",
-      "flip": true,
-      "title": "A memory you can look <em>inside</em>",
+      "title": "Meeting BudyII for the <em>first time</em>",
       "text": [
-        "People trust a colleague more when they know what that colleague knows. So BudyII’s memory is a map you can open: every fact shows where it came from, how sure it is, and what it’s used for."
+        "The website introduces the people who use the agent before the agent itself. The onboarding listens, plays back what it understood, and only then talks about payment."
       ],
       "images": [
         {
-          "file": "brain.jpg",
-          "alt": "The memory map, open on one fact with its source, confidence and linked mission",
-          "position": "right center"
+          "file": "site-dark.jpg",
+          "alt": "The opening screen of the BudyII website, with a robot barely visible in the dark",
+          "caption": "It opens with someone waiting in the dark",
+          "position": "left center"
+        },
+        {
+          "file": "site.jpg",
+          "alt": "A full-screen portrait of a skier on the BudyII website",
+          "caption": "Then you meet the people it’s for",
+          "position": "left center"
+        },
+        {
+          "file": "site-reveal.jpg",
+          "alt": "The robot, now fully lit, beside the line A digital teammate that keeps your ambitions moving",
+          "caption": "Only then does the light come on",
+          "position": "left center"
         }
       ]
     },
     {
       "layout": "mosaic",
       "kind": "photo",
-      "title": "A system that <em>ships</em>",
+      "title": "A system people and AI can <em>build from</em>",
       "text": [
-        "The design system has more than 50 components, documented beside the live versions, so the design and the product stay in step."
+        "The app will keep changing, often because someone asked an AI coding tool to change it. So the design system speaks to both. Every component explains when to use it, where its limits are and what to avoid. The team’s app, onboarding and account connections already share it."
       ],
       "images": [
         {
@@ -163,26 +199,27 @@
   ],
   "numbers": {
     "layout": "columns",
-    "title": "The first cohort",
+    "calm": true,
+    "title": "Experience outcomes",
     "items": [
       [
-        "00",
-        "[Placeholder] teammates at work with their first owners"
+        "Delegating takes one tap",
+        "There’s no button to hold down and no form to fill in. You tap your agent, say what’s on your mind and get on with your day."
       ],
       [
-        "00",
-        "[Placeholder] days from invite to the first finished piece of work"
+        "Settings became a conversation",
+        "Managing the agent is no longer your job. When you want something done differently, you just say so, as you would to a teammate."
       ],
       [
-        "00%",
-        "[Placeholder] of owners hand over more work after week one"
+        "You step in only when it matters",
+        "The agent keeps working in the background, without interrupting. It comes to you when a decision needs your OK."
       ]
     ]
   },
   "quote": {
     "layout": "centre",
-    "text": "Everyone we showed it to asked the same thing: what is it doing right now? That one question sort of became the brief. These days <em>you just look and you know.</em>",
-    "by": "[Sample quote] Founder, Budy",
+    "text": "Sam is the person, Sam is the teammate, and we’re talking to Sam. <em>So why even have a push-to-talk button?</em>",
+    "by": "Vasu Agrawal, Design Lead",
     "image": {
       "file": "quote.jpg",
       "alt": ""
