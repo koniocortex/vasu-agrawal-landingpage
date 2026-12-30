@@ -157,7 +157,12 @@
   "quote": {
     "layout": "left",
     "text": "[Placeholder] A line from Leegality’s product or design lead, <em>20 to 30 words long.</em>",
-    "by": "[Name, role], Leegality"
+    "by": "[Name, role], Leegality",
+    "image": {
+      "file": "quote.jpg",
+      "position": "82% 50%",
+      "alt": ""
+    }
   },
   "more": [
     "budyii",

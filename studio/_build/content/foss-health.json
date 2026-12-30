@@ -169,7 +169,11 @@
   "quote": {
     "layout": "centre",
     "text": "To sum it up - great team, amazing ideas, and high quality deliverables.",
-    "by": "Mohit Maniar, Founder & CEO, Foss Health"
+    "by": "Mohit Maniar, Founder & CEO, Foss Health",
+    "image": {
+      "file": "quote.jpg",
+      "alt": ""
+    }
   },
   "more": [
     "holly-health",

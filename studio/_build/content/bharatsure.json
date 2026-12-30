@@ -159,7 +159,12 @@
   "quote": {
     "layout": "left",
     "text": "The product matters, but the mindset shift matters more. Watching a team adopt design as a way of thinking is the kind of impact you <em>can’t wireframe.</em>",
-    "by": "Vasu Agrawal, Design Lead"
+    "by": "Vasu Agrawal, Design Lead",
+    "image": {
+      "file": "quote.jpg",
+      "position": "78% 20%",
+      "alt": ""
+    }
   },
   "more": [
     "holly-health",

@@ -155,7 +155,12 @@
   "quote": {
     "layout": "centre",
     "text": "[Placeholder] A line from the founders about working together, <em>20 to 30 words long.</em>",
-    "by": "[Name, role], Deutsche Agrarfinanz"
+    "by": "[Name, role], Deutsche Agrarfinanz",
+    "image": {
+      "file": "quote.jpg",
+      "position": "72% 50%",
+      "alt": ""
+    }
   },
   "more": [
     "bharatsure",

@@ -134,7 +134,12 @@
   "quote": {
     "layout": "left",
     "text": "Our favourite piece of the puzzle was the smart UX behind Magic Prompt, a quiet power feature that put control <em>back in users’ hands.</em>",
-    "by": "Design Team, studio baagh"
+    "by": "Design Team, studio baagh",
+    "image": {
+      "file": "quote.jpg",
+      "position": "66% 50%",
+      "alt": ""
+    }
   },
   "more": [
     "bharatsure",

@@ -55,16 +55,13 @@
   height: var(--tall);
 }
 
-.h-hero-text {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
+/* The line sits low beside the montage, a little above its bottom edge */
 .h-line {
   position: relative;
   z-index: 1;
-  font-size: min(var(--huge), (var(--square) - 72px) / 3.7);
+  align-self: end;
+  margin-bottom: calc(var(--square) * 0.08);
+  font-size: min(var(--huge), var(--square) * 0.235);
   margin-left: -0.05em;
 }
 
@@ -108,22 +105,15 @@
   object-fit: cover;
 }
 
-.h-hero-note {
-  max-width: 21em;
-  font-size: 17px;
-  line-height: 1.45;
-  text-wrap: pretty;
-  color: var(--text-soft);
-}
-
 /* ---------- The name: two text sizes only, --lead and 17px ---------- */
 
 .h-name {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: var(--gap);
-  padding-top: var(--beat);
-  scroll-margin-top: 0;
+  /* The hero's own bottom margin counts towards the beat */
+  padding-top: calc(var(--beat) - var(--header-h) - 12px);
+  scroll-margin-top: 24px;
 }
 
 .h-def {
@@ -177,28 +167,38 @@
 
 .h-cols a:hover { color: var(--accent); }
 
-/* ---------- Clients: one line of six, the rest take turns (home.js) ---------- */
+/* ---------- Clients: a rule as wide as the content, a centred eyebrow, then
+   a line of six logos. The rest take turns (home.js) ---------- */
 
-.h-clients { padding-top: clamp(72px, 8vw, 128px); }
+.h-clients {
+  --scale: 1.25;
+  padding-top: calc(var(--beat) * 0.5);
+}
+
+@media (min-width: 1600px) {
+  .h-clients { --scale: 1.45; }
+}
 
 .h-clients p {
-  font-size: 17px;
-  line-height: 1.5;
+  padding-top: calc(var(--beat) * 0.3);
+  border-top: 1px solid var(--line);
+  text-align: center;
   color: var(--muted);
 }
 
-/* Six across, so the third logo starts where the text above does */
+/* Each logo is centred in its column, so the line stays even as they swap */
 .h-clients ul {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 32px var(--gap);
-  margin-top: 32px;
+  margin-top: clamp(32px, 3vw, 48px);
 }
 
 .h-clients li {
   display: flex;
   align-items: center;
-  height: 28px;
+  justify-content: center;
+  height: 40px;
   transition: opacity 0.6s ease;
 }
 
@@ -208,7 +208,7 @@
 /* The files are already grey. Heights are set per logo so the lettering matches. */
 .h-clients img {
   width: auto;
-  height: var(--h);
+  height: calc(var(--h) * var(--scale));
 }
 
 .c-bharatsure { --h: 17px; }
@@ -690,7 +690,7 @@ li:has([aria-expanded="true"]) .h-clip {
 
 /* ---------- Small screens ---------- */
 
-@media (max-width: 1100px) {
+@media (max-width: 1279px) {
   .h-clients ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .h-clients li:nth-child(n + 5) { display: none; }
 }
@@ -708,19 +708,20 @@ li:has([aria-expanded="true"]) .h-clip {
     gap: 28px;
   }
 
-  .h-hero-text { display: contents; }
-  .h-line { order: 1; font-size: var(--huge); }
+  .h-line { order: 1; align-self: start; margin-bottom: 0; font-size: var(--huge); }
   .h-montage { order: 0; flex: 1; min-height: 40svh; }
-  .h-hero-note { order: 2; padding: 0; }
 
   .h-def,
   .h-about { grid-column: 1 / -1; }
   .h-about { margin-top: 32px; }
+  .h-name { padding-top: calc(var(--beat) - var(--gutter)); }
 
   .h-contact-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 640px) {
+  .h-hero { min-height: 0; }
+  .h-montage { flex: none; min-height: 0; aspect-ratio: 1; }
   .h-clients ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .h-grid { display: flex; flex-direction: column; }
   .h-col { display: contents; }

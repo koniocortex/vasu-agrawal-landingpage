@@ -3,8 +3,7 @@
   "description": "A health coach in your pocket, built with a UK startup to bring preventive care to as many people as possible.",
   "colours": {
     "brand-panel": "linear-gradient(150deg, #f08a45, #d9541a)",
-    "tint": "#4a2d22",
-    "quote-tint": "#1f3d4a"
+    "tint": "#4a2d22"
   },
   "title": "Changing preventive healthcare through <em>digital health coaching</em>",
   "facts": [
@@ -157,7 +156,12 @@
   "quote": {
     "layout": "centre",
     "text": "We’ve been getting so much value from our design sessions. It’s helped us bring clarity and direction to the product. The IA and UX work have been <em>superb foundations</em> for our engineering team.",
-    "by": "Grace Gimson, Founder, Holly Health"
+    "by": "Grace Gimson, Founder, Holly Health",
+    "image": {
+      "file": "quote.jpg",
+      "position": "70% 50%",
+      "alt": ""
+    }
   },
   "more": [
     "bharatsure",

@@ -377,6 +377,42 @@
   color: var(--text-strong);
 }
 
+/* + and < sit beside the figure as small marks */
+.cs-sign {
+  display: inline-block;
+  margin-left: 0.12em;
+  font-size: 0.45em;
+  line-height: 1;
+  vertical-align: 0.78em;
+  color: var(--text-soft);
+}
+
+.cs-sign.is-before {
+  margin: 0 0.16em 0 0;
+  vertical-align: 0.42em;
+}
+
+/* Optional: a line under the heading, and where the figures come from */
+.cs-now-intro {
+  max-width: 34em;
+  margin: 24px auto 0;
+  text-wrap: balance;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.cs-now-source {
+  margin: 48px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.cs-now.is-list :is(.cs-now-intro, .cs-now-source) {
+  margin-inline: 0;
+  text-align: left;
+}
+
 /* Two square images, edge to edge. Captions line up with the page */
 .cs-pair {
   display: grid;
@@ -470,45 +506,57 @@
   color: var(--text-soft);
 }
 
-/* The quote gets its own scene: edge to edge on the client's tint, set large,
-   with the tiger emerging behind it */
+/* The quote gets its own scene: edge to edge over a photo from the project,
+   darkened only where the words sit */
 .cs .cs-quote {
+  --shade: 13 13 13;
   position: relative;
+  display: flex;
+  align-items: center;
   overflow: hidden;
+  min-height: clamp(600px, 54vw, 960px);
   margin-top: var(--beat);
-  padding: clamp(88px, 11vw, 168px) 0;
-  background: var(--quote-tint, var(--tint));
+  padding: clamp(72px, 8vw, 128px) 0;
+  background: rgb(var(--shade));
 }
 
-.cs .cs-quote .cs-tiger {
+.cs-quote-pic,
+.cs-quote-pic::after {
   position: absolute;
-  top: 50%;
-  right: -9vw;
-  width: clamp(420px, 56vw, 860px);
-  height: auto;
-  translate: 0 -50%;
-  background: none;
-  opacity: 0.09;
+  inset: 0;
+}
+
+.cs .cs-quote-pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cs-quote-pic::after {
+  content: "";
+  background: linear-gradient(90deg, rgb(var(--shade) / 0.86) 0%, rgb(var(--shade) / 0.72) 45%, rgb(var(--shade) / 0.1) 90%);
 }
 
 .cs-quote .wrap {
   position: relative;
+  width: 100%;
 }
 
 .cs-quote blockquote {
-  max-width: 19em;
+  max-width: 16em;
   margin: 0;
-  font-size: clamp(30px, 4.3vw, 64px);
-  line-height: 1.12;
+  font-size: clamp(28px, 3.5vw, 56px);
+  line-height: 1.14;
   letter-spacing: -0.032em;
   text-wrap: pretty;
   color: var(--text-strong);
 }
 
 .cs .cs-quote figcaption {
-  margin-top: clamp(32px, 4vw, 56px);
+  margin-top: clamp(28px, 3vw, 44px);
   font-size: 17px;
-  color: var(--text-soft);
+  color: var(--text);
 }
 
 /* ---------- Small screens ---------- */
@@ -825,6 +873,7 @@
   max-width: 38em;
   margin: 28px auto 0;
   text-align: center;
+  text-wrap: balance;
 }
 
 .cs-slider-text {
@@ -1170,20 +1219,31 @@
 
 .cs-quote.is-centre { text-align: center; }
 
-.cs .cs-quote.is-centre .cs-tiger {
-  position: static;
-  display: block;
-  width: 72px;
-  margin: 0 auto 40px;
-  translate: none;
-  opacity: 1;
-}
+.cs-quote.is-centre .cs-quote-pic::after { background: rgb(var(--shade) / 0.68); }
 
 .cs-quote.is-centre blockquote {
   max-width: 21em;
   margin: 0 auto;
   font-size: clamp(28px, 3.7vw, 54px);
   text-wrap: balance;
+}
+
+@media (max-width: 640px) {
+  .cs .cs-quote {
+    align-items: flex-end;
+    min-height: 680px;
+    padding: 260px 0 56px;
+  }
+
+  .cs-quote-pic {
+    bottom: auto;
+    height: 500px;
+  }
+
+  .cs-quote .cs-quote-pic::after,
+  .cs-quote.is-centre .cs-quote-pic::after {
+    background: linear-gradient(0deg, rgb(var(--shade)) 0%, rgb(var(--shade) / 0.72) 48%, rgb(var(--shade) / 0) 85%);
+  }
 }
 
 /* ---------- More work ---------- */

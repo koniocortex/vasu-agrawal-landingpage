@@ -5,7 +5,7 @@
     "brand-panel": "#1d4228",
     "tint": "#122a1a"
   },
-  "title": "Shaping a new jewelry brand, made to be <em>kept</em>",
+  "title": "Jewelry that doesn’t wait for an <em>occasion</em>",
   "facts": [
     [
       "Services",
@@ -17,7 +17,7 @@
     ],
     [
       "Timeline",
-      "August to November 2026, discovery to launch"
+      "August to November 2026"
     ],
     [
       "Platform",
@@ -29,9 +29,9 @@
     "alt": "A woman in profile by the sea, wearing a gold leaf earring from Aamra"
   },
   "story": {
-    "title": "Jewelry for a Tuesday morning.",
+    "title": "Made for a Tuesday morning.",
     "left": [
-      "Working women looking for good everyday jewelry had two main choices: trend-led pieces that don’t last, or fine jewelry bought for occasions. Aamra, a new brand for North America, set out to fill the space between them.",
+      "Working women looking for good everyday jewelry had two main choices: trend-led pieces that don’t last, or fine jewelry bought for occasions. Aamra, a new brand for North America, set out to fill the space between them, in partnership with Amrapali, the heritage jewelry house from Jaipur.",
       "It was new, and it was only online. So the website had to do the work of a shop: make an unknown name feel distinctive, explain what each piece is worth, and make buying feel safe."
     ],
     "right": [
@@ -118,7 +118,9 @@
       "layout": "full",
       "kind": "photo",
       "title": "Show the <em>hands</em> behind it",
-      "text": [],
+      "text": [
+        "Amrapali’s legacy gave Aamra something few new brands have: real craft to stand on. The question was how loudly to say so. We treated it as proof, not as the headline, so Aamra could have a voice of its own."
+      ],
       "images": [
         {
           "file": "craft.jpg",
@@ -181,27 +183,34 @@
     }
   ],
   "numbers": {
-    "layout": "list",
-    "title": "The first season",
+    "layout": "columns",
+    "title": "Strong from launch",
+    "intro": "In its first 12 weeks, Aamra performed ahead of typical online jewelry stores at key points in the buying journey.",
     "items": [
       [
-        "00%",
-        "[Placeholder] of visits ended in an order"
+        "2.8%",
+        "product page to add to cart. Ahead of the 1.7% luxury and jewelry average."
       ],
       [
-        "$00",
-        "[Placeholder] average order value"
+        "60%+",
+        "checkout completion. Well above the 46% median for Shopify stores."
       ],
       [
-        "00%",
-        "[Placeholder] of customers came back for a second piece"
+        "&lt;5%",
+        "return rate. Lower than the 9.8% reported for jewelry brands on Shopify."
       ]
-    ]
+    ],
+    "source": "Aamra figures from Shopify. Benchmarks from Dynamic Yield and Littledata."
   },
   "quote": {
     "layout": "left",
-    "text": "[Placeholder] A line from the founder about working together, <em>20 to 30 words long.</em>",
-    "by": "[Name, role], Aamra"
+    "text": "We kept wanting to add things, honestly. Nobody knew us yet and baagh kept saying take it out. That made us pretty nervous. But you open the site now and <em>you just see the jewelry.</em> So yeah, they were right.",
+    "by": "Sheetal Sachdeva, Founder, Aamra",
+    "image": {
+      "file": "quote.jpg",
+      "position": "82% 50%",
+      "alt": ""
+    }
   },
   "more": [
     "holly-health",

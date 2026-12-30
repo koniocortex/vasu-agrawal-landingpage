@@ -159,7 +159,11 @@
   "quote": {
     "layout": "centre",
     "text": "Working with the team was a seamless experience. They understood our vision and delivered high-quality work within a tight timeline, <em>exceeding our expectations</em> and setting a strong foundation for our brand.",
-    "by": "Shashank Rawat, Founder &amp; CEO, Avistrat"
+    "by": "Shashank Rawat, Founder &amp; CEO, Avistrat",
+    "image": {
+      "file": "quote.jpg",
+      "alt": ""
+    }
   },
   "more": [
     "coursera",

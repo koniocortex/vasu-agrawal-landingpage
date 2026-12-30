@@ -164,7 +164,11 @@
   "quote": {
     "layout": "left",
     "text": "[Placeholder] A line from Skaya’s founders about working together, <em>20 to 30 words long.</em>",
-    "by": "[Name, role], Skaya"
+    "by": "[Name, role], Skaya",
+    "image": {
+      "file": "quote.jpg",
+      "alt": ""
+    }
   },
   "more": [
     "aamra",

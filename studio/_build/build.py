@@ -227,15 +227,22 @@ def stack(p, s):
     return wrap(head(s) + f'\n<div class="cs-stack" style="--n: {len(s["images"])}">{cards}</div>')
 
 
+def signs(figure):
+    """Sets + and < smaller than the figure they belong to."""
+    return re.sub(r"\+|&lt;", lambda m: f'<span class="cs-sign{" is-before" if m[0] != "+" else ""}">{m[0]}</span>', figure)
+
+
 def numbers(p, s):
     cls = " is-list" if s["layout"] == "list" else (" is-two" if len(s["items"]) == 2 else "")
-    items = "".join(f"<div><dt>{b}</dt><dd>{a}</dd></div>" for a, b in s["items"])
-    return wrap(f'<div class="cs-now cs-beat{cls}" data-rise><p class="cs-hook">{s["title"]}</p><dl>{items}</dl></div>')
+    items = "".join(f"<div><dt>{b}</dt><dd>{signs(a)}</dd></div>" for a, b in s["items"])
+    intro = f'<p class="cs-now-intro">{s["intro"]}</p>' if s.get("intro") else ""
+    source = f'<p class="cs-now-source">{s["source"]}</p>' if s.get("source") else ""
+    return wrap(f'<div class="cs-now cs-beat{cls}" data-rise><p class="cs-hook">{s["title"]}</p>{intro}<dl>{items}</dl>{source}</div>')
 
 
 def quote(p, s):
     return f'''<figure class="cs-quote{" is-centre" if s["layout"] == "centre" else ""}">
-  <img class="cs-tiger" src="../../assets/tiger-mark.svg" alt="" width="860" height="860" loading="lazy">
+  <div class="cs-quote-pic">{media(p, s["image"])}</div>
   <div class="wrap" data-rise>
     <blockquote>“{s["text"]}”</blockquote>
     <figcaption>{s["by"]}</figcaption>
