@@ -156,8 +156,8 @@
   },
   "quote": {
     "layout": "left",
-    "text": "[Placeholder] A line from Leegality’s product or design lead, <em>20 to 30 words long.</em>",
-    "by": "[Name, role], Leegality",
+    "text": "I thought we’d get a nicer button library, to be honest. But new people open it now and mostly don’t need to ask us anything. <em>The answers are already in there.</em>",
+    "by": "[Sample quote] Design Lead, Leegality",
     "image": {
       "file": "quote.jpg",
       "position": "82% 50%",

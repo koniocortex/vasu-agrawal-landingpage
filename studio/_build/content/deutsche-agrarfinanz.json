@@ -154,8 +154,8 @@
   },
   "quote": {
     "layout": "centre",
-    "text": "[Placeholder] A line from the founders about working together, <em>20 to 30 words long.</em>",
-    "by": "[Name, role], Deutsche Agrarfinanz",
+    "text": "Farmers don’t have time for a clever website. They’re on the phone, in the yard, probably with gloves on. baagh got that quickly. <em>Show the rate first,</em> then talk.",
+    "by": "[Sample quote] Founder, Deutsche Agrarfinanz",
     "image": {
       "file": "quote.jpg",
       "position": "72% 50%",
